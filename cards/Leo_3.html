@@ -1,0 +1,288 @@
+<card id="13001">
+<front>
+    Radiation exposure
+</front>
+<answer>
+    <p>The exposure is measured in Roentgen, the quantity of x-rays producing an ionization of 1 esu/cm3.
+    This is defined for photons in air.
+    </p>
+    \[Exposure = \int\frac{\Gamma A}{d^2}dt,\ 1\ R = 2.58\times10^{-4}\ C/kg\]
+    Here A is the activity, d the distance and \(\Gamma\) the exposure rate constant, which depends on the decay scheme.
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13002">
+<front>
+    Absorbed Dose
+</front>
+<answer>
+    <p>The total energy absorbed per unit mass and is a fundamental parameter in radiological protection. 
+    It is measured in Gray (Gy)</p>
+    \[1\ Gy= 1\ J/kg = 100\ rad\]
+    This gives no indication of the rate at which the irradiation occurred nor the specific type of radiation.
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13003">
+<front>
+    Relative Biological Effectiveness
+</front>
+<answer>
+    <p>Biological damage caused by radiation is a strong function of the specific radiation type and its energy.
+    Each radiation type is assigned a radiation weighting factor \(w\)</p>
+
+    <table>
+    <tr><th>Radiation</th><th>\(w_R\)</th></tr>
+    <tr><td>\(\gamma,\ \mu,\ \beta\)</td><td>1</td></tr>
+    <tr><td>n (\(<10\,keV\))</td><td>5</td></tr>
+    <tr><td>n (\(10-100\,keV\))</td><td>10</td></tr>
+    <tr><td>n (\(100\,keV-2\,MeV\))</td><td>20</td></tr>
+    <tr><td>n (\(2-20\,MeV\))</td><td>10</td></tr>
+    <tr><td>n (\(E>20\,MeV\))</td><td>5</td></tr>
+    <tr><td>p, \(\pi^\pm\)</td><td>2</td></tr>
+    <tr><td>\(\alpha\) and heavier </td><td>20</td></tr>
+    </table>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13004">
+<front>
+    Equivalent Dose
+</front>
+<answer>
+    <p>A normalized measure of the biological effect suffered by a tissue, calculate multiplying the value of the absorbed dose by the radiation weighting factor:</p>
+    \[H_T = w_R\times D_R\]
+
+    If more than one radiation type is present, the sum of the absorbed doses for each radiation type weighted by the corresponding \(w\)
+    \[H_T = \sum w_i\times D_i\]
+
+    Measured in Sievert, which is the same dimension as the Gray but indicate it's normalized with \(w\).
+
+    <p>1 Sv of \(\alpha\) has the same effect as 1 Sv of \(\gamma\)</p>
+    \[1\ Sv=100\ rem\]
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13005">
+<front>
+    Effective Dose
+</front>
+<answer>
+    <p>The probability of developing biological effects depends on the specific organ, so we use a  <i>tissue weighting factor</i> \(w_T\).
+    Using this we can create an Effective dose:</p>
+    \[E=\sum w_T H_T;\ \sum w_T=1\]
+
+    <table>
+    <tr><th>Tissue</th><th>weight</th></tr>
+    <tr><td>&nbsp;&nbsp;Marrow, colon, lung, breast</td><td>0.12</td></tr>
+    <tr><td>&nbsp;&nbsp;Gonads</td><td>0.08</td></tr>
+    <tr><td>&nbsp;&nbsp;Bladder, liver, thyroid</td><td>0.04</td></tr>
+    <tr><td>&nbsp;&nbsp;Bone surface, brain, skin</td><td>0.01</td></tr>
+    </table>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13006">
+<front>
+    Enviromental doses
+</front>
+<answer>
+    <p>We are constantly bathed in radiation coming from a variety of natural and artificial sources. 
+    These may vary by as much as a factor 2 or 3 depending on the region.</p>
+    <table>
+    <tr><th>Source of exposure</th><th>Average dose (mSv/yr)</th></tr>
+    <tr><td>&nbsp;&nbsp;Overall</td><td>2.4</td></tr>
+    <tr><td>&nbsp;&nbsp;Cosmic rays</td><td>0.4</td></tr>
+    <tr><td>&nbsp;&nbsp;10-hour flight</td><td>0.03</td></tr>
+    <tr><td>&nbsp;&nbsp;1 chest X-ray</td><td>0.05</td></tr>
+
+    </table>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13007">
+<front>
+    Biological effects of radiation
+</front>
+<answer>
+    <p>Ionization can damage living cells directly by breaking the chemical bonds (particularly DNA), or indirectly by creating chemical radicals from water molecules in the cells which then attack the biological molecules chemically</p>
+
+    <p>The amount and the period of time during which we are expose have different results.</p>
+</answer>
+<tags>rad-protection</tags>
+<figure>Leo_3_radiation-effects.png</figure>
+</card>
+
+<card id="13008">
+<front>
+    High Doses in a Short Time
+</front>
+<answer>
+    <p>Exposure to a high dose of radiation over a short period can cause immediate biological damage, known as <i>acute radiation syndrome (ARS)</i>.</p>
+
+    <p>The severity depends on the total absorbed dose and the volume of the body exposed.</p>
+
+    <ul>
+        <li>Damage to bone marrow, reducing blood cell production.</li>
+        <li>Damage to the gastrointestinal system.</li>
+        <li>At very high doses, damage to the central nervous system.</li>
+    </ul>
+
+    <p>These are <i>deterministic effects</i>: they have a threshold dose, and their severity increases with dose.</p>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13009">
+<front>
+    Low-level doses
+</front>
+<answer>
+    <p>Low doses ( < 100 mGy) generally do not cause immediate symptoms, but they may increase the probability of developing cancer later in life.</p>
+
+    <p>These are called <i>stochastic effects</i>:</p>
+    <ul>
+        <li>No assumed threshold dose for radiation protection.</li>
+        <li>The probability of the effect increases with dose.</li>
+        <li>The severity of the effect does not depend on the dose.</li>
+    </ul>
+
+    <p>The Linear No-Threshold (LNT) model assumes that cancer risk increases linearly with dose, even at low doses.</p>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13010">
+<front>
+    Dose limits
+</front>
+<answer>
+    <p>Dose limits are established by the International Commission on Radiological Protection (ICRP) to protect workers and the general public from excessive radiation exposure.</p>
+
+    <table>
+        <tr><th>Exposure group</th><th>Effective dose limit</th></tr>
+        <tr><td>Occupational</td><td>20 mSv/yr (over 5 yrs)</td></tr>
+        <tr><td>General public</td><td>1 mSv/yr</td></tr>
+    </table>
+
+    <p>Additional rules:</p>
+    <ul>
+        <li>Occupational exposure must not exceed 50 mSv in any single year.</li>
+        <li>Medical exposure of patients is not subject to these dose limits; it is instead governed by justification and optimization.</li>
+    </ul>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13011">
+<front>
+    Radiation shielding
+</front>
+<answer>
+    <p>Radiation exposure can be reduced using three basic principles:</p>
+    <ul>
+        <li><b>Time:</b> Minimize the time spent near the source.</li>
+        <li><b>Distance:</b> Increase the distance from the source. For a point source, intensity decreases as \(1/d^2\).</li>
+        <li><b>Shielding:</b> Place an absorbing material between the source and the exposed person.</li>
+    </ul>
+
+    <p>Different radiation types require different shielding materials:</p>
+    <ul>
+        <li>\(\alpha\), fragments: High density to maximize \(dE/dx\)</li>
+        <li>\(\beta\): Low-Z materials to avoid Bremsstrahlung, followed by high-Z to stop the one produced</li>
+        <li>\(\gamma\): High-Z materials, like Lead or thick concrete.</li>
+        <li>Neutrons: Hydrogen-rich materials to slow them, such as water or polyethylene. Boron or Lithium to capture them. Additionally a high-Z to absorb \(\gamma\)s</li>
+    </ul>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13012">
+<front>
+    External vs Internal Exposure
+</front>
+<answer>
+    <p><b>External exposure:</b> The radiation source is outside the body. Exposure stops when the person moves away from the source or the source is removed or shielded.</p>
+
+    <p><b>Internal exposure:</b> Radioactive material enters the body through inhalation, ingestion, or wounds. The material can irradiate tissues from inside the body until it is eliminated or decays.</p>
+
+    <ul>
+        <li>External exposure can often be reduced with distance and shielding.</li>
+        <li>Internal exposure is prevented mainly by controlling contamination and avoiding intake.</li>
+        <li>Alpha emitters are particularly concerning when radioactive material enters the body.</li>
+    </ul>
+
+    <p><b>Important:</b> Exposure means irradiation; contamination means radioactive material is present where it is not wanted. Contamination can lead to internal exposure.</p>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<card id="13013">
+<front>
+    ALARA Principle
+</front>
+<answer>
+    <p><b>ALARA</b> means <i>As Low As Reasonably Achievable</i>. Radiation doses should be kept as low as reasonably achievable, taking economic and societal factors into account.</p>
+
+    <p>It is the principle of <b>optimization</b> in radiation protection.</p>
+
+    <ul>
+        <li><b>Time:</b> Minimize time spent near radiation sources.</li>
+        <li><b>Distance:</b> Maximize distance from the source.</li>
+        <li><b>Shielding:</b> Use suitable shielding to reduce exposure.</li>
+    </ul>
+
+    <p>ALARA applies even when doses are below regulatory limits. Dose limits are not targets to be reached.</p>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']]
+  }
+};
+</script>
+
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+<!-- CARD -->
+<!--
+<card id="">
+<front>
+</front>
+<answer>
+<ul>
+    <li></li>
+    <li></li>
+</ul>
+</answer>
+<tags>rad-protection</tags>
+<figure></figure>
+</card>
+-->

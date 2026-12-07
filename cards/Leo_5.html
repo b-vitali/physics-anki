@@ -1,0 +1,349 @@
+<!-- CARD -->
+<card id="15001">
+<front>
+Fundamentals of a detector
+</front>
+<answer>
+Basic principle: the transfer the radiation energy to the detector mass where it is converted into electrical impulses, which can be recorded or treated.
+<ul>
+    <li>Charged particles: energy to matter through direct collision with the atomic electrons inducing excitation or ionization of the atoms</li>
+    <li>Neutral particles: must first undergo some sort of reaction producing charged particles</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15002">
+<front>
+Key parameters of a detector
+</front>
+<answer>
+All detectors have these key parameters
+<ul>
+    <li>Efficiency: Fraction of incident radiation that is detected</li>
+    <li>Sensitivity: The signal produced per unit radiation input</li>
+    <li>Resolution: Ability to distinguish between different energy levels</li>
+    <li>Response time: Time it takes for the detector to respond to an incident particle</li>
+    <li>Dead time: Time during which the detector is unable to respond to a new event</li>
+    <li>Background rate: Rate of false signals or noise</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15003">
+<front>
+Sensitivity of a detector
+</front>
+<answer>
+It's the capability of producing a usable signal for a given type of radiation and energy. Depends on different aspects:
+<ul>
+    <li>The cross section for ionizing reactions</li>
+    <li>The detector mass</li>
+    <li>The inherent detector noise</li>
+    <li>The protective material surrounding the sensitive volume</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15004">
+<front>
+Response of a detector
+</front>
+<answer>
+The response is the relation between the radiation energy and the total charge or pulse height of the output signal
+<ul>
+    <li>The pulse height and charge depend on the energy deposited and collected</li>
+    <li>In general it depends on the radiation, on the energy, and can be non linear</li>
+    <li>[Example: organic scint are linear for \(\beta\) and non linear for \(p\)]</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15005">
+<front>
+Energy resolution of a detector
+</front>
+<answer>
+This is the extent to which the detector can distinguish two close lying energies
+<ul>
+    <li>Evaluated measuring a monoenergetic event and seying the 'gaussian' spectrum</li>
+    <li>\(R=\Delta E/E\), with \(\Delta E\) the FWHM or the \(\sigma\) [usually in %]</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15006">
+<front>
+Energy resolution and Fano factor of a detector
+</front>
+<answer>
+Lets assume \(w\) is the average energy to produce an ionization, and \(E\) is the energy deposited in the detector. So the number of ionization is on average \(J=E/w\). How much does this number fluctuate? And how does this affect the energy resolution?
+<ul>
+    <li>If the particles scatters out: it follows a Poisson distribution with \(\sigma^2 = J\) so 
+        \[R=2.35\frac{\sqrt{J}}{J}=2.35\sqrt{\frac{w}{E}}\]</li>
+    <li>If the full energy is absorbed: it is NOT Poisson, and we need to change it \(\sigma^2 = FJ\) 
+        \[R=2.35\frac{\sqrt{FJ}}{J}=2.35\sqrt{\frac{Fw}{E}}\]</li>
+    <li>This Fano factor \(F\) is a property of the material and is usually \(< 1\)</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15007">
+<front>
+Response function and time of a detector
+</front>
+<answer>
+The response function is the spectrum resulting from monoenergetic beams
+<ul>
+    <li>They are determined by the different physical processes involved</li>
+    <li>Depend on the type of radiation and the detector characteristics</li>
+</ul>
+Take an example:
+<ul>
+    <li>Electrons completely stopped give rise to a gaussian spectrum</li>
+    <li>Electrons scattering/emitting bremsstrahlung create a tail on the left side of the involved</li>
+</ul>
+Overall the detector Measurement is a convolution of the physical Spectrum of the processes and the detector Response.
+\[M(E)=\int R(E',E) S(E') dE'\]
+The time it takes for the detector to respond to an incident particle and the time during which the detector is unable to respond are: Response time and Dead time. 
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15008">
+<front>
+Efficiency of a detector
+</front>
+<answer>
+We distinguish two types of efficiency: Absolute/Total and Intrinsic.
+<ul>
+    <li>Intrinsic efficiency: The fraction of particles that are detected out of the ones reaching the sensitive volume</li>
+    <li>Geometric acceptance: The probability that a particle will get to the detector</li>
+    <li>Absolute efficiency: The overall fraction of particles that are detected 
+        \[Absolute = Intrinsic \times Geometric\]</li>
+</ul>
+The intrinsic efficiency tends to be high for charged particles, while for neutral particles it depends on the cross section of the interaction and the thickness of the detector.
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15009">
+<front>
+Dead time of a detector
+</front>
+<answer>
+The finite time required to process an event by the detector, which may or may not remain sensitive to otherevents during this period leading to <i>pileup</i>.
+<ul>
+    <li>NON Extendable: the dead time is fixed and does not get extended by subsequent events<br>
+        If m is the real rate and k is the measured rate, then \(mT=k+mk\tau\) so 
+        \[k=\frac{mT}{1+m\tau}\]</li>
+    </li>
+    <li>Extendable: an arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
+        This gives the probability distribution \(P(t) = m \exp(-mt)\) so 
+        \[k = m T \exp(-m \tau)\]
+        For an observed rate \(k/T\) this gives two corresponding solutions for m
+</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure>Leo_5_deadtime.png</figure>
+</card>
+
+<!-- CARD -->
+<card id="15010">
+<front>
+How to measure the dead time of a detector
+</front>
+<answer>
+Two sources method: for a NON Extendable detector, measure the count rate of two sources separately and then together.
+<ul>
+    <li>Cumbersome and time-consuming</li>
+    <li>Not very precise (10%) because \(\tau\) is a subtraction of two numbers</li>
+</ul>
+There are some alternative methods:
+<ul>
+    <li>Substitute one source with a pulse generator \(\rightarrow\) 1%</li>
+    <li>For electronics systems it can be done by injecting pulses from two oscillators</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure>Leo_5_deadtime-measurement.png</figure>
+</card>
+
+<!-- CHAT ADDITION -->
+
+<!-- CARD -->
+<card id="15011">
+<front>
+Signal formation in detectors
+</front>
+<answer>
+The general process through which radiation is converted into a measurable electrical signal:
+<ul>
+    <li><b>Energy deposition:</b> Radiation transfers energy to the sensitive material</li>
+    <li><b>Excitation / ionization:</b> Produces excited states or free charge carriers</li>
+    <li><b>Signal generation:</b> Light or charge is produced depending on the detector type</li>
+    <li><b>Collection:</b> Photons or charge carriers are collected</li>
+    <li><b>Readout:</b> The signal is amplified and processed into a measurable electrical pulse</li>
+</ul>
+The exact mechanism depends on the detector technology.
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15012">
+<front>
+Pulse mode vs current mode
+</front>
+<answer>
+Two main operating modes for radiation detectors:
+<ul>
+    <li><b>Pulse mode:</b> Each interaction produces an individual electrical pulse
+        <ul>
+            <li>Number of pulses gives the event count</li>
+            <li>Pulse amplitude can provide information about deposited energy</li>
+            <li>Requires sufficiently separated events</li>
+        </ul>
+    </li>
+    <li><b>Current mode:</b> Measures the average electrical current generated by many interactions
+        <ul>
+            <li>Individual events are not resolved</li>
+            <li>Current is proportional to the average energy deposition rate, under suitable conditions</li>
+            <li>Useful at high radiation intensities</li>
+        </ul>
+    </li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15013">
+<front>
+Counting statistics and Poisson fluctuations
+</front>
+<answer>
+Independent radiation detection events follow Poisson statistics.
+<ul>
+    <li>For an average number of events \(N\), the variance is \(\sigma_N^2=N\)</li>
+    <li>Standard deviation:
+        \[
+        \sigma_N=\sqrt{N}
+        \]
+    </li>
+    <li>Relative statistical uncertainty:
+        \[
+        \frac{\sigma_N}{N}=\frac{1}{\sqrt{N}}
+        \]
+    </li>
+</ul>
+Consequences:
+<ul>
+    <li>Statistical uncertainty decreases as the number of events increases</li>
+    <li>To reduce relative uncertainty by a factor of 2, we need 4 times more events</li>
+    <li>For a constant counting rate, longer acquisition times improve statistical precision</li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15014">
+<front>
+Spatial resolution of a detector
+</front>
+<answer>
+The ability to distinguish two nearby interaction positions.
+<ul>
+    <li>Determines how precisely the position of an interaction can be reconstructed</li>
+    <li>Depends on detector geometry and segmentation</li>
+    <li>Also depends on charge/light diffusion and collection</li>
+    <li>Readout granularity and electronic noise can limit the resolution</li>
+</ul>
+A smaller spatial resolution value corresponds to better position measurement.
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!-- CARD -->
+<card id="15015">
+<front>
+Detection threshold and dynamic range
+</front>
+<answer>
+<ul>
+    <li><b>Detection threshold:</b> Minimum signal or deposited energy that can be reliably distinguished from background noise
+        <ul>
+            <li>Depends on electronic noise and the signal-to-noise ratio</li>
+            <li>Signals below threshold may not be detected</li>
+        </ul>
+    </li>
+    <li><b>Dynamic range:</b> Range of input signals or energies over which the detector operates properly
+        <ul>
+            <li>Lower limit is determined by noise and detection threshold</li>
+            <li>Upper limit is determined by saturation and detector/readout limitations</li>
+        </ul>
+    </li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']]
+  }
+};
+</script>
+
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+<!-- CARD -->
+<!--
+<card id="">
+<front>
+</front>
+<answer>
+<ul>
+    <li></li>
+    <li></li>
+</ul>
+</answer>
+<tags>Detectors</tags>
+<figure></figure>
+</card>
+-->

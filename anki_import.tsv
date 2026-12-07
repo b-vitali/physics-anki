@@ -1,0 +1,819 @@
+11001	Nuclear and radioactive processes	"<ul>
+    <li>Radioactive transformation: the nucleus spontaneously disintegrates to a different species or to a lower energy state with the emission of radiation. These are the majority of radiation sources</li>
+    <li> Nuclear reaction: the nucleus interacts with another particle with the subsequent emission of radiation as one of its final products. These can then undergo radioactive decay</li>
+</ul>
+Either case there is some energy released in the form of radiation, which can be electromagnetic (gamma rays) or particulate (alpha, beta, neutrons, etc.)"	Leo	1	"<img src=""Leo_1_nuclear-radiations.png"">"	Radioactivity
+11002	Nuclear level diagram	"Compact and convenient way of representing the changes which occur in nuclear transformations
+<ul>
+    <li>Energy levels are plotted as horizontal lines on some arbitrary vertical scale</li>
+    <li>Keeping A constant, Z increases left to right</li>
+    <li>Transitions between levels are represented by arrows
+        <ul>
+            <li>\(\beta^-\) decay is an arrow going bottom right</li>
+            <li>\(\gamma\) decay is an arrow straight down</li>
+        </ul>
+    </li>
+    <li>Many transitions from the same initial state can be allowed</li>
+</ul>"	Leo	1	"<img src=""Leo_1_nuclear-level-diagram.png"">"	Radioactivity
+11003	Alpha decay	"<ul>
+    <li>\(\alpha\) is a helium nucleus \(^{4}_{2}He\) emitted by heavy nuclei
+        \[(Z,A)\rightarrow(Z-2,A-4)+\alpha\]</li>
+    <li>Energetically advantageous because of the binding energy of the \(\alpha\)</li>
+    <li>Gamow and Condon explained them with quantum mechanical tunneling</li>
+    <li>These are monoenergetic and in the 4-9 MeV range</li>
+    <li>Because of the +2 charge, they have a short range in matter [cm in air]</li>
+    <li>Sources need to be very thin to allow the alpha particles to escape</li>
+    <li><b>Am-241, Po-210, Pu-239</b></li>
+</ul>"	Leo	1	"<img src=""Leo_1_alpha-emitters.png"">"	Radioactivity
+11004	Beta decay	"<ul>
+    <li>\(\beta^-\) is an electron emitted by nuclei with excess neutrons
+        \[(Z,A)\rightarrow(Z+1,A)+e^-+\bar{\nu}_e\]</li>
+    <li>\(\beta^+\) is a positron emitted by nuclei with excess protons
+        \[(Z,A)\rightarrow(Z-1,A)+e^++\nu_e\]</li>
+    <li>These are in the 0.5-3 MeV range and NOT monoenergetic because of the neutrino</li>
+    <li>In many cases the nucleus is left in an excited state and undergoes gamma decay</li>
+    <li>Electrons lose energy fast (and \(e^+\) annihilate) so thin sources are needed </li>
+    <li><b>\(\beta^-\):C-14, P-32, S-35, Sr-90/Y-90</b></li>
+    <li><b>\(\beta^+\):C-11, F-18, Na-22</b></li>
+</ul>"	Leo	1	"<img src=""Leo_1_beta-emitters.png"">"	Radioactivity
+11005	Electron capture	"An alternative to \(\beta^+\) decay for a proton heavy nucleus
+<ul>
+    <li>\(e^- + (Z,A) \rightarrow (Z-1,A) + \nu_e\)</li>
+    <li>Only a neutrino is emitted but the electron left a hole</li>
+    <li>X-rays or Auger electrons: hole is filled by an atomic electron</li>
+    <li><b>Fe-55, Cd-109, I-125</b></li>    
+</ul>"	Leo	1		Radioactivity
+11006	Production of gamma rays	"<ul>
+    <li>\(\gamma\) is an electromagnetic wave emitted by excited nuclei
+        \[(Z,A)^*\rightarrow(Z,A)+\gamma\]</li>
+    <li>These are in the 0.1-10 MeV range and monoenergetic and a source can produce multiple lines</li>
+    <li>Most excited states are result of a \(\beta\) decay</li>
+    <li>Sources can have some thickness to filter the \(\beta\)</li>
+    <li><b>Isomers:</b> Sometimes the transition is 'forbidden' and takes longer time</li>
+    <li><b>Co-60, Cs-137, Ba-133</b></li>
+</ul>
+An alternative is the annihilation of positrons
+<ul>
+    <li>\(e^+ + e^- \rightarrow 2\gamma\) with \(E_\gamma = 511 keV\)</li>
+    <li>For example a Na-22 source encapsulated in a container</li>
+</ul>"	Leo	1		Radioactivity
+11007	Internal conversion	"This is the \(\gamma\) decay transformed into electron emission
+<ul>
+    <li>The energy of an excited nucleus is transferred to an atomic electron</li>
+    <li>The electron is then emitted from the atom, carrying away the energy</li>
+    <li>The result is a monoenergetic spectrum at few hundred keV</li>
+</ul>"	Leo	1		Radioactivity
+11008	Auger electrons	"This is the \(x\) ray emission transformed into electron emission
+<ul>
+    <li>The energy of the \(x\) ray is transferred to an atomic electron</li>
+    <li>This process results in the emission of a monoenergetic electron</li>
+    <li>Only few keV and susceptible to self-absorption: hard to detect</li>
+    <li><b>Fe-55, Cd-109, I-125</b></li>
+</ul>"	Leo	1		Radioactivity
+11009	Neutron emission	"Two sources of neutrons:
+<ul>
+    <li>Spontaneous fission: heavy nuclei can split into fragments and a few neutrons
+    </li>
+    <li>Nuclear reactions: neutrons can be produced by bombarding a target with charged particles   
+    </li>
+</ul>"	Leo	1		Radioactivity
+11010	Neutron emission: spontaneous fission	"Spontaneous fission: heavy nuclei can split into fragments and a few neutrons
+<ul>
+    <li>Can occur in trans-Uranium elements with the release of neutrons with fission fragments</li>
+    <li>These fragments can decay \(\beta\) and \(\gamma\) so you need to envelop the source</li>
+    <li>Cf-252 is the most common, with a half-life of 2500 years</li>
+    <li>The spectrum is a Maxwellian up to 10 MeV 
+        \[dN/dE = \sqrt{E}exp(-E/\theta)\]</li>
+</ul>"	Leo	1		Radioactivity
+11011	Neutron emission: nuclear reactions	"Nuclear reactions: neutrons can be produced by bombarding a target with particles.
+
+<br><br>
+\((\alpha,n)\): You need a strong \(\alpha\) or \(\gamma\) source + a target like \(^9Be\).
+\[^9Be + \alpha \rightarrow ^{13}C^* \rightarrow 
+\begin{cases}
+^{12}C^{(*)}+n\\
+^8{Be}+\alpha+n\\
+3\alpha+n
+\end{cases}\]
+<ul>
+    <li>It has various modes, but the \(^{12}C^{(*)}+n\) is the most probable (with 4,44 MeV \(\gamma\)).</li>
+    <li>With \(^{241}Am\) \(\sim 70n/10^6\alpha\)</li>
+    <li>Spectrum has various lines + energy smearing of \(\alpha\)</li>
+    <li><b>Am-Be, Pu-Be</b></li>
+</ul>    
+\((\gamma,n)\): Targets for \((\gamma,n)\) are Beryllium and deuterium:
+\[^{9}Be\ \gamma \rightarrow ^8Be\ n;\  ^2H\ \gamma \rightarrow ^1H\ n\]
+<ul>
+    <li>\(\gamma\) are not slowed as much as \(\alpha\) so the spectrum is more monoenergetic</li>
+    <li>The yield is 1-2 orders of magnitude lower and there is a \(\gamma\) background</li>
+        <li><b>Sb-Be</b></li>
+
+</ul>"	Leo	1		Radioactivity
+11012	Activity of a radioactive source	"Mean number of decays per unit time measured in Becquerel (Bq) or Curie (Ci)
+<ul>
+    <li>\(1 Bq = 1\) decay per second</li>
+    <li>\(1 Ci = 3.7 \times 10^{10}\) decays per second, 1g of radium-226</li>
+    <li>Considers only the specific process, not the total radiation</li>
+</ul>"	Leo	1		Radioactivity
+11013	Radioactive decay law	"If the probability of decay per unit time is \(\lambda\), the number \(N\) of undecayed nuclei is exponential:
+\[\frac{dN}{dt}=-\lambda N;\  N(t)=N(0)e^{-\lambda t}\]
+If there are multiple decay modes, the total decay constant is the sum of their individual constants.
+<ul>
+    <li><b>Mean lifetime:</b> \(\tau=1/\lambda\), the time for \(N\) to fall to \(1/e\) of its initial value</li>
+    <li><b>Half-life:</b> \(T_{1/2}=\ln 2/\lambda=\tau\ln 2\), the time for \(N\) to halve</li>
+</ul>
+Activity is proportional to \(N\), so it follows the same exponential law."	Leo	1		Radioactivity
+11014	Fluctuations in radioactive decay	"For \(t\ll\tau\) the source activity is approximately constant. The number \(n\) of decays in repeated measurements follows a Poisson distribution:
+\[P(n;\mu)=\frac{\mu^n e^{-\mu}}{n!}\]
+where \(\mu\) is the mean number of counts in the interval.
+<ul>
+    <li>Standard deviation: \(\sigma=\sqrt{\mu}\)</li>
+    <li>Relative statistical uncertainty: \(\sigma/\mu=1/\sqrt{\mu}\)</li>
+</ul>
+Fluctuations arise because the decay is probabilistic."	Leo	1		Radioactivity
+11015	Radioactive decay chains	"In a chain \(A\rightarrow B\rightarrow C\), with \(C\) stable, each nuclide decays with its own decay constant. The daughter \(B\) is both produced by \(A\) and lost through its own decay:
+\[\frac{dN_A}{dt}=-\lambda_A N_A\]
+\[\frac{dN_B}{dt}=\lambda_A N_A-\lambda_B N_B\]
+The activity of \(B\) is \(\lambda_B N_B\), not \(dN_B/dt\), because \(dN_B/dt\) also includes production from \(A\).
+<ul>
+    
+    <li>If \(\lambda_B>\lambda_A\), the daughter-to-parent activity ratio approaches a constant (transient equilibrium); when \(\lambda_B\gg\lambda_A\), it approaches 1 (secular equilibrium).</li>
+    <li>If \(\lambda_B<\lambda_A\), the daughter-to-parent activity ratio keeps increasing rather than reaching equilibrium.</li>
+</ul>"	Leo	1	"<img src=""Leo_1_radioactive-chains.png"">"	Radioactivity
+11016	Radioisotope production by irradiation	"Irradiating a target isotope \(A\) can produce radioactive isotope \(B\), which then decays to \(C\). For constant particle flux \(\Phi\), reaction cross section \(\sigma\), the production rate is \(\lambda_{\mathrm{prod}}=\sigma\Phi\).
+<ul>
+    <li>Including depletion of the target:
+        \[\frac{dN_A}{dt}=-\lambda_{\mathrm{prod}}N_A\]
+        \[\frac{dN_B}{dt}=\lambda_{\mathrm{prod}}N_A-\lambda_BN_B\]</li>
+    <li>The yield is maximal at \(t_{\max}=\frac{\ln(\lambda_B/\lambda_{\mathrm{prod}})}{\lambda_B-\lambda_{\mathrm{prod}}}\).</li>
+</ul>
+If target depletion is negligible, production is approximately constant and \(N_B\) instead approaches a saturation value as production balances decay."	Leo	1	"<img src=""Leo_1_radioactive-chains.png"">"	Radioactivity
+12002	Cross section of a nuclear reaction	"Measure the probability of the reaction to occur
+<ul>
+    <li></li>
+    <li></li>
+</ul>
+The total cross section is the integral of the differential cross section over all solid angles:
+\[\sigma=\int d\Omega \frac{d\sigma}{d\Omega}\]
+Normally the interaction is with a slab of material of thickness \(dx\) and number density \(n\). The probability of interaction is \(dP=n\sigma dx\). The mean free path is \(\lambda=1/n\sigma\)."	Leo	2		Interaction
+12003	Mean Free Path	"If \(P(x)\) is the probability of not interacting within \(x\), and \(w dx\) the probability of interacting in the interval \(dx\)
+\[P(x+dx)=P(x)(1-w dx)\rightarrow P=e^{-w x}\]
+So the mean free path, the distance travelled before interacting, is
+\[\lambda=\frac{\int x P(x) dx}{\int P(x) dx}=\frac{1}{w}=\frac{1}{n\sigma}\]
+The last part connects \(\lambda\) to the cross section of the interaction and the number density of the target.
+So the survival probability is also 
+\[P(x)=e^{-x/\lambda}=e^{-x n \sigma}\]."	Leo	2		Interaction
+12004	Surface density	"Surface density or mass thickness is the number of atoms per unit area, and is used to describe thin targets. It is defined as
+\[\rho_s=\int \rho dx=\rho\Delta x\]
+where \(\rho\) is the number density of the target and \(\Delta x\) its thickness. This normalize materials with different densities.
+<p>Equal mass thicknesses materials will have roughly the same effect on radiation because \(Z/A\) is resonable constant.Iindeed if \(d\epsilon=dx\rho\)</p>
+\[\left.\frac{dE}{d\epsilon}\right|_{bethe} = \frac{1}{\rho} \left.\frac{dE}{dx}\right|_{bethe} = z^2\frac{Z}{A}f(\beta,I)\]"	Leo	2		Interaction
+12005	Energy loss of heavy charged particles	"Charged particles lose energy and are deflected when traveling through matter:
+<ul>
+    <li>Inelastic collisions with atomic electrons</li>
+    <li>Elastic collisions with atomic nuclei</li>
+    <li>Cherenkov radiation</li>
+    <li>Nuclear reactions</li>
+    <li>Bremsstrahlung</li>
+</ul>
+Heavy particles behave differently than \(e^\pm\).
+For heavy charged particles, the main energy loss mechanism is inelastic collisions with atomic electrons:
+<ul>
+    <li>soft: result in exxcitation</li>
+    <li>hard: result in ionization (\(\delta\)-rays)</li>
+</ul>"	Leo	2		Interaction
+12006	Energy loss: Bohr's formula	"<p>
+      Consider a heavy charged particle (charge \(ze\), velocity \(v\))
+      passing a stationary electron at impact parameter \(b\).
+      Using the Coulomb electric field and the impulse approximation,
+      the energy transferred to the electron is:
+    </p>
+
+    \[
+    \Delta E(b)=\frac{2z^2e^4}{m_ev^2b^2}
+    \]
+
+    <p>
+      Consider a medium with \(n_e\) electrons per unit volume.
+      Integrating over cylindrical shells of impact parameter \(b\),
+      between a minimum and maximum impact parameter, gives:
+    </p>
+
+    \[
+    -\frac{dE}{dx}
+    =
+    \frac{4\pi z^2e^4n_e}{m_ev^2}
+    \ln\left(\frac{b_{\max}}{b_{\min}}\right)
+    \]
+
+    <ul>
+      <li>Classical Bohr treatment: approximately valid for heavy non-relativistic particles.</li>
+      <li>\(\sim z^2\) \(\sim 1/v^2\)</li>
+    </ul>"	Leo	2		Interaction
+12007	Energy loss: Bethe-Bloch formula	"<p>The mean energy loss per unit length of a heavy charged particle is described by the Bethe-Bloch formula:</p>
+    
+    <div style=""font-size: 70%;"">
+    \[
+    -\frac{dE}{dx} =
+    K \rho \frac{Z}{A}\frac{z^2}{\beta^2}
+    \left[
+    \ln\left(
+    \frac{2m_ec^2\beta^2\gamma^2T_{\max}}{I^2}
+    \right)
+    -2\beta^2
+    \right]
+    \]
+    </div>
+    <p>Where:</p>
+    <ul>
+      <li>\(K=4\pi N_A r_e^2m_ec^2\): Bethe constant.</li>
+      <li>\(z\): charge number of the incident particle.</li>
+      <li>\(Z/A\): atomic number/mass of the absorber.</li>
+      <li>\(T_{\max}\): maximum transferable kinetic energy.</li>
+      <li>\(I\): mean excitation energy of the absorber.</li>
+    </ul>
+
+    <p>Important:</p>
+    <ul>
+      <li>At intermediate energies, energy loss approximately scales as \(1/\beta^2\).</li>
+      <li>At high energies, the density effect limits the relativistic rise, producing a plateau.</li>
+    </ul>"	Leo	2		Interaction
+12008	Energy loss: corrections to Bethe-Bloch	"<p>Correction terms:</p>
+  <div style=""font-size: 70%;"">
+  \[
+    -\frac{dE}{dx} =
+    K \rho \frac{Z}{A}\frac{z^2}{\beta^2}
+    \left[
+    \ln\left(
+    \frac{2m_ec^2\beta^2\gamma^2T_{\max}}{I^2}
+    \right)
+    -2\beta^2
+    -\delta
+    -2\frac{C}{Z}
+    \right]
+  \]
+  </div>
+    <ul>
+      <li>Density effect \(\delta\): the particle at high energies will polarize the medium and distant electrons will be shielded.</li>
+      <li>Shell correction \(C/Z\): at low velocities the atomic electrons are no more stationary.</li>
+      <li>Barkas correction: accounts for higher-order effects depending on the sign of the projectile charge.</li>
+      <li>Bloch correction: accounts for higher-order quantum-mechanical effects.</li>
+    </ul>"	Leo	2		Interaction
+12009	Mean excitation potential	"<p>The mean excitation potential \(I\) is a characteristic energy of the absorber material that appears in the Bethe-Bloch formula.</p>
+<ul>
+    <li>Basically is the average orbital frequency \(\bar{\nu}\) from the Bohr formula.</li>
+    <li>It represents the average energy required to ionize an atom in the medium.</li>
+    <li>Its value depends on the electronic structure of the material and it is very hard to evaluate.</li>
+</ul>
+An empirical formula for \(I\) is given by:
+\[\frac{I}{Z}=12+\frac{7}{Z}\ \mathrm{eV}\]"	Leo	2		Interaction
+12010	Bragg peak	"<p>The Bethe-Bloch has few energy regions</p>
+<ul>
+    <li>At very low energies the formula doesn't hold and depends on the particle.</li>
+    <li>The energy loss is proportional to \(1/\beta^2\).</li>
+    <li>Minimum ionization happens around \(\beta\gamma \approx 3\) and \(dE/dx\approx 2\ MeV/cm^2\) .</li>
+    <li>Then increases logarithmically, while the density correction mitigates the increase.</li>
+</ul>
+  Bragg peak: For heavy particles, the slower they go the more energy they lose, until they start collecting atomic electrons and have a sharp drop in energy loss. This produces a peak in the energy loss curve, called the Bragg peak.
+  <p>For \(\beta < 0.05\) the Bethe-Bloch is not suitable and there are various empirical formulas and theory, like the Lindhard.</p>"	Leo	2		Interaction
+12011	\(dE/dx\) scaling and mixtures	"Considering particles in the same material, the Bethe-Bloch becomes:
+  \[\frac{dE}{dx}\propto z^2f(\beta)\propto z^2g\left(\frac{T_{kinetic}}{m_{particle}}\right)\]
+  So if we now change particle
+  \[\frac{dE_2}{dx}=\frac{dE_1}{dx} \frac{z_2^2}{z_1^2} T_2\frac{m_1}{m_2}\]
+  If we have a mixture of materials we weight them by fractional electron density \(w_i\), evaluated with the number of atoms \(a_i\) of atomic mass \(A_i\):
+  \[\frac{1}{\rho}\frac{dE}{dx}=\sum_i \frac{w_i}{\rho_i}\left(\frac{dE}{dx}\right)_i;\ w_i=\frac{a_i A_i}{\sum a_j A_j}\]"	Leo	2		Interaction
+12012	Channeling	"When the material has a structure, like a crystal, the energy loss is not symmetric.
+  A particle traveling along a crystallographic axis encouters less electrons and loses less energy.
+  This depends highly on the orientation and the incoming angle of the particle."	Leo	2		Interaction
+12013	Range	"<p>How far can a particle penetrates? The interaction process is stochastic so there is a 'gaussian' distribution, the <i>range struggling</i>. 
+  The mean of this Gaussian is the <i>mean range</i> of the particle.</p>
+
+  Most often we want the amount of material to STOP the particles. An approximation is the <i>extrapolated range</i>, ignoring the multiple scattering. 
+  A semi-empirical formula is often used.
+  \[R=R_0(T_{min})+\int_{T_{min}}^{T_0} \frac{dE}{dx}^{-1} dE\]
+  To find the trend we can start from an approximation of the Bethe-Bloch
+  \[\frac{dE}{dx}\propto \frac{K}{\beta^2}\propto \frac{K m}{2T} \rightarrow R\propto T^2\]
+  Different particles in the same material have a scaling for \(dE/dx\)
+  This means there is a scaling also for the range
+  \[R_2=\frac{z_1^2}{z_2^2} \frac{m_2}{m_1} R_1\left(T_2\frac{m_1}{m_2}\right)\]"	Leo	2		Interaction
+12014	Cherenkov radiation	"<ul>
+    <li>A charged particle emits Cherenkov radiation when its velocity in a medium exceeds the phase velocity of light in that medium with refractive index \(n\):
+    \[\beta > \frac{1}{n}\]</li>
+
+    <li>This produces a cone of light around the particle's trajectory, which in an infinite medium is at an angle \(\theta_C\):
+    \[\beta t\cos\theta_C=c/n(\omega)t\]
+    </li>
+
+    <li>The energy radiated per frequency and angle is more complex and presents a pattern similar to Fraunhofer diffrection centered in \(\cos\theta_C\). NB This is already included in the Bethe-Bloch.
+    \[\frac{dE}{d\omega d\Omega} \propto \sin^2\theta\left[\frac{\omega L}{\theta}\frac{\sin \xi(\theta)}{\xi(\theta)}\right]^2\]
+    </li> 
+  </ul>"	Leo	2		Interaction
+12015	Cherenkov radiation: amount of \(\gamma\)s	"<ul>
+    <li>The Frank-Tamm formula describes the number of emitted photons per unit path length and wavelength:
+    \[\frac{d^2N}{dx\,d\lambda}=
+    \frac{2\pi\alpha z^2}{\lambda^2}
+    \left(1-\frac{1}{n^2\beta^2}\right)\]
+    where \(\alpha\) is the fine-structure constant and \(z\) is the particle charge in units of \(e\). Looking at the typical range of detectors (350-500 nm) we find
+    \[dN/dx \approx 500 z^2\sin\theta_C\ \gamma/cm\]</li>
+
+    <li>Since shorter wavelengths are emitted more intensely (\(\propto 1/\lambda^2\)), Cherenkov radiation is typically blue.</li>
+  </ul>"	Leo	2		Interaction
+12016	Energy loss for \(\beta\) particles	"Like heavy particles they do suffer from collision energy loss but have also Bremsstrahlung.
+<ul>
+    <li>Bremsstrahlung: the radiation due to the scattering in the nuclear field. This becomes dominat above 10 MeV.</li>
+    <li>Total energy loss is the sum of the two components
+    \[\left.\frac{dE}{dx}\right|_{tot}=\left.\frac{dE}{dx}\right|_{rad}+\left.\frac{dE}{dx}\right|_{collision}\]
+    </li>
+</ul>"	Leo	2		Interaction
+12017	\(\beta\): Collision loss	"The Bethe-Bloch is the starting point but
+<ul>
+    <li>These particles are deflected</li>
+    <li>Electrons are indistinguishabile</li>
+</ul>"	Leo	2		Interaction
+12018	\(\beta\): Bremsstrahlung	"<p>Given the emission probability is \(\sigma\propto 1/m^2\), light particles are the only with consisten radiation below 100 GeV. A muon for example you get \((m_\mu/m_e)^2=200^2\) less radiation.</p>
+  <p>Screening</p>
+<ul>
+    <li></li>
+    <li></li>
+</ul>
+<p>\(\beta\beta\): to account for the interaction of the particle with the atomic electrons we need to replace \[Z^2\Rightarrow Z(Z+1)\]</p>"	Leo	2		Interaction
+12019	Cricital energy	"<p>This is the energy at wich the radiation loss equals the collision loss. Above, the radiation will dominate. 
+  An aproximate formula is:</p>
+  \[E_c\approx\frac{800\ MeV}{Z+1.2}\]"	Leo	2		Interaction
+12020	Radiation lenght	"<p>The distance over wich the energy is reduced by a factor \(1/e\) only by radiation.</p>
+  \[L_{rad}=\frac{700\ g/cm^2A}{Z(Z+1)\ln(287/\sqrt{Z})}\]
+  <p>For mixed materials we can use the Bragg rule</p>
+  \[\frac{1}{L}=\sum w_i\frac{1}{L_i}\]"	Leo	2		Interaction
+13001	Radiation exposure	"<p>The exposure is measured in Roentgen, the quantity of x-rays producing an ionization of 1 esu/cm3.
+    This is defined for photons in air.
+    </p>
+    \[Exposure = \int\frac{\Gamma A}{d^2}dt,\ 1\ R = 2.58\times10^{-4}\ C/kg\]
+    Here A is the activity, d the distance and \(\Gamma\) the exposure rate constant, which depends on the decay scheme."	Leo	3		rad-protection
+13002	Absorbed Dose	"<p>The total energy absorbed per unit mass and is a fundamental parameter in radiological protection. 
+    It is measured in Gray (Gy)</p>
+    \[1\ Gy= 1\ J/kg = 100\ rad\]
+    This gives no indication of the rate at which the irradiation occurred nor the specific type of radiation."	Leo	3		rad-protection
+13003	Relative Biological Effectiveness	"<p>Biological damage caused by radiation is a strong function of the specific radiation type and its energy.
+    Each radiation type is assigned a radiation weighting factor \(w\)</p>
+
+    <table>
+    <tr><th>Radiation</th><th>\(w_R\)</th></tr>
+    <tr><td>\(\gamma,\ \mu,\ \beta\)</td><td>1</td></tr>
+    <tr><td>n (\(<10\,keV\))</td><td>5</td></tr>
+    <tr><td>n (\(10-100\,keV\))</td><td>10</td></tr>
+    <tr><td>n (\(100\,keV-2\,MeV\))</td><td>20</td></tr>
+    <tr><td>n (\(2-20\,MeV\))</td><td>10</td></tr>
+    <tr><td>n (\(E>20\,MeV\))</td><td>5</td></tr>
+    <tr><td>p, \(\pi^\pm\)</td><td>2</td></tr>
+    <tr><td>\(\alpha\) and heavier </td><td>20</td></tr>
+    </table>"	Leo	3		rad-protection
+13004	Equivalent Dose	"<p>A normalized measure of the biological effect suffered by a tissue, calculate multiplying the value of the absorbed dose by the radiation weighting factor:</p>
+    \[H_T = w_R\times D_R\]
+
+    If more than one radiation type is present, the sum of the absorbed doses for each radiation type weighted by the corresponding \(w\)
+    \[H_T = \sum w_i\times D_i\]
+
+    Measured in Sievert, which is the same dimension as the Gray but indicate it's normalized with \(w\).
+
+    <p>1 Sv of \(\alpha\) has the same effect as 1 Sv of \(\gamma\)</p>
+    \[1\ Sv=100\ rem\]"	Leo	3		rad-protection
+13005	Effective Dose	"<p>The probability of developing biological effects depends on the specific organ, so we use a  <i>tissue weighting factor</i> \(w_T\).
+    Using this we can create an Effective dose:</p>
+    \[E=\sum w_T H_T;\ \sum w_T=1\]
+
+    <table>
+    <tr><th>Tissue</th><th>weight</th></tr>
+    <tr><td>&nbsp;&nbsp;Marrow, colon, lung, breast</td><td>0.12</td></tr>
+    <tr><td>&nbsp;&nbsp;Gonads</td><td>0.08</td></tr>
+    <tr><td>&nbsp;&nbsp;Bladder, liver, thyroid</td><td>0.04</td></tr>
+    <tr><td>&nbsp;&nbsp;Bone surface, brain, skin</td><td>0.01</td></tr>
+    </table>"	Leo	3		rad-protection
+13006	Enviromental doses	"<p>We are constantly bathed in radiation coming from a variety of natural and artificial sources. 
+    These may vary by as much as a factor 2 or 3 depending on the region.</p>
+    <table>
+    <tr><th>Source of exposure</th><th>Average dose (mSv/yr)</th></tr>
+    <tr><td>&nbsp;&nbsp;Overall</td><td>2.4</td></tr>
+    <tr><td>&nbsp;&nbsp;Cosmic rays</td><td>0.4</td></tr>
+    <tr><td>&nbsp;&nbsp;10-hour flight</td><td>0.03</td></tr>
+    <tr><td>&nbsp;&nbsp;1 chest X-ray</td><td>0.05</td></tr>
+
+    </table>"	Leo	3		rad-protection
+13007	Biological effects of radiation	"<p>Ionization can damage living cells directly by breaking the chemical bonds (particularly DNA), or indirectly by creating chemical radicals from water molecules in the cells which then attack the biological molecules chemically</p>
+
+    <p>The amount and the period of time during which we are expose have different results.</p>"	Leo	3	"<img src=""Leo_3_radiation-effects.png"">"	rad-protection
+13008	High Doses in a Short Time	"<p>Exposure to a high dose of radiation over a short period can cause immediate biological damage, known as <i>acute radiation syndrome (ARS)</i>.</p>
+
+    <p>The severity depends on the total absorbed dose and the volume of the body exposed.</p>
+
+    <ul>
+        <li>Damage to bone marrow, reducing blood cell production.</li>
+        <li>Damage to the gastrointestinal system.</li>
+        <li>At very high doses, damage to the central nervous system.</li>
+    </ul>
+
+    <p>These are <i>deterministic effects</i>: they have a threshold dose, and their severity increases with dose.</p>"	Leo	3		rad-protection
+13009	Low-level doses	"<p>Low doses ( < 100 mGy) generally do not cause immediate symptoms, but they may increase the probability of developing cancer later in life.</p>
+
+    <p>These are called <i>stochastic effects</i>:</p>
+    <ul>
+        <li>No assumed threshold dose for radiation protection.</li>
+        <li>The probability of the effect increases with dose.</li>
+        <li>The severity of the effect does not depend on the dose.</li>
+    </ul>
+
+    <p>The Linear No-Threshold (LNT) model assumes that cancer risk increases linearly with dose, even at low doses.</p>"	Leo	3		rad-protection
+13010	Dose limits	"<p>Dose limits are established by the International Commission on Radiological Protection (ICRP) to protect workers and the general public from excessive radiation exposure.</p>
+
+    <table>
+        <tr><th>Exposure group</th><th>Effective dose limit</th></tr>
+        <tr><td>Occupational</td><td>20 mSv/yr (over 5 yrs)</td></tr>
+        <tr><td>General public</td><td>1 mSv/yr</td></tr>
+    </table>
+
+    <p>Additional rules:</p>
+    <ul>
+        <li>Occupational exposure must not exceed 50 mSv in any single year.</li>
+        <li>Medical exposure of patients is not subject to these dose limits; it is instead governed by justification and optimization.</li>
+    </ul>"	Leo	3		rad-protection
+13011	Radiation shielding	"<p>Radiation exposure can be reduced using three basic principles:</p>
+    <ul>
+        <li><b>Time:</b> Minimize the time spent near the source.</li>
+        <li><b>Distance:</b> Increase the distance from the source. For a point source, intensity decreases as \(1/d^2\).</li>
+        <li><b>Shielding:</b> Place an absorbing material between the source and the exposed person.</li>
+    </ul>
+
+    <p>Different radiation types require different shielding materials:</p>
+    <ul>
+        <li>\(\alpha\), fragments: High density to maximize \(dE/dx\)</li>
+        <li>\(\beta\): Low-Z materials to avoid Bremsstrahlung, followed by high-Z to stop the one produced</li>
+        <li>\(\gamma\): High-Z materials, like Lead or thick concrete.</li>
+        <li>Neutrons: Hydrogen-rich materials to slow them, such as water or polyethylene. Boron or Lithium to capture them. Additionally a high-Z to absorb \(\gamma\)s</li>
+    </ul>"	Leo	3		rad-protection
+13012	External vs Internal Exposure	"<p><b>External exposure:</b> The radiation source is outside the body. Exposure stops when the person moves away from the source or the source is removed or shielded.</p>
+
+    <p><b>Internal exposure:</b> Radioactive material enters the body through inhalation, ingestion, or wounds. The material can irradiate tissues from inside the body until it is eliminated or decays.</p>
+
+    <ul>
+        <li>External exposure can often be reduced with distance and shielding.</li>
+        <li>Internal exposure is prevented mainly by controlling contamination and avoiding intake.</li>
+        <li>Alpha emitters are particularly concerning when radioactive material enters the body.</li>
+    </ul>
+
+    <p><b>Important:</b> Exposure means irradiation; contamination means radioactive material is present where it is not wanted. Contamination can lead to internal exposure.</p>"	Leo	3		rad-protection
+13013	ALARA Principle	"<p><b>ALARA</b> means <i>As Low As Reasonably Achievable</i>. Radiation doses should be kept as low as reasonably achievable, taking economic and societal factors into account.</p>
+
+    <p>It is the principle of <b>optimization</b> in radiation protection.</p>
+
+    <ul>
+        <li><b>Time:</b> Minimize time spent near radiation sources.</li>
+        <li><b>Distance:</b> Maximize distance from the source.</li>
+        <li><b>Shielding:</b> Use suitable shielding to reduce exposure.</li>
+    </ul>
+
+    <p>ALARA applies even when doses are below regulatory limits. Dose limits are not targets to be reached.</p>"	Leo	3		rad-protection
+15001	Fundamentals of a detector	"Basic principle: the transfer the radiation energy to the detector mass where it is converted into electrical impulses, which can be recorded or treated.
+<ul>
+    <li>Charged particles: energy to matter through direct collision with the atomic electrons inducing excitation or ionization of the atoms</li>
+    <li>Neutral particles: must first undergo some sort of reaction producing charged particles</li>
+</ul>"	Leo	5		Detectors
+15002	Key parameters of a detector	"All detectors have these key parameters
+<ul>
+    <li>Efficiency: Fraction of incident radiation that is detected</li>
+    <li>Sensitivity: The signal produced per unit radiation input</li>
+    <li>Resolution: Ability to distinguish between different energy levels</li>
+    <li>Response time: Time it takes for the detector to respond to an incident particle</li>
+    <li>Dead time: Time during which the detector is unable to respond to a new event</li>
+    <li>Background rate: Rate of false signals or noise</li>
+</ul>"	Leo	5		Detectors
+15003	Sensitivity of a detector	"It's the capability of producing a usable signal for a given type of radiation and energy. Depends on different aspects:
+<ul>
+    <li>The cross section for ionizing reactions</li>
+    <li>The detector mass</li>
+    <li>The inherent detector noise</li>
+    <li>The protective material surrounding the sensitive volume</li>
+</ul>"	Leo	5		Detectors
+15004	Response of a detector	"The response is the relation between the radiation energy and the total charge or pulse height of the output signal
+<ul>
+    <li>The pulse height and charge depend on the energy deposited and collected</li>
+    <li>In general it depends on the radiation, on the energy, and can be non linear</li>
+    <li>[Example: organic scint are linear for \(\beta\) and non linear for \(p\)]</li>
+</ul>"	Leo	5		Detectors
+15005	Energy resolution of a detector	"This is the extent to which the detector can distinguish two close lying energies
+<ul>
+    <li>Evaluated measuring a monoenergetic event and seying the 'gaussian' spectrum</li>
+    <li>\(R=\Delta E/E\), with \(\Delta E\) the FWHM or the \(\sigma\) [usually in %]</li>
+</ul>"	Leo	5		Detectors
+15006	Energy resolution and Fano factor of a detector	"Lets assume \(w\) is the average energy to produce an ionization, and \(E\) is the energy deposited in the detector. So the number of ionization is on average \(J=E/w\). How much does this number fluctuate? And how does this affect the energy resolution?
+<ul>
+    <li>If the particles scatters out: it follows a Poisson distribution with \(\sigma^2 = J\) so 
+        \[R=2.35\frac{\sqrt{J}}{J}=2.35\sqrt{\frac{w}{E}}\]</li>
+    <li>If the full energy is absorbed: it is NOT Poisson, and we need to change it \(\sigma^2 = FJ\) 
+        \[R=2.35\frac{\sqrt{FJ}}{J}=2.35\sqrt{\frac{Fw}{E}}\]</li>
+    <li>This Fano factor \(F\) is a property of the material and is usually \(< 1\)</li>
+</ul>"	Leo	5		Detectors
+15007	Response function and time of a detector	"The response function is the spectrum resulting from monoenergetic beams
+<ul>
+    <li>They are determined by the different physical processes involved</li>
+    <li>Depend on the type of radiation and the detector characteristics</li>
+</ul>
+Take an example:
+<ul>
+    <li>Electrons completely stopped give rise to a gaussian spectrum</li>
+    <li>Electrons scattering/emitting bremsstrahlung create a tail on the left side of the involved</li>
+</ul>
+Overall the detector Measurement is a convolution of the physical Spectrum of the processes and the detector Response.
+\[M(E)=\int R(E',E) S(E') dE'\]
+The time it takes for the detector to respond to an incident particle and the time during which the detector is unable to respond are: Response time and Dead time."	Leo	5		Detectors
+15008	Efficiency of a detector	"We distinguish two types of efficiency: Absolute/Total and Intrinsic.
+<ul>
+    <li>Intrinsic efficiency: The fraction of particles that are detected out of the ones reaching the sensitive volume</li>
+    <li>Geometric acceptance: The probability that a particle will get to the detector</li>
+    <li>Absolute efficiency: The overall fraction of particles that are detected 
+        \[Absolute = Intrinsic \times Geometric\]</li>
+</ul>
+The intrinsic efficiency tends to be high for charged particles, while for neutral particles it depends on the cross section of the interaction and the thickness of the detector."	Leo	5		Detectors
+15009	Dead time of a detector	"The finite time required to process an event by the detector, which may or may not remain sensitive to otherevents during this period leading to <i>pileup</i>.
+<ul>
+    <li>NON Extendable: the dead time is fixed and does not get extended by subsequent events<br>
+        If m is the real rate and k is the measured rate, then \(mT=k+mk\tau\) so 
+        \[k=\frac{mT}{1+m\tau}\]</li>
+    </li>
+    <li>Extendable: an arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
+        This gives the probability distribution \(P(t) = m \exp(-mt)\) so 
+        \[k = m T \exp(-m \tau)\]
+        For an observed rate \(k/T\) this gives two corresponding solutions for m
+</li>
+</ul>"	Leo	5	"<img src=""Leo_5_deadtime.png"">"	Detectors
+15010	How to measure the dead time of a detector	"Two sources method: for a NON Extendable detector, measure the count rate of two sources separately and then together.
+<ul>
+    <li>Cumbersome and time-consuming</li>
+    <li>Not very precise (10%) because \(\tau\) is a subtraction of two numbers</li>
+</ul>
+There are some alternative methods:
+<ul>
+    <li>Substitute one source with a pulse generator \(\rightarrow\) 1%</li>
+    <li>For electronics systems it can be done by injecting pulses from two oscillators</li>
+</ul>"	Leo	5	"<img src=""Leo_5_deadtime-measurement.png"">"	Detectors
+15011	Signal formation in detectors	"The general process through which radiation is converted into a measurable electrical signal:
+<ul>
+    <li><b>Energy deposition:</b> Radiation transfers energy to the sensitive material</li>
+    <li><b>Excitation / ionization:</b> Produces excited states or free charge carriers</li>
+    <li><b>Signal generation:</b> Light or charge is produced depending on the detector type</li>
+    <li><b>Collection:</b> Photons or charge carriers are collected</li>
+    <li><b>Readout:</b> The signal is amplified and processed into a measurable electrical pulse</li>
+</ul>
+The exact mechanism depends on the detector technology."	Leo	5		Detectors
+15012	Pulse mode vs current mode	"Two main operating modes for radiation detectors:
+<ul>
+    <li><b>Pulse mode:</b> Each interaction produces an individual electrical pulse
+        <ul>
+            <li>Number of pulses gives the event count</li>
+            <li>Pulse amplitude can provide information about deposited energy</li>
+            <li>Requires sufficiently separated events</li>
+        </ul>
+    </li>
+    <li><b>Current mode:</b> Measures the average electrical current generated by many interactions
+        <ul>
+            <li>Individual events are not resolved</li>
+            <li>Current is proportional to the average energy deposition rate, under suitable conditions</li>
+            <li>Useful at high radiation intensities</li>
+        </ul>
+    </li>
+</ul>"	Leo	5		Detectors
+15013	Counting statistics and Poisson fluctuations	"Independent radiation detection events follow Poisson statistics.
+<ul>
+    <li>For an average number of events \(N\), the variance is \(\sigma_N^2=N\)</li>
+    <li>Standard deviation:
+        \[
+        \sigma_N=\sqrt{N}
+        \]
+    </li>
+    <li>Relative statistical uncertainty:
+        \[
+        \frac{\sigma_N}{N}=\frac{1}{\sqrt{N}}
+        \]
+    </li>
+</ul>
+Consequences:
+<ul>
+    <li>Statistical uncertainty decreases as the number of events increases</li>
+    <li>To reduce relative uncertainty by a factor of 2, we need 4 times more events</li>
+    <li>For a constant counting rate, longer acquisition times improve statistical precision</li>
+</ul>"	Leo	5		Detectors
+15014	Spatial resolution of a detector	"The ability to distinguish two nearby interaction positions.
+<ul>
+    <li>Determines how precisely the position of an interaction can be reconstructed</li>
+    <li>Depends on detector geometry and segmentation</li>
+    <li>Also depends on charge/light diffusion and collection</li>
+    <li>Readout granularity and electronic noise can limit the resolution</li>
+</ul>
+A smaller spatial resolution value corresponds to better position measurement."	Leo	5		Detectors
+15015	Detection threshold and dynamic range	"<ul>
+    <li><b>Detection threshold:</b> Minimum signal or deposited energy that can be reliably distinguished from background noise
+        <ul>
+            <li>Depends on electronic noise and the signal-to-noise ratio</li>
+            <li>Signals below threshold may not be detected</li>
+        </ul>
+    </li>
+    <li><b>Dynamic range:</b> Range of input signals or energies over which the detector operates properly
+        <ul>
+            <li>Lower limit is determined by noise and detection threshold</li>
+            <li>Upper limit is determined by saturation and detector/readout limitations</li>
+        </ul>
+    </li>
+</ul>"	Leo	5		Detectors
+17001	Generals on scintillators	"<ul>
+    <li>Scintillating material coupled to PMT/SiPM + amplification</li>
+    <li>As radiation passes through the scintillator, it excites the atoms and molecules causing light to be emitted</li>
+    <li>Somewhat linear in energy, so decent spectrometers</li>
+    <li>Very good timing resolution and recovery</li>
+    <li>Some have <b>pulse shape discrimination</b> based on the temporal characteristics of the emitted light</li>
+    <li>Luminescence can be fluorescence (\(10^{-8}s\)) or phosphorescence/afterglow</li>
+</ul>"	Leo	7		Scintillators
+17002	Scintillator signals	"<ul>
+    <li><b>Time:</b> Usually very fast (1-10 ns up to 1 ms)</li>
+    <li><b>Shape:</b> \(A e^{-t/\tau}\) or \(A e^{-t/\tau_1}+B e^{-t/\tau_2}\)</li>
+    <li><b>Components:</b> Fast and slow components depend on the scintillator type</li>
+</ul>
+Additional properties of a good scintillator:
+<ul>
+    <li>high efficiency for conversion of exciting energy to fluorescent radiation</li>
+    <li>transparency to its own fluorescent radiation</li>
+    <li>emission in a spectral range consistent with the spectral response of existing PMT</li>
+</ul>"	Leo	7		Scintillators
+17003	Type of scintillators	"<ul>
+    <li><b>Organic scintillators:</b> The scintillation mechanism is based on the excitation of \(\pi\) electrons in the benzene rings
+        <ul>
+            <li>Crystals: anthracene (\(C_{14}H_{10}\))</li>
+            <li>Liquid: (\(C_aH_bN_cO_d\)), 3 g/L in toluene or benzene</li>
+            <li>Plastics: (\(C_aH_bN_cO_d\)), 10 g/L in polyvinyl</li>
+        </ul>
+    </li>
+    <li><b>Inorganic scintillators:</b>
+        <ul>
+            <li>Alkali halides: NaI(Tl), BGO</li>
+            <li>Glasses: boron silicates</li>
+            <li>Noble elements: Xe, Kr</li>
+        </ul>
+    </li>
+</ul>"	Leo	7		Scintillators
+17004	Organic scintillators	"<ul>
+    <li>Aromatic hydrocarbon compounds containing linked or condensed benzene-ring structures
+        <ul>
+            <li>Crystals: anthracene (\(C_{14}H_{10}\))</li>
+            <li>Liquid: (\(C_aH_bN_cO_d\)), 3 g/L in toluene or benzene</li>
+            <li>Plastics: (\(C_aH_bN_cO_d\)), 10 g/L in polyvinyl</li>
+        </ul>    
+    </li>
+    <li>They are particularly fast</li>
+    <li>The scintillation mechanism is based on the excitation of \(\pi\) electrons in the benzene rings</li>
+    <li>They have Singlet (S, S*, ...) and Triplet (T, T*, ...) states
+        <ul>
+            <li>Additional fine structure due to vibration</li>
+            <li>Internal degradation down to S* or T* states (with no radiation)</li>
+            <li>S* to S (vibrational) is less energetic than S to S* \(\rightarrow\) transparency</li>
+            <li>T to S is forbidden, so it creates the slow component</li>
+        </ul>
+    </li>
+</ul>"	Leo	7	"<img src=""Leo_7_organic-scint.png"">"	Scintillators
+17005	Inorganic scintillators	"<ul>
+    <li>Mostly crystals of Alkali metals + halides + activator impurities, otherwise glases (boron silicates) or noble elements </li>
+    <li>Examples are: NaI(Tl), CsI(Tl), \(Bi_4Ge_3O_{12}\), LXe, Kr</li>
+    <li>They are \(10^2\) slower than organic scintillators: 500 ns</li>
+    <li>Excitons or holes ionize the impurities, whose deexcitation produces light</li>
+</ul>"	Leo	7		Scintillators
+17006	Organic crystals	"<ul>
+    <li>Anthracene \(C_{14}H_{10}\), trans-stilbene \(C_{14}H_{12}\) and naphthalene \(C_{10}H_8\)</li>
+    <li>Channeling effects their amplitude response making them anisotropic</li>
+    <li>Very durable but some are brittle and overall not easy to shape</li>
+    <li>Anthracene has the highest light output of all organic scintillators</li>
+</ul>"	Leo	7		Scintillators
+17007	Organic liquid scintillators	"<ul>
+    <li>Typically contain organic fluorescent molecules dissolved in a liquid carrier [3 g/L]
+        <ul>
+            <li>Carrier: aromatic hydrocarbons (benzene, toluene, xylene)</li>
+            <li>Fluorescent molecules: p-Terphenyl, PBD, PPO and POPOP (\(C_aH_bN_cO_d\))</li>
+        </ul>
+    </li>
+    <li>They offer good light output and fast response times</li>
+    <li>Can be easily loaded: Boron to increase neutron absorption or wavelength shifter</li>
+    <li>Extremely sensitive to impurities, like dissolved Oxygen</li>
+</ul>"	Leo	7		Scintillators
+17008	Plastic scintillators	"<ul>
+    <li>Most widely used scintillator type, typically contain organic fluorescent molecules dissolved in a polymer matrix [10 g/L]
+        <ul>
+            <li>Carrier: polyvinyl toluene, polyphenylbenzene and polystyrene</li>
+            <li>Fluorescent molecules: p-Terphenyl, PBD, PPO and POPOP (\(C_aH_bN_cO_d\))</li>
+        </ul>
+    </li>
+    <li>They offer good light output and even faster response times</li>
+    <li>The rise time cannot be ignored: \(N=Gaussian*exponential\)</li>
+    <li>Cheap, easy to make and shape</li>
+</ul>"	Leo	7		Scintillators
+17009	Inorganic crystals	"<ul>
+    <li>Alkali metals [Li, Na, K, Cs] + halides [F, Cl, Br, I] + activator impurities</li>
+    <li>Examples are: NaI(Tl), CsI(Tl), CsI(Na), CsF</li>
+    <li>Additionally the non alkali: \(Bi_4Ge_3O_{12}\) and \(BaF_2\)</li>
+    <li>They are \(10^2\) slower than organic scintillators: 500 ns</li>
+    <li>Well described by single or double exponential functions</li>
+    <li>They are hygroscopic and need to be hermetically sealed</li>
+    <li>They are very dense and have a high atomic number, so they are good for gamma detection</li>
+    <li>Excitons or holes ionize the impurities, whose deexcitation produces light</li>
+</ul>"	Leo	7	"<img src=""Leo_7_doping.png"">"	Scintillators
+17010	Glass scintillators	"<ul>
+    <li>Cerium activated lithium or boron silicates</li>
+    <li>Not particuarly sensitive but very resistent and used for neutron detection</li>
+    <li>Speed in between that of plastics and inorganic crystals and quite a low light output</li>
+</ul>"	Leo	7		Scintillators
+17011	Noble element scintillators	"<ul>
+    <li>Liquid or gaseous noble elements: Xe, Kr, Ar</li>
+    <li>Individual atoms are excited by ionizing radiation, so they are extremely fast 1 ns</li>
+    <li>Very high light output but often UV so you need wavelength shifter</li>
+    <li>Mixture of gases, high pressure or liquid/solid phase can be used</li>
+</ul>
+In MEG experiment, a liquid xenon scintillator is used to detect the 52.8 MeV photons from \(\mu^+ \to e^+ \gamma\) decay
+<ul>
+    <li>Incoming \(\gamma\) produces \(Xe^*\) and couples \(Xe^++e^-\)</li>
+    <li>Excimers are produced via \(Xe^* Xe Xe \rightarrow Xe^*_2 Xe\) and \(Xe^+_2+e^-\rightarrow Xe^*_2\)</li>
+    <li>Excimers decay \(Xe^*_2\rightarrow 2Xe+h\nu\) in VUV 180 nm </li>
+</ul>"	Leo	7		Scintillators
+17012	Light output of scintillators	"The light output is different for different types of particles even at the same energy
+<ul>
+    <li>Each has an average energy loss required for the creation of a photon</li>
+    <li>In general, this efficiency decreases for heavier particles</li>
+    <li>Optical coupling, PMT efficiency are also to be accounted for (0.3)</li>
+</ul>"	Leo	7	"<img src=""Leo_7_dE-to-gamma.png"">"	Scintillators
+17013	Scintillator linearity	"Light is roughly proportional to the deposited energy.
+<ul>
+    <li>Actually it depends on the radiation and its energy</li>
+    <li><b>Organic scintillators:</b> Birk's law (and higher-order corrections) accounts for quenching. The response starts linear and saturates at \(A/kB\).</li>
+    <li><b>Inorganic scintillators:</b> Generally more linear but corrections need to be added. Birk applies only in some ranges</li>
+</ul>"	Leo	7	"<img src=""Leo_7_birk.png"">"	Scintillators
+17014	Temperature effects on scintillators	"<ul>
+    <li>Generally a weak dependence on T at room temperatures</li>
+    <li>Organic scintillators are practically independent in [-60, 20]</li>
+    <li>Inorganic are more dependent: BGO improves 1% per 1C cooled</li>
+</ul>"	Leo	7		Scintillators
+17015	Pulse shape discrimination in scintillators	"We can distinguish between different particles by the shape of the emitted light pulse    
+<ul>
+    <li>When fast and slow depend strongly on \(dE/dx\) its aplicable</li>
+    <li>Fast and slow components arise from the deexcitation of different states of the scintillator</li>
+    <li>We can use the shape or the rising time of the integral</li>
+</ul>
+The effect depends on the material
+<ul>
+    <li>In alkali halides: high \(dE/dx\) makes excitons, which are the fast component</li>
+    <li>In organic: high \(dE/dx\) creates intermolecular interactions hindering the singlet (fast) component and increasing the slow one </li>
+</ul>"	Leo	7	"<img src=""Leo_7_pulse-discrimination.png"">"	Scintillators
+17016	Intrinsic response of scintillators to different radiation types	"<ul>
+    <li>Heavy ions
+    <ul>
+        <li>High ionization produces quenching and lowers the light output</li>
+        <li>Inorganic materials are preferred (still 0.5 light of electrons)</li>
+    </ul>
+    </li>
+    <li>Electrons
+    <ul>
+        <li>Efficiency is 100% for all, but multiple scattering is a limitation</li>
+        <li>Backscattering depends on Z, so organic scintillators (lower Z) are preferred</li>
+        <li>At very high E the energy loss becomes mostly bremsstrahlung so high Z is again good</li>
+    </ul>
+    </li>
+    <li>Gamma
+    <ul>
+        <li>More efficiently detected by high Z materials</li>
+        <li>Photoelectric \(\sim Z^5\) Compton \(\sim Z\) pair production \(\sim Z^2\)</li>
+    </ul>
+    </li>
+    <li>Neutrons
+    <ul>
+        <li>Requires a transfer of its energy to a particle capable of scintillation</li>
+        <li>High E: (n,p) recoil in (liquid) organic scintillators. Here the pulse discrimination helps reject the \(\gamma\)s</li>
+        <li>Low E: (n,\(\gamma\)) or (n,\(\alpha\)) in \(^6Li\) or \(^{10}B\). Liquid scintillators can be loaded with these and the pulse discrimination helps reject the \(\gamma\)s</li>
+    </ul>
+    </li>
+</ul>"	Leo	7		Scintillators
+17017	Energy resolution of scintillators	"Energy resolution describes the ability to distinguish two nearby energy peaks.
+
+\[
+R=\frac{\mathrm{FWHM}}{E}
+=2.355\frac{\sigma_E}{E}
+\]
+
+Main contributions:
+<ul>
+    <li><b>Photon statistics:</b> fluctuations in the number of scintillation photons produced</li>
+    <li><b>Photoelectron statistics:</b> fluctuations in photon collection and conversion by the PMT/SiPM</li>
+    <li><b>Non-proportionality:</b> light output is not perfectly proportional to deposited energy</li>
+    <li><b>Electronic noise:</b> fluctuations introduced by the readout electronics</li>
+</ul>
+
+In the statistics-dominated limit:
+
+\[
+\frac{\sigma_E}{E}\propto\frac{1}{\sqrt{N_{\rm pe}}}
+\]
+
+where \(N_{\rm pe}\) is the number of detected photoelectrons.
+
+Higher light yield and better light collection generally improve energy resolution."	Leo	7		Scintillators
