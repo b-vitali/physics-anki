@@ -1,16 +1,62 @@
+
+<card id="12001">
+<front>
+Summary of radiation-matter interaction
+</front>
+<answer>
+<ul>
+    <li><b>Heavy charged particles</b>:
+    Mainly lose energy through excitation and ionisation of atomic electrons. Energy loss is described by Bethe-Bloch; bremsstrahlung is negligible.</li>
+
+    <li><b>\(\beta\):</b>
+    Lose energy through ionisation/excitation and bremsstrahlung. Significant multiple Coulomb scattering due to their small mass.</li>
+
+    <li><b>\(\gamma\):</b>
+    Interact through discrete processes: photoelectric effect, Compton scattering and pair production. The primary beam is exponentially attenuated.</li>
+
+    <li><b>Neutrons:</b>
+    Interact with nuclei through nuclear forces. Main processes are elastic/inelastic scattering, capture and nuclear reactions. Elastic scattering is important for moderation.</li>
+</ul>
+
+<p><b>Additional:</b> Cherenkov radiation is emitted in a cone by a charged particle when it travels faster than the phase velocity of light in a medium:</p>
+\[
+\beta n > 1
+\]
+</answer>
+<tags>Interaction Overview</tags>
+<figure></figure>
+</card>
+
 <card id="12002">
 <front>
 Cross section of a nuclear reaction
 </front>
 <answer>
-    Measure the probability of the reaction to occur
+    <p>Measure the probability of a nuclear reaction to occur.</p>
     <ul>
-        <li></li>
-        <li></li>
+        <li>The <b>differential cross section</b> 
+        \(\frac{d\sigma}{d\Omega}\) measures the probability 
+        of a reaction occurring in a particular direction, 
+        per unit solid angle.</li>
+
+        <li>The <b>total cross section</b> \(\sigma\) 
+        measures the overall probability of the reaction, 
+        regardless of the outgoing direction. It has 
+        dimensions of area (typically barns, where 
+        \(1\,\mathrm{barn}=10^{-28}\,\mathrm{m}^2\)).</li>
     </ul>
-    The total cross section is the integral of the differential cross section over all solid angles:
-    \[\sigma=\int d\Omega \frac{d\sigma}{d\Omega}\]
-    Normally the interaction is with a slab of material of thickness \(dx\) and number density \(n\). The probability of interaction is \(dP=n\sigma dx\). The mean free path is \(\lambda=1/n\sigma\).
+
+    The total cross section is the integral of the 
+    differential cross section over all solid angles:
+
+    \[
+    \sigma=\int d\Omega \frac{d\sigma}{d\Omega}
+    \]
+
+    Normally the interaction is with a slab of material 
+    of thickness \(dx\) and number density \(n\). 
+    The probability of interaction is \(dP=n\sigma dx\). 
+    The mean free path is \(\lambda=1/n\sigma\)
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -21,13 +67,13 @@ Cross section of a nuclear reaction
 Mean Free Path
 </front>
 <answer>
-    If \(P(x)\) is the probability of not interacting within \(x\), and \(w dx\) the probability of interacting in the interval \(dx\)
+    <p>If \(P(x)\) is the probability of not interacting within \(x\), and \(w dx\) the probability of interacting in the interval \(dx\)</p>
     \[P(x+dx)=P(x)(1-w dx)\rightarrow P=e^{-w x}\]
     So the mean free path, the distance travelled before interacting, is
     \[\lambda=\frac{\int x P(x) dx}{\int P(x) dx}=\frac{1}{w}=\frac{1}{n\sigma}\]
     The last part connects \(\lambda\) to the cross section of the interaction and the number density of the target.
     So the survival probability is also 
-    \[P(x)=e^{-x/\lambda}=e^{-x n \sigma}\].
+    \[P(x)=e^{-x/\lambda}=e^{-x n \sigma}\]
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -35,14 +81,20 @@ Mean Free Path
 
 <card id="12004">
 <front>
-Surface density
+Mass thickness
 </front>
 <answer>
-    Surface density or mass thickness is the number of atoms per unit area, and is used to describe thin targets. It is defined as
+    <p><b>Mass thickness</b> describes the mass of material per unit surface area:</p>
     \[\rho_s=\int \rho dx=\rho\Delta x\]
-    where \(\rho\) is the number density of the target and \(\Delta x\) its thickness. This normalize materials with different densities.
+    where \(\rho\) is the density of the target and \(\Delta x\) its thickness. This normalize materials with different densities.
     <p>Equal mass thicknesses materials will have roughly the same effect on radiation because \(Z/A\) is resonable constant.Iindeed if \(d\epsilon=dx\rho\)</p>
     \[\left.\frac{dE}{d\epsilon}\right|_{bethe} = \frac{1}{\rho} \left.\frac{dE}{dx}\right|_{bethe} = z^2\frac{Z}{A}f(\beta,I)\]
+
+    <p><b>Areal number density</b> instead describes the number of atoms per unit area:</p>
+    \[
+    N_s=n\Delta x
+    \]
+    <p>where \(n\) is the atomic number density.</p>
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -53,20 +105,21 @@ Surface density
 Energy loss of heavy charged particles
 </front>
 <answer>
-Charged particles lose energy and are deflected when traveling through matter:
-<ul>
-    <li>Inelastic collisions with atomic electrons</li>
-    <li>Elastic collisions with atomic nuclei</li>
-    <li>Cherenkov radiation</li>
-    <li>Nuclear reactions</li>
-    <li>Bremsstrahlung</li>
-</ul>
-Heavy particles behave differently than \(e^\pm\).
-For heavy charged particles, the main energy loss mechanism is inelastic collisions with atomic electrons:
-<ul>
-    <li>soft: result in exxcitation</li>
-    <li>hard: result in ionization (\(\delta\)-rays)</li>
-</ul>
+    <p>Charged particles lose energy and are deflected when traveling through matter:</p>
+    <ul>
+        <li>Inelastic collisions with atomic electrons</li>
+        <li>Elastic collisions with atomic nuclei</li>
+        <li>Cherenkov radiation</li>
+        <li>Nuclear reactions</li>
+        <li>Bremsstrahlung (for \(\beta\) and \(\mu\))</li>
+    </ul>
+    Heavy particles behave differently than \(e^\pm\).
+    For heavy charged particles, the main energy loss mechanism is inelastic collisions with atomic electrons:
+    <ul>
+        <li>soft: result in exxcitation</li>
+        <li>hard: result in ionization (\(\delta\)-rays)</li>
+    </ul>
+    <p>Elastic scattering with nucleai is also present but due to the mass differrence not much energy is transfered.</p>
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -133,7 +186,7 @@ Energy loss: Bethe-Bloch formula
     </div>
     <p>Where:</p>
     <ul>
-        <li>\(K=4\pi N_A r_e^2m_ec^2\): Bethe constant.</li>
+        <li>\(K=2\pi N_A r_e^2m_ec^2\): Bethe constant.</li>
         <li>\(z\): charge number of the incident particle.</li>
         <li>\(Z/A\): atomic number/mass of the absorber.</li>
         <li>\(T_{\max}\): maximum transferable kinetic energy.</li>
@@ -142,8 +195,9 @@ Energy loss: Bethe-Bloch formula
 
     <p>Important:</p>
     <ul>
-      <li>At intermediate energies, energy loss approximately scales as \(1/\beta^2\).</li>
-      <li>At high energies, the density effect limits the relativistic rise, producing a plateau.</li>
+        <li>At intermediate energies, energy loss approximately scales as \(1/\beta^2\).</li>
+        <li>At high energies there is a <i>relativistic rise</i></li>
+        <li>Some corrections are needed</li>
     </ul>
 </answer>
 <tags>Interaction</tags>
@@ -173,8 +227,8 @@ Energy loss: corrections to Bethe-Bloch
     \]
     </div>
     <ul>
-        <li>Density effect \(\delta\): the particle at high energies will polarize the medium and distant electrons will be shielded.</li>
-        <li>Shell correction \(C/Z\): at low velocities the atomic electrons are no more stationary.</li>
+        <li>Density effect \(\delta\): the particle at high energies will polarize the medium and distant electrons will be shielded. A formulation was given by Sternheimer and it reduces the relativistc rise.</li>
+        <li>Shell correction \(C/Z\): at low velocities the atomic electrons cannot be considered stationary.</li>
         <li>Barkas correction: accounts for higher-order effects depending on the sign of the projectile charge.</li>
         <li>Bloch correction: accounts for higher-order quantum-mechanical effects.</li>
     </ul>
@@ -189,13 +243,13 @@ Energy loss: corrections to Bethe-Bloch
 </front>
 <answer>
   <p>The mean excitation potential \(I\) is a characteristic energy of the absorber material that appears in the Bethe-Bloch formula.</p>
-<ul>
-    <li>Basically is the average orbital frequency \(\bar{\nu}\) from the Bohr formula.</li>
-    <li>It represents the average energy required to ionize an atom in the medium.</li>
-    <li>Its value depends on the electronic structure of the material and it is very hard to evaluate.</li>
-</ul>
-An empirical formula for \(I\) is given by:
-\[\frac{I}{Z}=12+\frac{7}{Z}\ \mathrm{eV}\]
+    <ul>
+        <li>Basically is the average orbital frequency \(\bar{\nu}\) from the Bohr formula.</li>
+        <li>It represents the average energy required to ionize an atom in the medium.</li>
+        <li>Its value depends on the electronic structure of the material and it is very hard to evaluate.</li>
+    </ul>
+    An empirical formula for \(I\) is given by:
+    \[I=(12Z+7)\ \mathrm{eV}\]
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -203,14 +257,14 @@ An empirical formula for \(I\) is given by:
 
 <card id="12010">
 <front>
-  Bragg peak
+    Bethe Bloch shape
 </front>
 <answer>
-  <p>The Bethe-Bloch has few energy regions</p>
+    <p>The Bethe-Bloch has few energy regions</p>
 <ul>
     <li>At very low energies the formula doesn't hold and depends on the particle.</li>
     <li>The energy loss is proportional to \(1/\beta^2\).</li>
-    <li>Minimum ionization happens around \(\beta\gamma \approx 3\) and \(dE/dx\approx 2\ MeV/cm^2\) .</li>
+    <li>Minimum ionization happens around \(\beta\gamma \approx 3\) and \(dE/dx\approx 2\ MeV/(g/cm^2)\) .</li>
     <li>Then increases logarithmically, while the density correction mitigates the increase.</li>
 </ul>
   Bragg peak: For heavy particles, the slower they go the more energy they lose, until they start collecting atomic electrons and have a sharp drop in energy loss. This produces a peak in the energy loss curve, called the Bragg peak.
@@ -222,16 +276,15 @@ An empirical formula for \(I\) is given by:
 
 <card id="12011">
 <front>
-  \(dE/dx\) scaling and mixtures
+  \(dE  /dx\) scaling and mixtures
 </front>
 <answer>
-  Considering particles in the same material, the Bethe-Bloch becomes:
-  \[\frac{dE}{dx}\propto z^2f(\beta)\propto z^2g\left(\frac{T_{kinetic}}{m_{particle}}\right)\]
-  So if we now change particle
-  \[\frac{dE_2}{dx}=\frac{dE_1}{dx} \frac{z_2^2}{z_1^2} T_2\frac{m_1}{m_2}\]
-  If we have a mixture of materials we weight them by fractional electron density \(w_i\), evaluated with the number of atoms \(a_i\) of atomic mass \(A_i\):
-  \[\frac{1}{\rho}\frac{dE}{dx}=\sum_i \frac{w_i}{\rho_i}\left(\frac{dE}{dx}\right)_i;\ w_i=\frac{a_i A_i}{\sum a_j A_j}\]
-
+    <p>Considering particles in the same material, the Bethe-Bloch becomes:</p>
+    \[\frac{dE}{dx}\propto z^2f(\beta)\propto z^2g\left(\frac{T_{kinetic}}{m_{particle}}\right)\]
+    So if we now change particle
+    \[\frac{dE_2}{dx}=\frac{dE_1}{dx} \frac{z_2^2}{z_1^2} T_2\frac{m_1}{m_2}\]
+    If we have a mixture of materials we weight them by fractional electron density \(w_i\), evaluated with the number of atoms \(a_i\) of atomic mass \(A_i\):
+    \[\frac{1}{\rho}\frac{dE}{dx}=\sum_i \frac{w_i}{\rho_i}\left(\frac{dE}{dx}\right)_i;\ w_i=\frac{a_i A_i}{\sum a_j A_j}\]
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -239,12 +292,12 @@ An empirical formula for \(I\) is given by:
 
 <card id="12012">
 <front>
-  Channeling
+    Channeling
 </front>
 <answer>
-  When the material has a structure, like a crystal, the energy loss is not symmetric.
-  A particle traveling along a crystallographic axis encouters less electrons and loses less energy.
-  This depends highly on the orientation and the incoming angle of the particle.
+    <p>When the material has a structure, like a crystal, the energy loss is not symmetric.
+    A particle traveling along a crystallographic axis encouters less electrons and loses less energy.
+    This depends highly on the orientation and the incoming angle of the particle.</p>
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -252,20 +305,20 @@ An empirical formula for \(I\) is given by:
 
 <card id="12013">
 <front>
-  Range
+    Range
 </front>
 <answer>
-  <p>How far can a particle penetrates? The interaction process is stochastic so there is a 'gaussian' distribution, the <i>range struggling</i>. 
-  The mean of this Gaussian is the <i>mean range</i> of the particle.</p>
+    <p>How far can a particle penetrates? The interaction process is stochastic so there is a 'gaussian' distribution, the <i>range struggling</i>. 
+    The mean of this Gaussian is the <i>mean range</i> of the particle.</p>
 
-  Most often we want the amount of material to STOP the particles. An approximation is the <i>extrapolated range</i>, ignoring the multiple scattering. 
-  A semi-empirical formula is often used.
-  \[R=R_0(T_{min})+\int_{T_{min}}^{T_0} \frac{dE}{dx}^{-1} dE\]
-  To find the trend we can start from an approximation of the Bethe-Bloch
-  \[\frac{dE}{dx}\propto \frac{K}{\beta^2}\propto \frac{K m}{2T} \rightarrow R\propto T^2\]
-  Different particles in the same material have a scaling for \(dE/dx\)
-  This means there is a scaling also for the range
-  \[R_2=\frac{z_1^2}{z_2^2} \frac{m_2}{m_1} R_1\left(T_2\frac{m_1}{m_2}\right)\] 
+    Most often we want the amount of material to STOP the particles. An approximation is the <i>extrapolated range</i>, ignoring the multiple scattering. 
+    A semi-empirical formula is often used.
+    \[R=R_0(T_{min})+\int_{T_{min}}^{T_0} \frac{dE}{dx}^{-1} dE\]
+    To find the trend we can start from an approximation of the Bethe-Bloch
+    \[\frac{dE}{dx}\propto \frac{K}{\beta^2}\propto \frac{K m}{2T} \rightarrow R\propto T^2\]
+    Different particles in the same material have a scaling for \(dE/dx\)
+    This means there is a scaling also for the range
+    \[R_2=\frac{z_1^2}{z_2^2} \frac{m_2}{m_1} R_1\left(T_2\frac{m_1}{m_2}\right)\] 
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -273,41 +326,40 @@ An empirical formula for \(I\) is given by:
 
 <card id="12014">
 <front>
-  Cherenkov radiation
+    Cherenkov radiation
 </front>
 <answer>
-  <ul>
-    <li>A charged particle emits Cherenkov radiation when its velocity in a medium exceeds the phase velocity of light in that medium with refractive index \(n\):
-    \[\beta > \frac{1}{n}\]</li>
+    <ul>
+        <li>A charged particle emits Cherenkov radiation when its velocity in a medium exceeds the phase velocity of light in that medium with refractive index \(n\):
+        \[\beta > \frac{1}{n}\]</li>
 
-    <li>This produces a cone of light around the particle's trajectory, which in an infinite medium is at an angle \(\theta_C\):
-    \[\beta t\cos\theta_C=c/n(\omega)t\]
-    </li>
+        <li>This produces a cone of light around the particle's trajectory, which in an infinite medium is at an angle \(\theta_C\):
+        \[\beta t\cos\theta_C(\omega)=c/n(\omega)t\]
+        </li>
 
-    <li>The energy radiated per frequency and angle is more complex and presents a pattern similar to Fraunhofer diffrection centered in \(\cos\theta_C\). NB This is already included in the Bethe-Bloch.
-    \[\frac{dE}{d\omega d\Omega} \propto \sin^2\theta\left[\frac{\omega L}{\theta}\frac{\sin \xi(\theta)}{\xi(\theta)}\right]^2\]
-    </li> 
-  </ul>
+        <li>The energy radiated per frequency and angle is more complex and presents a pattern similar to Fraunhofer diffrection centered in \(\cos\theta_C\). NB This is already included in the Bethe-Bloch.
+        \[\frac{dE}{d\omega d\Omega} \propto \sin^2\theta\left[\frac{\omega L}{\theta}\frac{\sin \xi(\theta)}{\xi(\theta)}\right]^2\]
+        </li> 
+    </ul>
 </answer>
 <tags>Interaction</tags>
-<figure></figure>
+<figure>Leo_2_cherenkov.png</figure>
 </card>
 
 <card id="12015">
 <front>
-  Cherenkov radiation: amount of \(\gamma\)s
+    Cherenkov radiation: amount of \(\gamma\)s
 </front>
 <answer>
-  <ul>
-    <li>The Frank-Tamm formula describes the number of emitted photons per unit path length and wavelength:
-    \[\frac{d^2N}{dx\,d\lambda}=
-    \frac{2\pi\alpha z^2}{\lambda^2}
-    \left(1-\frac{1}{n^2\beta^2}\right)\]
-    where \(\alpha\) is the fine-structure constant and \(z\) is the particle charge in units of \(e\). Looking at the typical range of detectors (350-500 nm) we find
-    \[dN/dx \approx 500 z^2\sin\theta_C\ \gamma/cm\]</li>
-
-    <li>Since shorter wavelengths are emitted more intensely (\(\propto 1/\lambda^2\)), Cherenkov radiation is typically blue.</li>
-  </ul>
+    <ul>
+        <li>The Frank-Tamm formula describes the number of emitted photons per unit path length and wavelength:
+        \[\frac{d^2N}{dx\,d\lambda}=
+        \frac{2\pi\alpha z^2}{\lambda^2}
+        \left(1-\frac{1}{n^2\beta^2}\right)\]
+        where \(\alpha\) is the fine-structure constant and \(z\) is the particle charge in units of \(e\). Looking at the typical range of detectors (350-500 nm) we find
+        \[dN/dx \approx 500 z^2\sin^2\theta_C\ \gamma/cm\]</li>
+        <li>Since shorter wavelengths are emitted more intensely (\(\propto 1/\lambda^2\)), Cherenkov radiation is typically blue.</li>
+    </ul>
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -315,14 +367,16 @@ An empirical formula for \(I\) is given by:
 
 <card id="12016">
 <front>
-  Energy loss for \(\beta\) particles
+    Energy loss for \(\beta\) particles
 </front>
 <answer>
-  Like heavy particles they do suffer from collision energy loss but have also Bremsstrahlung.
+    Like heavy particles they do suffer from collision energy loss but have also Bremsstrahlung.
 <ul>
-    <li>Bremsstrahlung: the radiation due to the scattering in the nuclear field. This becomes dominat above 10 MeV.</li>
+    <li>Bremsstrahlung: the radiation due to the scattering in the nuclear field.</li>
     <li>Total energy loss is the sum of the two components
     \[\left.\frac{dE}{dx}\right|_{tot}=\left.\frac{dE}{dx}\right|_{rad}+\left.\frac{dE}{dx}\right|_{collision}\]
+    </li>
+    <li>For \(E>E_C\) the radiation dominates
     </li>
 </ul>
 </answer>
@@ -332,14 +386,31 @@ An empirical formula for \(I\) is given by:
 
 <card id="12017">
 <front>
-  \(\beta\): Collision loss
+    \(\beta\): Collision loss
 </front>
 <answer>
-  The Bethe-Bloch is the starting point but
-<ul>
-    <li>These particles are deflected</li>
-    <li>Electrons are indistinguishabile</li>
-</ul>
+    <p>The Bethe-Bloch is the starting point but</p>
+    <ul>
+        <li>These are light and deflected</li>
+        <li>Electrons are indistinguishabile</li>
+    </ul>
+    <div style="font-size: 80%;">
+    \[
+    -\frac{dE}{dx} =
+    K \rho \frac{Z}{A}\frac{z^2}{\beta^2}
+    \left[
+    \ln\left(
+    \frac{\tau^2(\tau+2)}{I^2}
+    \right)+
+    F^{\pm}
+    \right]
+    \]
+    </div>
+    <ul>
+        <li>\(\tau\) is the kinetic energy / \(m_ec^2\)</li>
+        <li>Still with density and shell corrections</li>
+        <li>\(F(\tau,\beta)\) is different for \(\beta^{\pm}\) </li>
+    </ul>
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -347,15 +418,18 @@ An empirical formula for \(I\) is given by:
 
 <card id="12018">
 <front>
-  \(\beta\): Bremsstrahlung
+    \(\beta\): Bremsstrahlung
 </front>
 <answer>
-  <p>Given the emission probability is \(\sigma\propto 1/m^2\), light particles are the only with consisten radiation below 100 GeV. A muon for example you get \((m_\mu/m_e)^2=200^2\) less radiation.</p>
-  <p>Screening</p>
-<ul>
-    <li></li>
-    <li></li>
-</ul>
+    <p>Given the emission probability is \(\sigma\propto 1/m^2\), light particles are the only with consisten radiation below 100 GeV. A muon for example you get \((m_\mu/m_e)^2=200^2\) less radiation.</p>
+    <p>Screening: the emission depends on the strenght of the E field so the electron screening the nucleus is crucial. 
+    </p>
+    \[\xi=\frac{100 m_ec^2h\nu}{E_iE_fZ^{1/3}}\]
+    <ul>
+        <li>
+        This depends on the initial and final energy of the electron.</li>
+        <li>\(\xi=0\) for a complete screening and \(\xi\gg 1\) for no screaning</li>
+    </ul>
 <p>\(\beta\beta\): to account for the interaction of the particle with the atomic electrons we need to replace \[Z^2\Rightarrow Z(Z+1)\]</p>
 </answer>
 <tags>Interaction</tags>
@@ -363,6 +437,30 @@ An empirical formula for \(I\) is given by:
 </card>
 
 <card id="12019">
+<front>
+Bremsstrahlung: cross section
+</front>
+<answer>
+    <p>Bremsstrahlung cross section describes the probability of a charged particle emitting a photon when accelerated in the electric field of a nucleus.</p>
+    <ul>
+        <li><b>Mass:</b> scales as \(1/m^2\).</li>
+        <li><b>Atomic number:</b> scales approximately as \(Z^2\). Including interactions with atomic electrons \(Z^2\rightarrow Z(Z+1)\).</li>
+        <li><b>Energy:</b> The radiative energy loss increases with the energy of the incident particle.</li>
+    </ul>
+
+    \[
+    -\left\langle\frac{dE}{dx}\right\rangle_{\mathrm{rad}}
+    \approx\frac{E}{X_0}
+    \]
+
+    where \(X_0\) [\(g/cm^2\)] is the radiation length of the material. The physical distance is \(X_0/\rho\).
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+
+<card id="12020">
 <front>
   Cricital energy
 </front>
@@ -375,19 +473,474 @@ An empirical formula for \(I\) is given by:
 <figure></figure>
 </card>
 
-<card id="12020">
+<card id="12021">
 <front>
   Radiation lenght
 </front>
 <answer>
   <p>The distance over wich the energy is reduced by a factor \(1/e\) only by radiation.</p>
-  \[L_{rad}=\frac{700\ g/cm^2A}{Z(Z+1)\ln(287/\sqrt{Z})}\]
+  \[L_{rad}=\frac{1}{N\Phi_{rad}}\approx\frac{700\ g/cm^2A}{Z(Z+1)\ln(287/\sqrt{Z})}\]
   <p>For mixed materials we can use the Bragg rule</p>
   \[\frac{1}{L}=\sum w_i\frac{1}{L_i}\]
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
 </card>
+
+<card id="12022">
+<front>
+    Range of \(\beta\)
+</front>
+<answer>
+    <p>Because of the big multiple scattering, the range is generally different from the calculated path lenght.</p>
+
+    <p>In addition the energy loss fluctuate much more than heavier particles.</p>
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12023">
+<front>
+    Absorbtion of \(\beta\)
+</front>
+<answer> 
+    <p>The absorbtion exhibits a behavior which is very well approximated by an exponential form</p>
+    \[I=I_0\exp(-\mu x)\]
+    Here \(\mu\) is the \(\beta\)-absorption coefficient, and is measured from the end point of the decay
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12024">
+<front>
+    Multiple Coulomb Scattering
+</front>
+<answer> 
+    <p>Ignoring spin effects and screening this is described by Rutherford</p>
+    \[
+    \frac{d\sigma}{d\Omega}
+    \propto
+    \left(
+    \frac{z_1 z_2}{\beta p}
+    \right)^2
+    \frac{1}{\sin^4(\theta/2)}
+    \]
+    <ul>
+        <li>Single: in very thin absorber just use Rutherford</li>
+        <li>Plural: \(N < 20\) is the most difficult case</li>
+        <li>Multiple: if \(N > 20\) and energy loss is small we can treat it statistically</li>
+    </ul>
+    There are multiple descriptions but of the multiple scattering but the most succesful are the small-angle \((< 30^\circ)\) approximations by Moliere:
+    \[P(\theta)d\Omega=\eta d\eta\left(2\exp(-\eta^2)+\sum\frac{F_i(\eta)}{B^i}\right)\]
+    Here \(\eta=\theta/\theta_1 \sqrt B\) with \(\theta_1\) and \(B\) are parameters
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12025">
+<front>
+    Multiple Scattering in Gaussian approx
+</front>
+<answer> 
+    <p>The distribution resulting from small angles \( < 10^{\circ}\) \(d\Omega=2\pi\theta d\theta\)</p>
+    \[P(\theta)\approx\frac{2\theta}{\langle\theta^2\rangle}\exp\left(\frac{-\theta^2}{\langle\theta^2\rangle}\right)d\theta\]
+    \(\langle\theta^2\rangle\) is mean squared scattering angle and and its root is the rms scattering angle, which relates to Molier 
+    \[\sqrt{\langle\theta^2\rangle}\approx \theta_1 \sqrt B \rightarrow\ \sigma=\sqrt{\langle\theta^2\rangle/2}\]
+
+    <p>Better estimates may be obtained by using an empirical formula proposed by Lynch and Dah.</p>
+
+    <p> A useful quantity is the angular deflection projected onto a perpendicular plane containing the incident trajectory. In the gaussian approx
+    \(\langle\theta_x^2\rangle=\langle\theta^2\rangle/2\)</p>
+
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12026">
+<front>
+    Back scattering
+</front>
+<answer> 
+    <p>Small masses are more likely to have large deflection.
+    This effect is stronger for low energy electrons, and increases with the atomic number Z.
+    Backscattering also depends on the angle of incidence.
+    </p>
+
+    <p>Albedo: The ratio of the number of back scattered electrons to incident electrons. Also known as backscattering coefficient.</p>
+</answer>
+<tags>Interaction</tags>
+<figure>Leo_2_albedo.png</figure>
+</card>
+
+<card id="12027">
+<front>
+    Thick absorbers
+</front>
+<answer> 
+    <p>The energy loss in general will not be equal to the mean value. 
+    Evaluating its distribution is quite complex and there are two approximations.
+    </p>
+
+    For thick absorbers:
+    <ul>
+        <li>Number of collisions is large</li>
+        <li>The total energy loss is small and the velocity change can be ignored
+        <li>Becasue of the Central Limit Theorem the distribution tends to a Gaussian</li>
+    </ul>
+    With \(\Delta\) the energy loss and \(x\) the thickness
+    \[f(x,\Delta)\propto\exp\left(\frac{-(\Delta-\bar{\Delta})^2}{2\sigma^2}\right)\]
+    \[\sigma_0^2\approx0.16\rho\frac{Z}{A}x\ [MeV^2],\ \sigma^2=\frac{1-\beta^2/2}{1-\beta^2}\sigma_0^2\]
+    <p>For <b>very thick</b> absorbers a good fraction of the energy is lost and the assumption doesnt hold: Tschalar and Bichsel
+    </p>
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12028">
+<front>
+    Thin absorbers
+</front>
+<answer> 
+    <p>The energy loss in general will not be equal to the mean value. 
+    Evaluating its distribution is quite complex and there are two approximations.
+    </p>
+
+    For thin absorbers:
+    <ul>
+        <li>Number of collisions is too small for the Central Theorem Limit</li>
+        <li>We get a long tail to the high energy side of the energy-loss probability distribution</li>
+        <li>Now the peak is not the mean but the most probable value</li>
+    </ul>
+
+    There are different descriptions aplicable to different ranges of \(\kappa\), with \(\kappa < 10\) considered "thin" and the mean energy loss \(\bar{\Delta}\) calculated with the Bethe-Bloch 
+    \[\kappa=\bar{\Delta}/W_{max}\] 
+    <ul>
+        <li>Landau \(\kappa< 0.01\)</li>
+        <ul>
+            <li>Limit for \(W_{max}\rightarrow \infty \) / \(\kappa\rightarrow 0\)</li>
+            <li>Electrons are considered free</li>
+            <li>Decrease in velocity of the particle is negligible</li>
+        </ul>
+        <li>Vavilov intermediet \(\kappa\)</li>
+        <ul>
+            <li>Generalizes taking into account the correct expressions for maximum allowable energy transfer</li>
+            <li>Electrons are considered free</li>
+            <li>Decrease in velocity of the particle is negligible</li>
+        </ul>
+    </ul>
+    There are a number of modifications made by various authors to improve these models, like to include binding effects of the atomic electrons. 
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12029">
+<front>
+    Photon interaction
+</front>
+<answer>
+    <p>The behaviour of photons is dramatically diferent from charged particles, given the absence of atomic electron collisions.
+    The main interacitons are:
+    </p>
+    <ul>
+        <li>Photoelectric effect</li>
+        <li>Compton/Thomson/Rayleigh scatter</li>
+        <li>Pair production</li>
+        <li>(y, n) which we will neglect</li>
+    </ul>
+    The main results of these processes are
+    <ul>
+        <li>Photons are many times more penetrating in matter than charged particles</li>
+        <li>A beam of photons is not degraded in energy as it passes through a thickness of matter, only attenuated in intensity</li>
+        \[I=I_0\exp(-\mu x)\]
+    </ul>    
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12030">
+<front>
+    Photoelectric Effect
+</front>
+<answer>
+    <p>Involves the absorption of a photon by an atomic electron with the subsequent ejection of the electron from the atom. 
+    If B.E. is the binding energy, the energy of the electron is then
+    </p>
+    \[E=h\nu-B.E.\]
+
+    <p>To conserve the momentum, photoelectric effect always occurs on bound electrons with the nucleus absorbing the recoil momentum.</p>
+
+    <ul>
+        <li>The probability depends strongly on photon energy and atomic number.</li>
+        <li>It often dominates at low photon energies, particularly in high-Z materials.</li>
+        <li>Absorption edges occur when the photon energy becomes sufficient to eject electrons from particular atomic shells.</li>
+    </ul>
+
+    <p>Very difficult to treat rigorously because of the complexity of the Dirac wavefunctions for the atomic electron but we can use the  Born approximation \(h\nu\ll m_ec^2\)
+
+    \[
+    \Phi_{\rm photo}\propto
+    \frac{Z^5}{E_\gamma^{7/2}}
+    \]
+
+</answer>
+<tags>Interaction</tags>
+<figure>Leo_2_photon.png</figure>
+</card>
+
+<card id="12031">
+<front>
+    Compton Scattering
+</front>
+<answer>
+    <p>This is the scattering of photons on free electron and, if the photon energy is high with respect to the binding energy, the electrons can be considered essentially free.</p>
+
+    <p>The cross section for Compton scattering calculated using QED is known as the Klein-Nishina formula:</p>
+
+    \[
+    \frac{d\sigma}{d\Omega}=
+    \frac{r_e^2}{2}\left(\frac{E'}E\right)^2
+    \left(\frac{E'}E+\frac E{E'}-\sin^2\theta\right)
+    \]
+
+    <p>The new energy of the photon and the difference can be found as </p>
+    \[
+    \Delta\lambda=\frac{h}{m_ec}(1-\cos\theta)
+    \]
+    \[
+    h\nu'=\frac{h\nu}{1+\gamma(1-\cos\theta)}
+    \]
+    <p>The energy distribution of the Compton recoil electrons can be found from the change in photon energy, and the maximum recoil is known as the Compton edge.</p>
+    \[T_e=E_\gamma-E'_\gamma;\ T_{max}=h\nu\frac{2\gamma}{1+2\gamma}\]
+</answer>
+<tags>Interaction</tags>
+<figure>Leo_2_photon.png</figure>
+</card>
+
+<card id="12032">
+<front>
+    Thomson and Rayleigh Scattering
+</front>
+<answer>
+    <p>Thomson scattering is the scattering of photons by free electrons in the classical limit. 
+    Indeed at low energies the Klein-Nishina formula reduces to </p>
+    \[\sigma=\frac{8\pi}{3}r_e^2\]
+
+    <p>Rayleigh scattering, on the other hand, is the scattering of photons by atoms as a whole. All the electrons in the atom participate in a coherent manner</p>
+
+    <p>In both processes, the scattering is characterized by the fact that no energy is transferred to the medium. 
+    The atoms are neither excited nor ionized and only the direction of the photon is changed.</p>
+</answer>
+<tags>Interaction</tags>
+<figure>Leo_2_photon.png</figure>
+</card>
+
+<card id="12033">
+<front>
+    Pair Production
+</front>
+<answer>
+    <p>Pair production involves the transformation of a photon into an electron-positron pair. 
+    In order to conserve momentum, this can only occur in the presence of a third body, usually a nucleus, and requires a minimum energy \[E>2m_ec^2=1.022\ MeV\]</p>
+
+    <p>Theoretically, pair production is related to bremsstrahlung by a simple substitution rule.
+    This means that again the screening by the atomic electrons is a key parameter and a quick substitution to account for the electorns</p>
+    
+    \[\xi=\frac{100 m_ec^2h\nu}{E_+E_-Z^{1/3}};\ Z^2\Rightarrow Z(Z+1)\]
+
+    It is interesting that the mean free path of a \(\gamma\)-ray for pair production is:
+
+    \[1/\lambda=N\tau\approx 7/9 \times 4Z(Z+1)Nr_e^2\alpha[\ln(183Z^{-1/3})-f(Z)]\]
+    Which implies
+    \[\lambda_{pair}\approx 9/7 L_{rad}\]
+</answer>
+<tags>Interaction</tags>
+<figure>Leo_2_photon.png</figure>
+</card>
+
+<card id="12034">
+<front>
+    EM showers
+</front>
+<answer>
+    <p>High energy photons in matter converts into an electron and positron pair which then emit energetic bremsstrahlung photon and so on.</p>
+    
+    <p>A rough model is to assume a pair conversion or a Bremsstrahlung emission every radiation lenght, which halves the energy of the particle.
+    After \(t\) radiation lenght we have</p>
+    \[E(t)=\frac{E_0}{2^t};\ N=2^t\]
+
+    <p>The shower develops until the energy of the photon is below the critical energy</p>
+    \[t_{max}=\frac{\ln\frac{E_0}{E_c}}{\ln 2};\ N_{max}=\frac{E_0}{E_c}\]
+
+    <p>The transverse dimension of the EM shower is the sum of opening angle for the pair production, multiple scattering and bremsstrahlung. It can be measured in Moliere radius. Just like \(L_{rad}\), we can use the Bragg rule for the Moliere radius in mixtures</p>
+    \[R_M=L_{rad}\frac{20\ MeV}{E_c}\]
+    90% of the EM shower is in \(R_M\)
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12035">
+<front>
+    Total Absorption Coefficient
+</front>
+<answer>
+    <p>The total probability for a photon interaction in matter is the sum of the individual cross sections. 
+    And if we multiply it by the density of atoms N we find the probability per unit lenght of interacting.
+    </p>
+    \[\sigma = \Phi_{photo}+Z\sigma_c+\tau_{pair}\]
+    \[\mu = N\sigma;\ I=I_0\exp(-\mu x)\]
+    <p>For compounds and mixtures we use the Bragg rule</p>
+    \[\frac{\mu}{\rho}=\sum w_i\frac{\mu_i}{\rho_i}\]
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12036">
+<front>
+    Neutron interaction with matter
+</front>
+<answer>
+    <p>Neutron lacks an electric charge, so that it is not subject to Coulomb interactions and interact via the strong force with nuclei.
+    Since matter is mostly empty, neutrons are very penetrating
+    </p>
+    <ul>
+        <li>Elastic scattering \(A(n,n)A\)</li>
+        <li>Inelstic scattering \(A(n,n')A*\) or \(A(n,2n')B\)</li>
+        <li>Radiative capture \(n+(Z,A)\rightarrow\gamma+(Z,A+1)\)</li>
+        <li>Nulcear reactions \((n,p)\), \((n,d)\), \((n,\alpha)\)</li>
+        <li>Fission \((n,f)\)</li>
+        <li>High energy hadron shower production</li>
+    </ul>
+
+    Given the strong dependence on the neutron energy it is customary to divide them 
+    <ul>
+        <li>High energy \(>100\ MeV\)</li>
+        <li>Fast \([100\ keV, 100\ MeV]\)</li>
+        <li>Ephithermal \([0.1\ eV, 100\ keV]\)</li>
+        <li>Thermal \(E=kT=1/40\ eV\)</li>
+        <li>Cold</li>
+    </ul>
+
+    Again we have
+    \[\sigma=\sigma_{elastic}+\sigma_{inelastic}+\sigma_{capture}+\dots\]
+    \[\frac{1}{\lambda}=N\sigma=\frac{N_A\rho}{A}\sigma\]
+    \[N=N_0\exp{(-x/\lambda)}\]
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12037">
+<front>
+    Neutron moderation
+</front>
+<answer>
+    <p>Elastic scattering is the principal mechanism of energy loss for fast neutrons. 
+    Consider a single collision with an atom, how do the velocity change (in the c.m.)?
+    </p>
+    \[v_n=\frac{A}{A+1}v_0;\ v_A=\frac{1}{A+1}v_0\]
+
+    Depending on the angle \(\cos\theta_{cm}=\pm 1\), the energy of the scattered neutron is limited to the range.
+    \[\left(\frac{A-1}{A+1}\right)^2E_0 < E < E_0\]
+
+    <p>This means that the lighter the atom the quicker the neutron will lose its energy. That's why water \(H_2O\) or paraffine \(CH_2\) are often used.</p>
+
+    <p>The enrgy distribution is somewhat complecated to evaluate but Condon Breit found one for n collisions in Hydrogen</p>
+    \[\frac{dw}{dE}=\frac{1}{E_0(n-1)!}\left(\ln\frac{E_0}{E}\right)^{n-1}\]
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12038">
+<front>
+    Neutron lethargy change
+</front>
+<answer>
+    <p>How many collisions do i need to treduce the energy of a neutron?
+    </p>
+    \[u(\theta)=\ln E_0 - \ln E=\ln E_0/E\]
+
+    Integrating one collision over \(4\pi\) we find the average is a constant function only of A: \(\langle u(\theta)\rangle=\xi(A)\).
+    The average number of collisions n required for this total change would then be
+    \[n=\frac{u}{\xi}=\frac{1}{\xi}\ln\frac{E_0}{E}\]
+
+    Let's termalize a neutron from 1 MeV to 1/40 eV
+    <ul>
+        <li>C12: \(\xi=0.16\rightarrow 1/0.16\ln(40\times10^6)\approx 110\)</li>
+        <li>H2: \(\xi=1\rightarrow 1/1\ln(40\times10^6)\approx 17\)</li>
+    </ul>
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12039">
+<front>
+Stopping power vs energy deposition
+</front>
+<answer>
+    <p><b>Stopping power</b> describes the average energy lost by an incident particle per unit path length:</p>
+    \[
+    S=-\left\langle\frac{dE}{dx}\right\rangle
+    \]
+    <p>However, the energy lost by the incident particle is not necessarily deposited locally.</p>
+    <ul>
+    <li><b>Ionisation and excitation:</b> energy is transferred to atomic electrons and usually deposited near the particle trajectory.</li>
+    <li><b>Delta rays:</b> energetic secondary electrons can travel away and deposit energy elsewhere.</li>
+    <li><b>Bremsstrahlung:</b> energy is carried away by photons, which may travel a significant distance before interacting.</li>
+    </ul>
+    <p><b>Key distinction:</b></p>
+    <ul>
+    <li>Stopping power = energy removed from the incident particle.</li>
+    <li>Energy deposition = energy actually transferred to the material within a specified volume.</li>
+    </ul>
+    <p>They are approximately equal only when secondary particles deposit their energy locally and energy escapes from the volume can be neglected.</p>
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
+<card id="12040">
+<front>
+Photon attenuation coefficient vs energy-absorption coefficient
+</front>
+<answer>
+    <p><b>Linear attenuation coefficient</b> \(\mu\) describes the probability per unit path length that a photon is removed from the primary uncollided beam:</p>
+    \[
+    I(x)=I_0e^{-\mu x}
+    \]
+    \[
+    \mu=n\sigma_{\mathrm{tot}}
+    \]
+    <p>A photon is removed from the primary beam if it undergoes an interaction such as Compton scattering, photoelectric absorption or pair production.</p>
+    <p><b>Mass energy-absorption coefficient</b> \(\mu_{\mathrm{en}}/\rho\) describes the fraction of photon energy transferred to charged particles that is ultimately available for local deposition, accounting for radiative losses by those charged particles.</p>
+    <p>It is related to the mass energy-transfer coefficient by:</p>
+    \[
+    \frac{\mu_{\mathrm{en}}}{\rho}
+    =
+    \frac{\mu_{\mathrm{tr}}}{\rho}(1-g)
+    \]
+    <p>where \(g\) is the fraction of transferred energy subsequently lost through radiative processes, such as bremsstrahlung.</p>
+    <p><b>Key distinction:</b></p>
+    <ul>
+    <li>\(\mu\): removal of photons from the primary beam.</li>
+    <li>\(\mu_{\mathrm{en}}/\rho\): energy transferred and retained locally, per unit mass thickness.</li>
+    </ul>
+    <p>Therefore, attenuation does not necessarily mean energy absorption: a Compton-scattered photon, for example, leaves the primary beam but can continue carrying energy through the material.</p>
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->
