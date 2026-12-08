@@ -1,22 +1,22 @@
+
 from pathlib import Path
 import csv
 import re
+from collections import defaultdict
 
 CHAPTERS_DIR = Path("cards")
-OUTPUT_DIR = Path(".")
+OUTPUT_DIR = Path("output")
 OUTPUT_DIR.mkdir(exist_ok=True)
 
-cards = []
-seen_ids = set()
+cards_by_book = defaultdict(list)
+seen_ids = {}
 
 def get_field(block, field):
     pattern = rf"<{field}>(.*?)</{field}>"
     match = re.search(pattern, block, re.DOTALL)
-
     return match.group(1).strip() if match else ""
 
-for file in sorted(CHAPTERS_DIR.glob("*.html")):
-
+for file in sorted(CHAPTERS_DIR.rglob("*.html")):
     if file.stem == "NewChapter":
         continue
 
@@ -52,14 +52,14 @@ for file in sorted(CHAPTERS_DIR.glob("*.html")):
                 f"Found again: {location}"
             )
 
-        seen_ids.add(card_id)
+        seen_ids[card_id] = location
 
         figure = get_field(block, "figure")
 
         if figure:
             figure = f'<img src="{figure}">'
 
-        cards.append([
+        cards_by_book[book].append([
             card_id,
             get_field(block, "front"),
             get_field(block, "answer"),
@@ -69,11 +69,21 @@ for file in sorted(CHAPTERS_DIR.glob("*.html")):
             get_field(block, "tags")
         ])
 
-output_file = OUTPUT_DIR / "anki_import.tsv"
+# Export one TSV per book
+total = 0
 
-with output_file.open("w", encoding="utf-8", newline="") as f:
-    writer = csv.writer(f, delimiter="\t")
-    writer.writerows(cards)
+for book, cards in sorted(cards_by_book.items()):
 
-print(f"Exported {len(cards)} cards!")
-print(f"Output: {output_file}")
+    # Sort numerically by custom ID
+    cards.sort(key=lambda card: int(card[0]))
+
+    output_file = OUTPUT_DIR / f"{book}.tsv"
+
+    with output_file.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f, delimiter="\t")
+        writer.writerows(cards)
+
+    print(f"{book}: {len(cards)} cards -> {output_file}")
+    total += len(cards)
+
+print(f"\nExported {total} cards across {len(cards_by_book)} books!")
