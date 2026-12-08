@@ -8,6 +8,11 @@ CHAPTERS_DIR = Path("cards")
 OUTPUT_DIR = Path("output")
 OUTPUT_DIR.mkdir(exist_ok=True)
 
+# Book IDs to skip (based on the filename prefix)
+SKIP_BOOKS = {
+    "Thompson",
+}
+
 cards_by_book = defaultdict(list)
 seen_ids = {}
 
@@ -22,6 +27,10 @@ for file in sorted(CHAPTERS_DIR.rglob("*.html")):
 
     # Extract book and chapter from filename
     book, chapter = file.stem.rsplit("_", 1)
+
+    # Skip selected books
+    if book in SKIP_BOOKS:
+        continue
 
     html = file.read_text(encoding="utf-8")
 

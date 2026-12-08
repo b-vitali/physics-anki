@@ -1,0 +1,97 @@
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f0f2f5;
+        color: #222;
+        margin: 0;
+        padding: 30px 15px;
+    }
+
+    /* Individual flashcard */
+    card {
+        display: block;
+        max-width: 850px;
+        margin: 30px auto;
+        padding: 30px 40px;
+        background: #0b1d2e;
+        color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+    }
+
+    /* Question */
+    front {
+        display: block;
+        font-size: 25px;
+        font-weight: bold;
+        text-align: center;
+        line-height: 1.4;
+        padding: 10px 0 25px;
+    }
+
+    /* Divider before answer */
+    answer {
+        display: block;
+        border-top: 2px solid #ddd;
+        padding-top: 25px;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    /* Answer formatting */
+    answer p {
+        margin: 12px 0;
+    }
+
+    answer ul {
+        padding-left: 25px;
+    }
+
+    answer li {
+        margin-bottom: 6px;
+    }
+
+    answer b {
+        color: #1483ce;
+    }
+
+    /* Equations */
+    mjx-container[display="true"] {
+        margin: 18px 0 !important;
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    mjx-container {
+        color: #1483ce !important;
+    }
+
+    /* Optional figure */
+    figure {
+        display: block;
+        text-align: center;
+        margin: 25px 0 0;
+        padding-top: 20px;
+        border-top: 1px solid #ddd;
+    }
+
+    figure:empty {
+        display: none;
+    }
+
+    figure img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Card ID */
+    card::before {
+        content: attr(id);
+        display: block;
+        color: #999;
+        font-size: 12px;
+        text-align: right;
+        margin-bottom: 10px;
+    }
+</style>

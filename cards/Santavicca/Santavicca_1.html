@@ -1,0 +1,706 @@
+
+<card id="0301001">
+<front>
+    Electric Potential, Voltage and Electric Field
+</front>
+<answer>
+    <p>The electric potential difference (voltage) between two points is the negative line integral of the electric field along a path connecting them:</p>
+    \[
+    V=-\int_{x_1}^{x_2}\vec E\cdot d\vec l
+    \]
+    <ul>
+        <li>Voltage measures the difference in electric potential between two points.</li>
+        <li>SI unit: volt (V).</li>
+        <li>The electric field points from higher to lower electric potential.</li>
+        <li>Voltage is independent of the path taken because the electric force is conservative.</li>
+    </ul>
+    <p>The electric force acting on a charge in an electric field is:</p>
+    \[
+    \vec F=q\vec E
+    \]
+    <p>Positive charges experience a force in the direction of the field, while negative charges experience a force in the opposite direction.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301002">
+<front>
+    Electric Current and Conventional Current Direction
+</front>
+<answer>
+    <p>Electric current is the rate at which electric charge Q passes through a given position in a circuit:</p>
+    \[
+    I=\frac{dQ}{dt}
+    \]
+    <ul>
+        <li>SI unit: ampere (A).</li>
+        <li>One ampere equals one coulomb per second.</li>
+        <li>Conventional current is defined as the direction of positive charge flow.</li>
+        <li>In metals, mobile electrons move opposite to conventional current because they are negatively charged.</li>
+    </ul>
+    <p>The elementary charge \(e^-\) is:</p>
+    \[
+    q_0=-1.6022\times10^{-19}\ \mathrm C
+    \]
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301003">
+<front>
+    Ohm's Law, Resistance and Conductance
+</front>
+<answer>
+    <p>Ohm's law describes the linear relationship between voltage and current in an ohmic conductor:</p>
+    \[
+    V=IR
+    \]
+    <ul>
+        <li>V: voltage (V).</li>
+        <li>I: current (A).</li>
+        <li>R: resistance (Ω).</li>
+    </ul>
+    <p>Resistance is the proportionality constant between voltage and current. For a constant resistance, voltage and current are directly proportional.</p>
+    <p>Conductance G is the inverse of resistance:</p>
+    \[
+    G=\frac{1}{R}
+    \]
+    <p>Its SI unit is the siemens (S), equivalent to Ω⁻¹.</p>
+    <p>A linear resistor has resistance independent of the current flowing through it.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301004">
+<front>
+    Resistivity, Conductivity and Wire Geometry
+</front>
+<answer>
+    <p>Resistance depends both on the material and on the geometry of the conductor. For a uniform wire:</p>
+    \[
+    R=\rho\frac{L}{A}
+    \]
+    <ul>
+        <li>ρ: resistivity (Ω m), an intrinsic material property.</li>
+        <li>L: wire length (m).</li>
+        <li>A: cross-sectional area (m²).</li>
+    </ul>
+    <p>Consequently, a longer wire has greater resistance, while a wire with a larger cross-sectional area has lower resistance.</p>
+    <p>Conductivity σ is the inverse of resistivity:</p>
+    \[
+    \sigma=\frac{1}{\rho}
+    \]
+    <p>SI unit of conductivity: S/m.</p>
+    <p>Resistivity describes the material; resistance describes a particular component with a specific geometry.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301005">
+<front>
+    Current Density and Microscopic Ohm's Law
+</front>
+<answer>
+    <p>Current density describes the current flowing per unit cross-sectional area. In general, current through a surface is:</p>
+    \[
+    I=\int_S\vec J\cdot d\vec S
+    \]
+    <p>For a uniform current density perpendicular to a cross-sectional area:</p>
+    \[
+    I=JA
+    \]
+    <p>Current density has SI units of A/m².</p>
+    <p>The microscopic form of Ohm's law relates current density to the electric field:</p>
+    \[
+    \vec J=\sigma\vec E
+    \]
+    \[
+    \vec E=\rho\vec J
+    \]
+    <p>Unlike the macroscopic equation V = IR, these equations describe the local relationship between the electric field and current density inside a material.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301006">
+<front>
+    Drift Velocity and the Drude Model
+</front>
+<answer>
+    <p>Drift velocity is the average velocity of mobile charge carriers in a material under an applied electric field. In a metal, electrons drift opposite to conventional current.</p>
+    <p>The Drude model, proposed by Paul Drude in 1900, explains electrical conduction through repeated momentum-scattering events:</p>
+    <ul>
+        <li>Between scattering events, charge carriers accelerate under the electric field.</li>
+        <li>Scattering randomizes their momentum.</li>
+        <li>Their average velocity becomes constant under a constant electric field.</li>
+    </ul>
+    <p>The average drift velocity predicted by the model is:</p>
+    \[
+    \langle\vec v\rangle=\frac{q\tau}{m}\vec E
+    \]
+    <p>Its magnitude is:</p>
+    \[
+    v_d=\frac{|q|E\tau}{m}
+    \]
+    <p>Here τ is the mean scattering time, m is the carrier mass, and q is the carrier charge.</p>
+    <p>The drift speed is generally much smaller than the speed of carriers between scattering events.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301007">
+<front>
+    Drude Model: Conductivity and Scattering Time
+</front>
+<answer>
+    <p>In the Drude model, the conductivity of a material is:</p>
+    \[
+    \sigma=\frac{nq^2\tau}{m}
+    \]
+    <p>Where:</p>
+    <ul>
+        <li>n: mobile charge carrier number density (m⁻³).</li>
+        <li>q: charge of each carrier (C).</li>
+        <li>τ: mean time between momentum-scattering events (s).</li>
+        <li>m: carrier mass (kg).</li>
+    </ul>
+    <p>Combining this with resistivity gives:</p>
+    \[
+    \rho=\frac{m}{nq^2\tau}
+    \]
+    <p>Therefore, increasing the mean scattering time increases conductivity and decreases resistivity.</p>
+    <p>In metals, increasing temperature generally increases lattice vibrations and electron scattering, reducing τ and therefore conductivity.</p>
+    <p>Drude's original explanation of scattering by fixed lattice ions was incorrect. Real scattering involves defects, impurities, thermal lattice vibrations and surfaces.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+
+<card id="0301008">
+<front>
+    DC Circuits, Resistors and Voltage Sources
+</front>
+<answer>
+    <p>Direct current (DC) circuits are electrical systems in which currents and voltages are constant in time.</p>
+    <p>A resistor is a component that obeys Ohm's law. It is linear when its resistance is independent of current, giving a straight-line voltage-current relationship.</p>
+    \[
+    V=IR
+    \]
+    <p>A DC voltage source maintains a constant voltage across its terminals. A battery is a common example.</p>
+    <ul>
+        <li>The longer parallel line in a battery symbol represents the positive terminal (higher potential).</li>
+        <li>The shorter line represents the negative terminal (lower potential).</li>
+        <li>The physical orientation of a component's symbol does not change its electrical behavior.</li>
+    </ul>
+    <p>An ideal wire has zero resistance and therefore zero voltage drop along its length. Unless stated otherwise, circuit wires are assumed to be ideal.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301009">
+<front>
+    DC Current Sources and Circuit Connections
+</front>
+<answer>
+    <p>A DC current source supplies a constant current. Its circuit symbol contains an arrow indicating the direction of conventional current.</p>
+    <p>For any source, current flowing out of one terminal must equal current flowing into the other terminal.</p>
+    <p>Two important circuit connections are:</p>
+    <ul>
+        <li><b>Series:</b> Components are connected along the same current path and must carry the same current.</li>
+        <li><b>Parallel:</b> Components connect across the same two nodes and therefore have the same voltage.</li>
+    </ul>
+    <p>In circuit analysis, the electrical connections and nodes matter, not the physical arrangement or appearance of the diagram.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301010">
+<front>
+    Series Resistors and Equivalent Resistance
+</front>
+<answer>
+    <p>Resistors are in series when they carry the same current, with no alternative path between them.</p>
+    <p>For N resistors in series, the equivalent resistance is the sum of all individual resistances:</p>
+    \[
+    R_{\mathrm{eq}}=\sum_{n=1}^{N}R_n
+    \]
+    <p>For two resistors:</p>
+    \[
+    R_{\mathrm{eq}}=R_1+R_2
+    \]
+    <p>The same current flows through every resistor, while the total voltage is the sum of the individual voltage drops.</p>
+    <p>Using Ohm's law, the circuit current supplied by a voltage source V₀ is:</p>
+    \[
+    I=\frac{V_0}{R_1+R_2}
+    \]
+    <p>Series resistances add, so the equivalent resistance is greater than either individual resistance.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301011">
+<front>
+    Voltage Divider
+</front>
+<answer>
+    <p>A voltage divider consists of two or more series resistors connected across an input voltage. The output voltage is measured across one of the resistors.</p>
+    <p>For two resistors, with the output measured across R₂:</p>
+    \[
+    V_{\mathrm{out}}=V_{\mathrm{in}}\frac{R_2}{R_1+R_2}
+    \]
+    <p>The same current flows through both resistors, and the input voltage is divided proportionally to their resistances.</p>
+    <ul>
+        <li>Increasing R₂ increases the output voltage.</li>
+        <li>Increasing R₁ decreases the output voltage.</li>
+        <li>If R₁ = R₂, the output is half the input voltage.</li>
+    </ul>
+    <p>For example, equal resistors form a divide-by-two voltage divider.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301012">
+<front>
+    Parallel Resistors and Equivalent Resistance
+</front>
+<answer>
+    <p>Resistors are in parallel when they are connected across the same two nodes. They therefore have the same voltage across them, but their currents can differ.</p>
+    <p>For N parallel resistors:</p>
+    \[
+    \frac{1}{R_{\mathrm{eq}}}=\sum_{n=1}^{N}\frac{1}{R_n}
+    \]
+    <p>For two resistors:</p>
+    \[
+    R_{\mathrm{eq}}=\frac{R_1R_2}{R_1+R_2}
+    \]
+    <p>Each branch current can be calculated using Ohm's law:</p>
+    \[
+    I_1=\frac{V}{R_1},\qquad I_2=\frac{V}{R_2}
+    \]
+    <p>The total current is the sum of the branch currents:</p>
+    \[
+    I=I_1+I_2
+    \]
+    <p>The equivalent resistance is always smaller than the smallest individual resistance in a parallel combination of positive resistances.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301013">
+<front>
+    Potentiometers and Variable Resistors
+</front>
+<answer>
+    <p>A potentiometer is a three-terminal component consisting of a fixed resistive element and a movable contact called the wiper.</p>
+    <ul>
+        <li>The two outer terminals connect across the fixed total resistance.</li>
+        <li>The wiper moves along the resistive element.</li>
+        <li>The resistance between the wiper and either outer terminal varies with its position.</li>
+    </ul>
+    <p>The two resistances measured from the wiper to the outer terminals add up to the total fixed resistance:</p>
+    \[
+    R_{\mathrm{left}}+R_{\mathrm{right}}=R_{\mathrm{total}}
+    \]
+    <p>A potentiometer can be used as an adjustable voltage divider. When used as a variable resistor, it is also called a rheostat.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301014">
+<front>
+    Ground and Ground Types
+</front>
+<answer>
+    <p>Ground is a reference point in a circuit whose electric potential is defined as zero volts. All other potentials are measured relative to this reference.</p>
+    <p>The choice of ground is arbitrary and does not change actual voltage differences.</p>
+    <p>Three common types are:</p>
+    <ul>
+        <li><b>Signal ground:</b> A local voltage reference within a circuit. Different circuits may have different signal grounds.</li>
+        <li><b>Chassis ground:</b> A connection to a device's conductive metal enclosure, helping protect users from electrical shock.</li>
+        <li><b>Earth ground:</b> A connection to the Earth through a grounding conductor, often associated with the protective earth connection of a power system.</li>
+    </ul>
+    <p>Points connected to the same ground reference are at the same electric potential and behave as electrically connected nodes.</p>
+    <p>For example, with a 9 V battery:</p>
+    <ul>
+        <li>If the positive terminal is grounded, the negative terminal is at -9 V.</li>
+        <li>If the negative terminal is grounded, the positive terminal is at +9 V.</li>
+    </ul>
+    <p>The battery voltage remains 9 V in both cases.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+
+<card id="0301015">
+<front>
+    Electrical Power and Power Dissipation
+</front>
+<answer>
+    <p>Electrical power is the rate at which electrical energy is transferred or converted in a circuit.</p>
+    <p>For a DC circuit component:</p>
+    \[
+    P=IV
+    \]
+    <p>Using Ohm's law, the power dissipated by a resistor can also be expressed as:</p>
+    \[
+    P=I^2R=\frac{V^2}{R}
+    \]
+    <ul>
+        <li>P: power (watts, W).</li>
+        <li>I: current (amperes, A).</li>
+        <li>V: voltage (volts, V).</li>
+        <li>R: resistance (ohms, Ω).</li>
+    </ul>
+    <p>One watt equals one joule per second:</p>
+    \[
+    1\ \mathrm W=1\ \mathrm{J/s}
+    \]
+    <p>A resistor dissipates electrical energy, typically converting it into thermal energy and heating up. A nonzero resistance is required for resistive power dissipation at nonzero voltage or current.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+
+<card id="0301016">
+<front>
+    Kirchhoff's Rules: Loop and Junction Laws
+</front>
+<answer>
+    <p>Kirchhoff's rules provide a systematic method for analyzing complex circuits. They are based on conservation of energy and conservation of electric charge.</p>
+    <p><b>1. Loop rule (Kirchhoff's Voltage Law, KVL):</b></p>
+    <p>The sum of all voltage changes around any closed loop is zero:</p>
+    \[
+    \sum\Delta V=0
+    \]
+    <p>This follows from conservation of energy: a charge returning to its starting point has no net change in electric potential energy.</p>
+    <p><b>2. Junction rule (Kirchhoff's Current Law, KCL):</b></p>
+    <p>The total current entering a junction equals the total current leaving it:</p>
+    \[
+    \sum I_{\mathrm{in}}=\sum I_{\mathrm{out}}
+    \]
+    <p>This follows from conservation of electric charge: charge cannot continuously accumulate at an ideal circuit junction.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301017">
+<front>
+    Applying Kirchhoff's Loop Rule: Sign Conventions
+</front>
+<answer>
+    <p>To apply the loop rule, choose a starting point and a direction of travel around a closed loop. Add all voltage changes and set their sum equal to zero.</p>
+    <p><b>Across a resistor R:</b></p>
+    <ul>
+        <li>Moving in the same direction as current I: potential decreases.</li>
+        <li>Moving opposite to current I: potential increases.</li>
+    </ul>
+    \[
+    \Delta V_R=
+    \begin{cases}
+    -IR & \text{same direction as }I\\
+    +IR & \text{opposite direction to }I
+    \end{cases}
+    \]
+    <p><b>Across a voltage source:</b></p>
+    <ul>
+        <li>From negative to positive terminal: +V.</li>
+        <li>From positive to negative terminal: -V.</li>
+    </ul>
+    <p>Ideal wires have zero voltage change. The final algebraic sum around the loop must equal zero.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301018">
+<front>
+    Unknown Current Directions and Solving Circuit Equations
+</front>
+<answer>
+    <p>When analyzing an unknown circuit, current directions can initially be chosen arbitrarily and represented by arrows.</p>
+    <ul>
+        <li>A positive calculated current means the actual direction agrees with the assumed arrow.</li>
+        <li>A negative calculated current means the actual direction is opposite to the assumed arrow.</li>
+    </ul>
+    <p>To solve a circuit with multiple unknown currents:</p>
+    <ol>
+        <li>Assign reference directions to the unknown currents.</li>
+        <li>Write independent loop equations using KVL.</li>
+        <li>Write independent junction equations using KCL.</li>
+        <li>Obtain as many independent equations as unknowns.</li>
+        <li>Solve the resulting system of linear equations.</li>
+    </ol>
+    <p>The equations can also be represented as a matrix equation:</p>
+    \[
+    A\vec I=\vec V
+    \]
+    <p>Extra significant figures should be retained during intermediate calculations, with rounding performed at the end.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301019">
+<front>
+    Ideal and Nonideal Voltage and Current Sources
+</front>
+<answer>
+    <p>An ideal voltage source maintains a constant terminal voltage regardless of current and has zero internal resistance.</p>
+    <p>A real voltage source has a small internal resistance Rin, modeled as a resistor in series with an ideal voltage source:</p>
+    \[
+    I=\frac{V_0}{R+R_{\mathrm{in}}}
+    \]
+    <p>It behaves approximately ideally when:</p>
+    \[
+    R_{\mathrm{in}}\ll R
+    \]
+    <p>An ideal current source maintains a constant current regardless of terminal voltage and has infinite internal resistance.</p>
+    <p>A real current source has a large but finite internal resistance Rin, modeled in parallel with an ideal current source. With an external resistor R, the current through the load is:</p>
+    \[
+    I=I_0\frac{R_{\mathrm{in}}}{R+R_{\mathrm{in}}}
+    \]
+    <p>It behaves approximately ideally when:</p>
+    \[
+    R_{\mathrm{in}}\gg R
+    \]
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301020">
+<front>
+    Voltmeters, Ammeters and Ideal Meter Properties
+</front>
+<answer>
+    <p>A voltmeter measures the potential difference between two points and must be connected in parallel with the component.</p>
+    <ul>
+        <li>Ideal voltmeter: infinite internal resistance.</li>
+        <li>Real voltmeter: very large but finite internal resistance.</li>
+    </ul>
+    <p>An ammeter measures the current through a component and must be connected in series.</p>
+    <ul>
+        <li>Ideal ammeter: zero internal resistance.</li>
+        <li>Real ammeter: very small but nonzero internal resistance.</li>
+    </ul>
+    <p>Reversing the meter connections reverses the sign of the reading.</p>
+    <p>The ideal meter properties ensure that the measurement does not disturb the original circuit:</p>
+    \[
+    R_{\mathrm{voltmeter}}\rightarrow\infty
+    \]
+    \[
+    R_{\mathrm{ammeter}}\rightarrow0
+    \]
+    <p>A digital multimeter (DMM) can typically function as a voltmeter, ammeter and ohmmeter, and may provide additional measurement functions.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301021">
+<front>
+    Ohmmeters and Four-Wire Resistance Measurements
+</front>
+<answer>
+    <p>An ohmmeter measures resistance by supplying a known current and measuring the resulting voltage:</p>
+    \[
+    R=\frac{V}{I}
+    \]
+    <p>An ohmmeter should not be used on a circuit containing active voltage or current sources, since they can interfere with the measurement.</p>
+    <p>Ordinary two-wire measurements include the resistance of both measurement leads:</p>
+    \[
+    R_{\mathrm{measured}}=R+2R_{\mathrm{lead}}
+    \]
+    <p>When lead resistance is significant, a four-wire measurement (Kelvin measurement) can eliminate its contribution:</p>
+    <ul>
+        <li>Two wires supply a known current through the component.</li>
+        <li>Two separate wires measure the voltage directly across the component.</li>
+        <li>An ideal voltmeter draws no current, so its leads produce no voltage drop.</li>
+    </ul>
+    <p>The true component resistance is then obtained from:</p>
+    \[
+    R=\frac{V_{\mathrm{component}}}{I}
+    \]
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301022">
+<front>
+    Nonideal Meters and Measurement Errors
+</front>
+<answer>
+    <p>Real meters have finite or nonzero internal resistance, so they can alter the circuit being measured.</p>
+    <p><b>Nonideal voltmeter:</b> Connected in parallel with a resistor R, its internal resistance Rin changes the equivalent resistance to:</p>
+    \[
+    R_{\mathrm{eq}}=\frac{RR_{\mathrm{in}}}{R+R_{\mathrm{in}}}
+    \]
+    <p>This loading effect can change the measured voltage. The voltmeter approximates an ideal one when Rin is much greater than R.</p>
+    <p><b>Nonideal ammeter:</b> Connected in series, its internal resistance adds to the circuit resistance and can reduce the measured current. It approximates an ideal ammeter when its internal resistance is much smaller than the circuit resistance.</p>
+    <p>Therefore, a good measurement instrument should have as little influence as possible on the system being measured.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+
+<card id="0301023">
+<front>
+    Thevenin Equivalent Circuit
+</front>
+<answer>
+    <p>Thevenin's theorem states that any linear two-terminal circuit consisting of resistors and independent voltage or current sources can be represented by an equivalent circuit containing:</p>
+    <ul>
+        <li>An ideal DC voltage source VTH.</li>
+        <li>A resistor RTH connected in series with that source.</li>
+    </ul>
+    <p>The Thevenin equivalent is specific to the two chosen output terminals. Changing the terminals generally changes the equivalent voltage and resistance.</p>
+    <p>The equivalent circuit reproduces the same voltage-current relationship at those terminals as the original circuit.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301024">
+<front>
+    Thevenin Voltage and Resistance
+</front>
+<answer>
+    <p>The Thevenin equivalent is determined using two measurements at the specified output terminals:</p>
+    <p><b>1. Thevenin voltage:</b> The open-circuit voltage measured between the terminals using an ideal voltmeter.</p>
+    \[
+    V_{\mathrm{TH}}=V_{\mathrm{OC}}
+    \]
+    <p><b>2. Thevenin resistance:</b> The ratio of the open-circuit voltage to the short-circuit current.</p>
+    \[
+    R_{\mathrm{TH}}=\frac{V_{\mathrm{TH}}}{I_{\mathrm{SC}}}
+    \]
+    <p>Alternatively, for a circuit containing independent sources, deactivate the sources:</p>
+    <ul>
+        <li>Replace ideal voltage sources with short circuits (zero internal resistance).</li>
+        <li>Replace ideal current sources with open circuits (infinite internal resistance).</li>
+    </ul>
+    <p>Then calculate the equivalent resistance seen from the output terminals.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301025">
+<front>
+    Norton Equivalent Circuit
+</front>
+<answer>
+    <p>Norton's theorem states that any linear two-terminal circuit can be represented by an equivalent circuit containing:</p>
+    <ul>
+        <li>An ideal DC current source IN.</li>
+        <li>A resistor RN connected in parallel with the current source.</li>
+    </ul>
+    <p>The Norton current is the short-circuit current measured between the output terminals:</p>
+    \[
+    I_{\mathrm N}=I_{\mathrm{SC}}
+    \]
+    <p>The Norton resistance is determined using the open-circuit voltage and short-circuit current:</p>
+    \[
+    R_{\mathrm N}=\frac{V_{\mathrm{OC}}}{I_{\mathrm{SC}}}
+    \]
+    <p>The Norton equivalent, like the Thevenin equivalent, depends on the selected pair of output terminals.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301026">
+<front>
+    Relationship Between Thevenin and Norton Equivalents
+</front>
+<answer>
+    <p>The Thevenin and Norton equivalents describe exactly the same terminal behavior and can be converted into one another.</p>
+    <p>Their equivalent resistances are identical:</p>
+    \[
+    R_{\mathrm{TH}}=R_{\mathrm N}
+    \]
+    <p>The source relationships are:</p>
+    \[
+    V_{\mathrm{TH}}=I_{\mathrm N}R_{\mathrm{TH}}
+    \]
+    \[
+    I_{\mathrm N}=\frac{V_{\mathrm{TH}}}{R_{\mathrm{TH}}}
+    \]
+    <p>Thevenin uses a voltage source in series with a resistor, while Norton uses a current source in parallel with the same resistance.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0301027">
+<front>
+    Connecting a Load to a Thevenin Equivalent
+</front>
+<answer>
+    <p>One major advantage of equivalent circuits is that they simplify the analysis of an external load connected to a complex circuit.</p>
+    <p>When a load resistor RL is connected to a Thevenin equivalent circuit, it forms a simple series circuit with RTH and the voltage source VTH.</p>
+    <p>The load voltage is obtained using the voltage divider equation:</p>
+    \[
+    V_L=V_{\mathrm{TH}}\frac{R_L}{R_L+R_{\mathrm{TH}}}
+    \]
+    <p>The load current is:</p>
+    \[
+    I_L=\frac{V_{\mathrm{TH}}}{R_L+R_{\mathrm{TH}}}
+    \]
+    <p>This allows us to analyze how a complex original circuit behaves when different loads are connected to its terminals without repeatedly solving the entire circuit.</p>
+</answer>
+<tags>linear-dc-circuits</tags>
+<figure></figure>
+</card>
+
+
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']]
+  }
+};
+</script>
+
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<link rel="stylesheet" href="../styling_preview.css">
+
+<!-- CARD -->
+<!--
+<card id="">
+<front>
+</front>
+<answer>
+<ul>
+    <li></li>
+    <li></li>
+</ul>
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+-->

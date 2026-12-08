@@ -1,0 +1,500 @@
+<card id="0302001">
+<front>
+    Linear AC Circuits, Capacitance and Inductance
+</front>
+<answer>
+    <p>AC (alternating current) circuits have voltages and currents that vary with time, often sinusoidally. A linear component has properties that do not depend on the amplitude of the current through it.</p>
+
+    <p><b>Capacitance</b> describes the ability of two separated conductors to store electric charge. The charge magnitude Q is proportional to the voltage V between them:</p>
+    \[
+    Q=CV
+    \]
+    <ul>
+        <li>SI unit: farad (F).</li>
+        <li>A capacitor stores energy in its electric field.</li>
+        <li>For a parallel-plate capacitor:</li>
+    </ul>
+    \[
+    C=\frac{\kappa\varepsilon_0 A}{d}
+    \]
+    <ul>
+        <li>A: plate area; d: plate separation.</li>
+        <li>\(\varepsilon_0=8.854\times10^{-12}\ \mathrm{F/m}\): permittivity of free space.</li>
+        <li>\(\kappa\): relative permittivity (dielectric constant); it is 1 for free space and greater than 1 for conventional insulating materials.</li>
+    </ul>
+
+    <p><b>Inductance</b> describes the opposition to changes in current caused by an induced voltage. By Lenz's law, the induced voltage opposes the change in current:</p>
+    \[
+    V=L\frac{dI}{dt}
+    \]
+    <ul>
+        <li>SI unit: henry (H).</li>
+        <li>An inductor stores energy in its magnetic field.</li>
+        <li>For a solenoid:</li>
+    </ul>
+    \[
+    L=\frac{\mu_r\mu_0N^2A}{\ell}
+    \]
+    <ul>
+        <li>N: number of turns; A: loop area; \(\ell\): solenoid length.</li>
+        <li>\(\mu_0=4\pi\times10^{-7}\ \mathrm{H/m}\): permeability of free space.</li>
+        <li>\(\mu_r\): relative permeability of the material.</li>
+    </ul>
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0302002">
+<front>
+    Capacitor and Inductor Energy, Combinations and DC Behavior
+</front>
+<answer>
+    <p><b>Energy stored in a capacitor:</b></p>
+    \[
+    E_C=\frac{1}{2}CV^2=\frac{Q^2}{2C}
+    \]
+    <p><b>Equivalent capacitance:</b></p>
+    <ul>
+        <li>Series capacitors have the same charge, and their equivalent capacitance is smaller than any individual capacitance.</li>
+    </ul>
+    \[
+    \frac{1}{C_{\mathrm{eq}}}=\sum_{n=1}^{N}\frac{1}{C_n}
+    \]
+    <ul>
+        <li>Parallel capacitors have the same voltage, and their capacitances add.</li>
+    </ul>
+    \[
+    C_{\mathrm{eq}}=\sum_{n=1}^{N}C_n
+    \]
+
+    <p><b>Energy stored in an inductor:</b></p>
+    \[
+    E_L=\frac{1}{2}LI^2
+    \]
+    <p><b>Equivalent inductance:</b> Inductors combine in the same way as resistors.</p>
+    <ul>
+        <li>Series inductors carry the same current:</li>
+    </ul>
+    \[
+    L_{\mathrm{eq}}=\sum_{n=1}^{N}L_n
+    \]
+    <ul>
+        <li>Parallel inductors have the same voltage:</li>
+    </ul>
+    \[
+    \frac{1}{L_{\mathrm{eq}}}=\sum_{n=1}^{N}\frac{1}{L_n}
+    \]
+
+    <p><b>Behavior at zero frequency (DC):</b></p>
+    <ul>
+        <li>An ideal capacitor behaves as an open circuit after reaching steady state: no DC current flows through it.</li>
+        <li>An ideal inductor behaves as a short circuit at DC: it has zero voltage across it.</li>
+        <li>A real inductor has wire resistance and can be modeled as an ideal inductor in series with a resistor.</li>
+    </ul>
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0302003">
+<front>
+    RC and RL Transient Responses
+</front>
+<answer>
+    <p>A transient response is the time-dependent behavior that occurs after a circuit is switched or disturbed. It eventually dies out, leaving the steady-state DC behavior.</p>
+
+    <p><b>Series RC circuit: capacitor charging</b></p>
+    <p>A resistor R and initially uncharged capacitor C are connected to a DC source V₀ at t = 0. The time constant is:</p>
+    \[
+    \tau_{RC}=RC
+    \]
+    <p>For t ≥ 0:</p>
+    \[
+    Q(t)=V_0C\left(1-e^{-t/(RC)}\right)
+    \]
+    \[
+    V_C(t)=V_0\left(1-e^{-t/(RC)}\right)
+    \]
+    \[
+    V_R(t)=V_0e^{-t/(RC)}
+    \]
+    \[
+    I(t)=\frac{V_0}{R}e^{-t/(RC)}
+    \]
+    <ul>
+        <li>Initially, the uncharged capacitor acts like a short circuit: current is maximum and capacitor voltage is zero.</li>
+        <li>As the capacitor charges, current and resistor voltage decrease.</li>
+        <li>At steady state, the capacitor is fully charged to V₀, and current is zero.</li>
+        <li>After one time constant, an exponential factor has fallen to \(e^{-1}\approx0.37\).</li>
+        <li>Discharging a capacitor through a resistor also produces exponential behavior with time constant RC.</li>
+    </ul>
+
+    <p><b>Series RL circuit: current buildup</b></p>
+    <p>A resistor R and inductor L are connected to a DC source V₀ at t = 0. The time constant is:</p>
+    \[
+    \tau_{RL}=\frac{L}{R}
+    \]
+    <p>For t ≥ 0:</p>
+    \[
+    I(t)=\frac{V_0}{R}\left(1-e^{-tR/L}\right)
+    \]
+    \[
+    V_R(t)=V_0\left(1-e^{-tR/L}\right)
+    \]
+    \[
+    V_L(t)=V_0e^{-tR/L}
+    \]
+    <ul>
+        <li>Initially, the inductor prevents an instantaneous change in current, so current is zero.</li>
+        <li>As current increases, the inductor voltage decreases and resistor voltage increases.</li>
+        <li>At steady state, the inductor behaves as a short circuit and current reaches V₀/R.</li>
+        <li>The inductor resists rapid changes in current, just as a capacitor resists rapid changes in voltage.</li>
+    </ul>
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0302004">
+<front>
+    LC and RLC Transient Responses and Resonant Frequency
+</front>
+<answer>
+    <p><b>Series LC circuit:</b> An initially uncharged capacitor and an ideal inductor are connected to a DC source V₀ at t = 0. With no resistance, energy oscillates between the capacitor's electric field and the inductor's magnetic field.</p>
+    <p>The natural angular frequency and ordinary frequency are:</p>
+    \[
+    \omega_0=\frac{1}{\sqrt{LC}}
+    \qquad
+    f_0=\frac{1}{2\pi\sqrt{LC}}
+    \]
+    <p>For t ≥ 0:</p>
+    \[
+    Q(t)=V_0C(1-\cos\omega_0t)
+    \]
+    \[
+    V_C(t)=V_0(1-\cos\omega_0t)
+    \]
+    \[
+    V_L(t)=V_0\cos\omega_0t
+    \]
+    \[
+    I(t)=V_0C\omega_0\sin\omega_0t
+    \]
+    <ul>
+        <li>The capacitor and inductor voltages oscillate at the same frequency and are π radians (180°) out of phase.</li>
+        <li>In an ideal LC circuit, oscillations continue forever because there is no resistance to dissipate energy.</li>
+    </ul>
+
+    <p><b>Series RLC circuit:</b> Adding resistance causes energy dissipation, so oscillations decrease in amplitude over time. The charge obeys:</p>
+    \[
+    \frac{d^2Q}{dt^2}+\frac{R}{L}\frac{dQ}{dt}+\frac{Q}{LC}=\frac{V_0}{L}
+    \]
+    <p>For the underdamped case:</p>
+    \[
+    \frac{1}{LC}>\left(\frac{R}{2L}\right)^2
+    \]
+    \[
+    \tau=\frac{2L}{R}
+    \qquad
+    \omega=\sqrt{\frac{1}{LC}-\left(\frac{R}{2L}\right)^2}
+    \]
+    <ul>
+        <li>The oscillation amplitude decays exponentially with time constant τ.</li>
+        <li>The damped angular frequency ω is lower than the undamped natural frequency ω₀.</li>
+        <li>Resistance eventually causes the transient oscillations to disappear.</li>
+    </ul>
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0302005">
+<front>
+    AC Impedance, Phase and Component Impedances
+</front>
+<answer>
+    <p>Impedance Z is the complex ratio of voltage to current in an AC circuit. It generalizes resistance to circuits with time-varying sinusoidal signals.</p>
+    \[
+    Z=\frac{V(t)}{I(t)}
+    \]
+    <ul>
+        <li>SI unit: ohm (Ω).</li>
+        <li>Impedance is generally complex because voltage and current can have different amplitudes and phases.</li>
+        <li>For sinusoidal signals, voltage and current have the same angular frequency ω.</li>
+    </ul>
+    <p>If voltage and current are represented by complex exponentials:</p>
+    \[
+    V(t)=V_0e^{i(\omega t+\phi_V)}
+    \qquad
+    I(t)=I_0e^{i(\omega t+\phi_I)}
+    \]
+    \[
+    Z=\frac{V_0}{I_0}e^{i(\phi_V-\phi_I)}
+    \]
+    <p>The impedance magnitude and phase angle are:</p>
+    \[
+    |Z|=\frac{V_0}{I_0}
+    \qquad
+    \phi=\phi_V-\phi_I
+    \]
+
+    <p><b>Rectangular form:</b></p>
+    \[
+    Z=X+iY
+    \]
+    \[
+    |Z|=\sqrt{X^2+Y^2}
+    \qquad
+    \phi=\tan^{-1}\left(\frac{Y}{X}\right)
+    \]
+    <ul>
+        <li>X is the real part, sometimes called resistance.</li>
+        <li>Y is the imaginary coefficient, called reactance.</li>
+        <li>Both X and Y have units of ohms.</li>
+    </ul>
+
+    <p><b>Ideal component impedances:</b></p>
+    \[
+    Z_R=R
+    \qquad
+    Z_C=\frac{1}{i\omega C}=-\frac{i}{\omega C}
+    \qquad
+    Z_L=i\omega L
+    \]
+    <ul>
+        <li>Resistor: voltage and current are in phase, so \(\phi=0\).</li>
+        <li>Capacitor: voltage lags current by 90°, so \(\phi=-\pi/2\).</li>
+        <li>Inductor: voltage leads current by 90°, so \(\phi=+\pi/2\).</li>
+        <li>Capacitive reactance decreases as frequency increases.</li>
+        <li>Inductive reactance increases as frequency increases.</li>
+    </ul>
+
+    <p><b>Combining impedances:</b> Impedances combine just like resistors, including when they are complex numbers.</p>
+    \[
+    Z_{\mathrm{series}}=\sum_{n=1}^{N}Z_n
+    \]
+    \[
+    \frac{1}{Z_{\mathrm{parallel}}}=\sum_{n=1}^{N}\frac{1}{Z_n}
+    \]
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0302006">
+<front>
+    Instantaneous and Average Power in AC Circuits
+</front>
+<answer>
+    <p>Instantaneous AC power is the product of the real, physical voltage and current values:</p>
+    \[
+    P(t)=\operatorname{Re}[I(t)]\operatorname{Re}[V(t)]
+    \]
+    <p>For sinusoidal signals with zero-to-peak amplitudes I₀ and V₀, and phase difference φ, the time-average power is:</p>
+    \[
+    P_{\mathrm{avg}}=\frac{1}{2}I_0V_0\cos\phi
+    \]
+    <p>We define root-mean-square (rms) amplitudes as:</p>
+    \[
+    I_{\mathrm{rms}}=\frac{I_0}{\sqrt{2}}
+    \qquad
+    V_{\mathrm{rms}}=\frac{V_0}{\sqrt{2}}
+    \]
+    <p>Therefore, average AC power is:</p>
+    \[
+    P_{\mathrm{avg}}=I_{\mathrm{rms}}V_{\mathrm{rms}}\cos\phi
+    \]
+    <ul>
+        <li>Rms values are commonly used when specifying AC voltage and current amplitudes.</li>
+        <li>\(\cos\phi\) is the power factor.</li>
+        <li>The phase difference determines how much of the apparent voltage-current product becomes average power.</li>
+    </ul>
+
+    <p><b>Average power in ideal components:</b></p>
+    <ul>
+        <li>Resistor: φ = 0, so it dissipates average power.</li>
+    </ul>
+    \[
+    P_{\mathrm{avg}}=I_{\mathrm{rms}}V_{\mathrm{rms}}
+    \]
+    <ul>
+        <li>Ideal inductor: φ = π/2, so average power is zero.</li>
+        <li>Ideal capacitor: φ = −π/2, so average power is zero.</li>
+    </ul>
+    <p>Ideal capacitors and inductors still exchange energy with the circuit: they absorb energy during part of the cycle and return it during another part. They do not dissipate net energy over a complete cycle.</p>
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0302007">
+<front>
+    Series and Parallel RLC Resonance and Quality Factor
+</front>
+<answer>
+    <p><b>Resonance</b> occurs when inductive and capacitive effects cancel. The resonant angular frequency and ordinary frequency are:</p>
+    \[
+    \omega_0=\frac{1}{\sqrt{LC}}
+    \qquad
+    f_0=\frac{1}{2\pi\sqrt{LC}}
+    \]
+
+    <p><b>Series RLC circuit:</b> The resistor, inductor and capacitor are in series, so their impedances add.</p>
+    \[
+    Z_{\mathrm{eq}}=R+i\left(\omega L-\frac{1}{\omega C}\right)
+    \]
+    \[
+    |Z_{\mathrm{eq}}|=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}
+    \]
+    \[
+    \phi=\tan^{-1}\left(\frac{\omega L-1/(\omega C)}{R}\right)
+    \]
+    <ul>
+        <li>At resonance, \(\omega L=1/(\omega C)\), so the inductive and capacitive impedances cancel.</li>
+        <li>Impedance magnitude is minimum and equals R.</li>
+        <li>Phase angle is zero; voltage and current are in phase.</li>
+        <li>For a fixed rms source voltage, current and average power are maximum at resonance.</li>
+    </ul>
+    \[
+    P_{\mathrm{avg}}=
+    \frac{V_{\mathrm{rms}}^2R}
+    {R^2+\left(\omega L-1/(\omega C)\right)^2}
+    \]
+    <p>The series RLC quality factor is:</p>
+    \[
+    Q=\frac{\omega_0}{\Delta\omega}
+    =\frac{1}{R}\sqrt{\frac{L}{C}}
+    \]
+
+    <p><b>Parallel RLC circuit:</b> The resistor, inductor and capacitor are in parallel.</p>
+    \[
+    Z_{\mathrm{eq}}=
+    \left(\frac{1}{R}+i\left(\omega C-\frac{1}{\omega L}\right)\right)^{-1}
+    \]
+    \[
+    |Z_{\mathrm{eq}}|=
+    \frac{1}{\sqrt{(1/R)^2+(\omega C-1/(\omega L))^2}}
+    \]
+    \[
+    \phi=\tan^{-1}\left(R\left(\frac{1}{\omega L}-\omega C\right)\right)
+    \]
+    <ul>
+        <li>At resonance, inductive and capacitive effects cancel.</li>
+        <li>Impedance magnitude is maximum and equals R.</li>
+        <li>Phase angle is zero.</li>
+        <li>For a fixed rms source current, voltage and average power are maximum at resonance.</li>
+    </ul>
+    \[
+    P_{\mathrm{avg}}=
+    \frac{I_{\mathrm{rms}}^2R}
+    {1+R^2(\omega C-1/(\omega L))^2}
+    \]
+    <p>The parallel RLC quality factor is:</p>
+    \[
+    Q=R\sqrt{\frac{C}{L}}
+    \]
+
+    <p><b>Quality factor:</b> A unitless measure of how sharp or narrow a resonance is.</p>
+    \[
+    Q=\frac{\omega_0}{\Delta\omega}
+    \]
+    <ul>
+        <li>\(\Delta\omega\) is the full width at half maximum (FWHM) of the average-power resonance curve.</li>
+        <li>Large Q means a sharper, narrower resonance.</li>
+        <li>Small Q means a broader resonance.</li>
+        <li>For a resonant circuit: Q greater than 1/2 is underdamped, Q less than 1/2 is overdamped, and Q equal to 1/2 is critically damped.</li>
+    </ul>
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<card id="0302008">
+<front>
+    Oscilloscope Operation, Triggering and Probe Loading
+</front>
+<answer>
+    <p>An oscilloscope measures voltage as a function of time. It displays the waveform over a selected time interval and can measure multiple signals using separate channels.</p>
+
+    <p><b>Triggering:</b> A trigger establishes the time reference for each measurement by defining when the signal crosses a selected voltage level.</p>
+    <ul>
+        <li>Rising-edge trigger: detects a crossing from below to above the trigger voltage.</li>
+        <li>Falling-edge trigger: detects a crossing from above to below the trigger voltage.</li>
+        <li>Normal mode: the display updates only when the trigger condition is met.</li>
+        <li>Auto mode: the display updates even if the trigger condition is not met; the instrument then chooses an arbitrary time reference.</li>
+        <li>If a periodic waveform appears to drift horizontally, the oscilloscope may not be triggering consistently.</li>
+        <li>External triggering uses a separate signal to establish the time reference.</li>
+    </ul>
+
+    <p><b>Reading the display:</b></p>
+    <ul>
+        <li>Vertical scale: volts per division for each channel.</li>
+        <li>Horizontal scale: time per division, shared by all channels.</li>
+        <li>Ground-position indicators show the 0 V reference for each channel.</li>
+        <li>Trigger level and trigger source are displayed as part of the trigger settings.</li>
+    </ul>
+
+    <p><b>BNC connectors and grounding:</b></p>
+    <ul>
+        <li>BNC connectors have a center conductor for the signal and an outer conductor for ground.</li>
+        <li>The grounds of multiple oscilloscope channels are electrically connected inside the instrument and typically connected to line ground.</li>
+        <li>Therefore, all channel ground clips must connect to points at the same electric potential. Connecting them to different potentials can create a short circuit through the oscilloscope.</li>
+    </ul>
+
+    <p><b>Oscilloscope probes and attenuation:</b></p>
+    <ul>
+        <li>A probe is not simply a pair of wires; it contains a voltage divider to reduce loading on the measured circuit.</li>
+        <li>Common attenuation settings include 1X, 10X and 100X.</li>
+        <li>A 10X probe divides the signal voltage by 10 before it reaches the oscilloscope. The oscilloscope compensates by multiplying the displayed voltage by 10.</li>
+        <li>The channel attenuation setting must match the probe's attenuation factor. An ordinary cable has no probe divider and should use the 1X setting.</li>
+    </ul>
+
+    <p><b>Why probe loading matters:</b> An oscilloscope has finite input resistance and capacitance. A typical input may be approximately 10 MΩ and 20 pF, while probe capacitance adds further capacitance.</p>
+    \[
+    |Z_{\mathrm{in}}|=
+    \left(\frac{1}{R^2}+(\omega C)^2\right)^{-1/2}
+    \]
+    <ul>
+        <li>As frequency increases, capacitive reactance decreases and input impedance magnitude falls.</li>
+        <li>If the oscilloscope input impedance is not much larger than the impedance of the circuit being measured, the instrument can alter the circuit's behavior.</li>
+        <li>The probe's voltage divider helps present a high resistive impedance and reduce loading, especially at higher frequencies.</li>
+        <li>Oscilloscopes designed for microwave frequencies often use a 50 Ω input rather than the approximately 10 MΩ input common in general-purpose oscilloscopes.</li>
+    </ul>
+</answer>
+<tags>linear-ac-circuits</tags>
+<figure></figure>
+</card>
+
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+<!------------------------------------- NEW ------------------------------------->
+
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']]
+  }
+};
+</script>
+
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<link rel="stylesheet" href="../styling_preview.css">
+
+<!-- CARD -->
+<!--
+<card id="">
+<front>
+</front>
+<answer>
+<ul>
+    <li></li>
+    <li></li>
+</ul>
+</answer>
+<tags>Interaction</tags>
+<figure></figure>
+</card>
+-->
