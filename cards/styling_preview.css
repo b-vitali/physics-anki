@@ -67,6 +67,37 @@ mjx-container {
     color: #1483ce !important;
 }
 
+/* Tables */
+answer table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: auto;
+    min-width: 60%;
+    text-align: center;
+}
+
+/* Table cells */
+answer th,
+answer td {
+    padding: 10px 15px;
+    text-align: center;
+    color: #ffffff;
+
+}
+
+
+/* Table headers */
+answer th {
+    background-color: #163a56;
+    color: #ffffff;
+}
+
+/* Table borders */
+answer td,
+answer th {
+    border: 1px solid #ddd;
+}
+
 /* Optional figure */
 figure {
     display: block;
