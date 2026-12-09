@@ -165,7 +165,7 @@ If target depletion is negligible, production is approximately constant and \(N_
 <p><b>Additional:</b> Cherenkov radiation is emitted in a cone by a charged particle when it travels faster than the phase velocity of light in a medium:</p>
 \[
 \beta n > 1
-\]"	Leo	2		Interaction Overview
+\]"	Leo	2		Interaction
 0102002	Cross section of a nuclear reaction	"<p>Measure the probability of a nuclear reaction to occur.</p>
     <ul>
         <li>The <b>differential cross section</b> 
@@ -965,6 +965,125 @@ A smaller spatial resolution value corresponds to better position measurement."	
         </ul>
     </li>
 </ul>"	Leo	5		Detectors
+0106001	Broad overview of ionization detectors	"<p>Instrument based on the direct collection of the ionization electrons and ions produced in a gas by passing radiation. There are three ""besic"" detecotrs</p>
+    <ul>
+        <li>ionization chamber</li>
+        <li>proportional counter</li>
+        <li>Geiger-M&uuml;ller</li>
+    </ul>
+    <p>Using simila principles but in a more developed infrastrucutre gave birth to:</p>
+    <ul>
+        <li>multi-wire proportional</li>
+        <li>drift chamber</li>
+        <li>projection chamber</li>
+    </ul>
+chamber."	Leo	6		ionization-detectors
+0106002	Gas ionization detectors	"<p>To use and collect ionization from radiation a gas is the obvious choice, due to the greater mobility of electrons and ions.</p>
+
+    <p>The simplest version is a conductive cylider filled with a suitable gas, often noble like Argon, with  a conducting wire in the center with positive voltage \(V_0\)</p>
+
+    <p>The electrons will be accelerated towards the anode and the ions toward the cathode where they are collected. The signal depends on the field intensity and the total charge depends on the voltage applied:</p>
+    <ul>
+        <li><b>recombination</b>: charges recombine before being collected</li>
+        <li><b>ionization chamber</b>: all created pairs are collected and further increases in voltage show no effect</li>
+        <li><b>proportional counter</b>: increasing again the free electrons accelerate enogh to furthe ionize the gas. This <i>avalanche</i> happens near the wire</li>
+        <li><b>limited proportionalality</b>: the charge created are so many they distort the electric field around the anode</li>
+        <li><b>Geiger-M&uuml;ller</b>: instead of a single, localized avalanche, the entire length of the anode is triggered. A quenching gas must be present in the medium to absorb the photons.</li>
+        <li><b>discharge</b>: continuous breakdown occurs with or without radiation</li>
+    </ul>
+chamber."	Leo	6	"<img src=""Leo_6_ionizationdetector-regions"">"	ionization-detectors
+0106003	Ionization Mechanisms	"<p>We saw the energy loss can bring to excitation or ionization, but there are more ways:</p>
+    <ul>
+        <li>Excitation: \(Xp\rightarrow X^*p\) is resonant and requires the correct energy.</li>
+        <li>Ionization: \(Xp\rightarrow X^+e^-p\) does not require a specific energy and has slightly higher cross section but has a threshold.</li>
+        <li>Penning Effect: some atoms, due to a spin-parity difference, deexcite only if hitting another atom \(Ne^* Ar \rightarrow Ne Ar^+e^-\)</li>
+        <li>Molecular ions: in noble gasses a positive ion interacts with a neutral atom to form a molecular ion \(He^+ He \rightarrow He_2^+\)</li>
+    </ul>
+
+    <p>1 pair per 30 eV lost: These processes are sthochastic but that's the number on average.</p>
+
+    <p>The average energy, \(w\), required for creating an electron-ion pair is important since it determines the efficiency and the energy resolution of the detector.</p>
+    \[R=2.35\sqrt\frac{Fw}{E}\]"	Leo	6		ionization-detectors
+0106004	Recombination and Electron Attachment	"<p>Producing the charge is crucial but so is the collection. Two proceses hinder the signal.</p>
+    <ul>
+        <li>Recombination: \(X^*e^-\rightarrow X\gamma\) or \(X^+Y^-\rightarrow XY\gamma\) pairs will generally recombine under the force of their electric attraction and the rate will depend on the concentrations</li>
+        <li>Electron attachment: \(Xe^-\rightarrow X^-\gamma\) is the capture of an electron by a electronegative atom. These atoms have an <i>almost</i> full outer layer [\(O_2,\ H_2O,\ CO_2\)].</li>
+    </ul>"	Leo	6		ionization-detectors
+0106005	Transport of Electrons and Ions in Gases	"<p>For the most part, this motion is described by the classical kinetic theory of gases. Two phenomena are of particular importance: diffusion, and drift in an electric field.</p>
+    <ul>
+        <li>Diffusion: in absence of E, the charges diffuse uniformly and lose energy. Using Maxwell distribution, with \(k\) Boltzmann's constan we find \(10^6\ cm/s\) for electrons and \(10^4\ cm/s\) for ions 
+        \[v=\sqrt\frac{8kT}{\pi m}\]
+        After a time \(t\) the diffusion the distribution is aproximately a gaussian, with \(D\) the diffusion coefficient 
+        \[\frac{dN}{dx}\propto\exp\left(-\frac{x^2}{4Dt}\right),\ \sigma(r)=\sqrt{6Dt}\]
+        \[D=\frac{1}{3}\lambda\propto\frac{1}{p}\sqrt\frac{(kT)^3}{m}\]</li>
+        <li>Drift: in presence of E the charges are accelerated, interrupted by the collisions with the gas. The <i>drift velocity</i> is the average velocity atteined and we can define the <i>mobility</i></li>
+        \[\mu=v_{drift}/E;\ D/\mu=kT/e\]
+    </ul>"	Leo	6		ionization-detectors
+0106006	Avalanche multiplication	"<p>The Multiplication in gas detectors occurs when the ionization electrons gain sufficient energy and, because of the greater mobility of the electrons, the avalanche has the form of a liquid-drop.</p>
+
+    <p>If \(\lambda\) is the mean free path and \(\alpha=1/lambda\) is the <i>first Townsend coefficient</i>. 
+    This can be dependent on the position depending of the \(E\) shape.
+    Starting with \(n\) electrons there will be \(dn\) new electrons</p>
+    \[dn=n\alpha dx\Rightarrow n=n_0\exp(\alpha x)\]    
+
+    <p>The multiplication factor is then</p>
+    \[M=\exp\int\alpha dx\approx\exp(\alpha x);\ M < 10^8\]"	Leo	6		ionization-detectors
+0106007	Cylindrical proportional counter	"<p>Proportional counter is generally used for low energy x-rays (few keV) and very low energy electrons. With a gas of high neutron capture cross section (\(BF_3\) or \(^3He\)), can also be used for thermal or epithermal neutrons.</p>
+    
+    <p>With the \(1/r\) dependece in a cylindrical detector the total ionization will not depend on where the ionization occured: the multiplication will take place in a small region near the wire.</p>
+
+    <p><b>Gas choice</b>: noble gasses (Ar) require low fields to produce avalanche but because of the high excitation energy the gain cannot be too high.
+    We can add a <b>quencher</b> (methane, alcohol \(CO_2,\ BF_2\)) to absorbe the radiated photons.</p>
+    \[Ar:10^4\Rightarrow 0.9Ar/0.1CH_4 :10^6\]
+
+    <p>Organic quenchers results in the accumulation of polymers on the anode and cathode of the detector. Nonpolymerizing agent such as methylal or propylic alcohol can mitigate this effect.</p>
+
+    <p>The gain can still be further increased to \(10^7\) by adding an electronega-tive gas.</p>"	Leo	6		ionization-detectors
+0106008	Cylindrical proportional counter: Pulse	"<p>The signal on the electrodes is formed by induction from the movement of the ions and electrons as they drift towards the cathode and anode, rather than by the collection of charges.</p>
+
+    <p>Start from the potential energy of a charge \(W=q\phi(r)\) and the electrostatic energy in the capactitor \(W=\ell CV^2/2\). If the particle moves and we consider the system closed the movement produces a voltage signal.</p>
+    \[dW=q\frac{d\phi(r)}{dr}dr=\ell C V_0dV\] 
+
+    <p>With thypical values and multiplication near the wire, the electrons contribution is 1%.</p>
+    
+    <p>We can then find the shape of the pulse integrating the potential. To then shorten the signal and exploit the faster rising parti, the pulse is usually differentiated.</p>
+    \[V(t)=\int\frac{dV}{dr}dr\propto-\ln\left(1+\frac{t}{t_0}\right)\]"	Leo	6		ionization-detectors
+0106009	Multiwire Proportional Chamber	"<p>Basic MWPC consists of a plane of equally spaced anode wires centered between two cathode planes, with distances in the mm.</p>
+
+    <p>The field lines are essentially parallel and almost constant until near the anode wires, where it takes the \(1/r\) trend, where the avalanche happens.</p>
+
+    <p>The positive ions liberated in the multiplication then induce a negative sgnal on the closes anode wire. On the neighboring the induced signals  here are positive and small.</p>
+
+    <p>The second coordinate can obtained by using a second oriented perpendicularly or integrating them into the same chamber to form an <b>X-Y-MWPC</b>. Diagonal planes of wires can be added for additional information.</p>
+
+    <p>The spatial resolution of a MWPC is typically half the wire spacing (\(\sim 2mm\)).</p>
+
+    <p>The MWPC can register multiple tracks,since each wire is a separate detector.</p>"	Leo	6	"<img src=""Leo_6_MWPC.png"">"	ionization-detectors
+0106010	Multiwire Proportional Chamber: construction	"<p>The main problems are the support and the alignement</p>
+    
+    <ul>
+        <li>Common is to stretch the anode wires, often  Tungsten \(20-40\ \mu m\), on a fiber-glass or epoxy frame and solder the ends to printed circuits. Similar frames are prepared for the cathode, which can be planes, strips or wire.</li>
+        <li>For the alignment it is critical to consider the sagging and the electrostatic repulsion between the wire.</li>
+    </ul>
+    <p><b>Magic gas</b>: to meet the requirmenets for the gas mixture is common to use: <b>Ar 75%, isobutane 24.5% and freon-13B1 0.5%</b>. Sometimes methylal is added.</p>"	Leo	6		ionization-detectors
+0106011	Multiwire Proportional Chamber: timing and readout	"<p>MWPC is a relatively fast detector:</p>
+    <ul>
+        <li>The pulse on the wire is induced by the positive ions of the avalanche and of the signal \(8\%\ 10\ ns\).</li>
+        <li>The limiting factor is the time between the arrival and the avalanche.</li>
+        <li>Max value is the time it takes for electrons to drift a half a wire spacing: for a 2 mm wire spacing \(25-30 ns\).</li>
+    </ul>
+
+    <p>
+        The standard redout is to consider each wire as a separate detector: amplified, discriminated, shaped, vetoed a gate and stored in memory.
+        Methods for obtaining two-dimensional information from one plane of anode wires make use of the fact that the avalanche is highly localized along the length of the wire.
+    </p>
+    <ul>
+        <li>Center of gravity: exploits the signals induced on the cathode and can work down to \(100\ \mu m\)</li>
+        \[y=\frac{\sum (Q_i-b)y_i}{\sum(Q_i-b)}\]
+        <li>Charge division: the charge collected at either end of the wire is divided in proportion to the length of wire from the point at which the charge is injected.  Accuracies as high as \(0.4\%\ L\).</li>
+        \[y=L\frac{Q_A}{Q_A+Q_B}\]
+        <li>Timing: a more crude version is the time difference between the arrival of the signals at the ends.</li>
+    </ul>"	Leo	6		ionization-detectors
 0107001	Generals on scintillators	"<ul>
     <li>Scintillating material coupled to PMT/SiPM + amplification</li>
     <li>As radiation passes through the scintillator, it excites the atoms and molecules causing light to be emitted</li>
