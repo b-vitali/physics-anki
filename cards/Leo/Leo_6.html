@@ -29,14 +29,14 @@ chamber.
     <p>To use and collect ionization from radiation a gas is the obvious choice, due to the greater mobility of electrons and ions.</p>
 
     <p>The simplest version is a conductive cylider filled with a suitable gas, often noble like Argon, with  a conducting wire in the center with positive voltage \(V_0\)</p>
-
+    \[E(r)=\frac{V_0}{r\ln(b/a)}\]
     <p>The electrons will be accelerated towards the anode and the ions toward the cathode where they are collected. The signal depends on the field intensity and the total charge depends on the voltage applied:</p>
     <ul>
         <li><b>recombination</b>: charges recombine before being collected</li>
         <li><b>ionization chamber</b>: all created pairs are collected and further increases in voltage show no effect</li>
         <li><b>proportional counter</b>: increasing again the free electrons accelerate enogh to furthe ionize the gas. This <i>avalanche</i> happens near the wire</li>
         <li><b>limited proportionalality</b>: the charge created are so many they distort the electric field around the anode</li>
-        <li><b>Geiger-M&uuml;ller</b>: instead of a single, localized avalanche, the entire length of the anode is triggered. A quenching gas must be present in the medium to absorb the photons.</li>
+        <li><b>Geiger-M&uuml;ller</b>: instead of a single, localized avalanche, the discharge becomes self-propagating. A quenching gas must be present in the medium to absorb the photons.</li>
         <li><b>discharge</b>: continuous breakdown occurs with or without radiation</li>
     </ul>
 chamber.
@@ -90,10 +90,10 @@ chamber.
     <p>For the most part, this motion is described by the classical kinetic theory of gases. Two phenomena are of particular importance: diffusion, and drift in an electric field.</p>
     <ul>
         <li>Diffusion: in absence of E, the charges diffuse uniformly and lose energy. Using Maxwell distribution, with \(k\) Boltzmann's constan we find \(10^6\ cm/s\) for electrons and \(10^4\ cm/s\) for ions 
-        \[v=\sqrt\frac{8kT}{\pi m}\]
+        \[v=\sqrt\frac{8kT}{\pi m};\ \lambda\propto\frac{KT}{\sigma p}\]
         After a time \(t\) the diffusion the distribution is aproximately a gaussian, with \(D\) the diffusion coefficient 
-        \[\frac{dN}{dx}\propto\exp\left(-\frac{x^2}{4Dt}\right),\ \sigma(r)=\sqrt{6Dt}\]
-        \[D=\frac{1}{3}\lambda\propto\frac{1}{p}\sqrt\frac{(kT)^3}{m}\]</li>
+        \[\frac{dN}{dx}\propto\exp\left(-\frac{x^2}{4Dt}\right),\ \sigma(x)=\sqrt{2Dt}\]
+        \[D=\frac{1}{3}v\lambda\propto\frac{1}{\sigma p}\sqrt\frac{(kT)^3}{m}\]</li>
         <li>Drift: in presence of E the charges are accelerated, interrupted by the collisions with the gas. The <i>drift velocity</i> is the average velocity atteined and we can define the <i>mobility</i></li>
         \[\mu=v_{drift}/E;\ D/\mu=kT/e\]
     </ul>
@@ -109,7 +109,7 @@ chamber.
 <answer>
     <p>The Multiplication in gas detectors occurs when the ionization electrons gain sufficient energy and, because of the greater mobility of the electrons, the avalanche has the form of a liquid-drop.</p>
 
-    <p>If \(\lambda\) is the mean free path and \(\alpha=1/lambda\) is the <i>first Townsend coefficient</i>. 
+    <p>If \(\lambda\) is the mean free path for a secondary ionizing collision \(\alpha=1/\lambda\) is the <i>first Townsend coefficient</i>. 
     This can be dependent on the position depending of the \(E\) shape.
     Starting with \(n\) electrons there will be \(dn\) new electrons</p>
     \[dn=n\alpha dx\Rightarrow n=n_0\exp(\alpha x)\]    
@@ -131,7 +131,7 @@ chamber.
     <p>With the \(1/r\) dependece in a cylindrical detector the total ionization will not depend on where the ionization occured: the multiplication will take place in a small region near the wire.</p>
 
     <p><b>Gas choice</b>: noble gasses (Ar) require low fields to produce avalanche but because of the high excitation energy the gain cannot be too high.
-    We can add a <b>quencher</b> (methane, alcohol \(CO_2,\ BF_2\)) to absorbe the radiated photons.</p>
+    We can add a <b>quencher</b> (methane, alcohol \(CO_2,\ BF_3\)) to absorbe the radiated photons.</p>
     \[Ar:10^4\Rightarrow 0.9Ar/0.1CH_4 :10^6\]
 
     <p>Organic quenchers results in the accumulation of polymers on the anode and cathode of the detector. Nonpolymerizing agent such as methylal or propylic alcohol can mitigate this effect.</p>
@@ -147,7 +147,7 @@ chamber.
     Cylindrical proportional counter: Pulse
 </front>
 <answer>
-    <p>The signal on the electrodes is formed by induction from the movement of the ions and electrons as they drift towards the cathode and anode, rather than by the collection of charges.</p>
+    <p>The signal on the electrodes is formed by induction from the movement of the ions and electrons as they drift, rather than by the collection of charges: Shockley–Ramo theorem.</p>
 
     <p>Start from the potential energy of a charge \(W=q\phi(r)\) and the electrostatic energy in the capactitor \(W=\ell CV^2/2\). If the particle moves and we consider the system closed the movement produces a voltage signal.</p>
     \[dW=q\frac{d\phi(r)}{dr}dr=\ell C V_0dV\] 
@@ -174,7 +174,7 @@ chamber.
 
     <p>The second coordinate can obtained by using a second oriented perpendicularly or integrating them into the same chamber to form an <b>X-Y-MWPC</b>. Diagonal planes of wires can be added for additional information.</p>
 
-    <p>The spatial resolution of a MWPC is typically half the wire spacing (\(\sim 2mm\)).</p>
+    <p>The spatial resolution of a MWPC is uniform distribution on the wire pitch (\(\sim 2/sqrt(12)=0.6\ mm\)).</p>
 
     <p>The MWPC can register multiple tracks,since each wire is a separate detector.</p>
 </answer>
@@ -244,8 +244,8 @@ chamber.
     <ul>
         <li>Geometry and gas mixture choice</li>
         <li>Working voltage tuned in the <i>plateau</i></li>
-        <li>Treshold to reject the noise and accept all valid signals (\(V_{pp}/10\)) and adeguate gate (\(30\ nm\)).</li>
-        <li>The count rate must be limited due to the space charge build-up (\(10^4/s\ mm\))</li>
+        <li>Treshold to reject the noise and accept all valid signals (\(V_{pp}/10\)) and adeguate gate (\(30\ ns\)).</li>
+        <li>The count rate must be limited due to the space charge build-up (\(10^4/s\ mm\) of the wire)</li>
     </ul>
 </answer>
 <tags>ionization-detectors</tags>
@@ -263,7 +263,7 @@ chamber.
     <p>The <b>drift cells</b> are created by adding <b>field wires</b> at specific voltages to the anode/catod structure, for example in the space between anode wires for a MWPC.</p>
     <ul>
         <li>Cells: are usually around 5-10 cm</li>
-        <li>Memory time: with \(u\approx 5\ \mu m/s\) the dritf time is around 1-2 \(\mu s\) </li>
+        <li>Memory time: with \(u\approx 5\ cm/\mu s\) the dritf time is around 1-2 \(\mu s\) </li>
     </ul>
 
     <p>Other than planar, drift chambers can be cylindrical, like in collider machines for direct visualization of outgoing particle tracks.</p>
@@ -276,7 +276,7 @@ chamber.
 <figure></figure>
 </card>
 
-<card id="0106013">
+<card id="0106014">
 <front>
     Drift chamber: gas and resolution
 </front>
@@ -298,6 +298,143 @@ chamber.
     <p>Efforts with low-diffusion, low drft velocity gases, new chamber designs and operation at high pressure to acheive resolutions \(< 50\ \mu m\)</p>
 </answer>
 <tags>ionization-detectors</tags>
+<figure></figure>
+</card>
+
+<card id="0106015">
+<front>
+    Time projection chamber TPC
+</front>
+<answer>
+    Tacking detector providing multiple 3D points along with dE/dx taking ideas from both the MWPC and drift chamber.
+ 
+    <ul>
+        <li>Gas-filled cylinder with a thin high voltage electrode at the center</li>
+        <li>E and B parallel with the wire: one to produce the drift, the other to make curve the primary and to make the electron spiral, to avoid the diffusion.</li>
+        <li>Endcaps made by sector arrays of proportional anode wires and cathode strip cut up into rectangular segments (cathode pads)</li>
+    </ul>
+
+    The information gathered is
+    <ul>
+        <li>X: given by the firing anode wire</li>
+        <li>Y: signal induced on the cathode pads</li>
+        <li>Z: given by the drift time of</li>
+        <li>p: measuring the curvature of the points</li>
+        <li>dE/dx: given by the anode signal amplitude</li>
+    </ul>
+
+</answer>
+<tags>ionization-detectors</tags>
+<figure></figure>
+</card>
+
+<card id="0106016">
+<front>
+    Time projection chamber TPC: problems and readout
+</front>
+<answer>
+    <p>Three major problems and their solution:</p>
+    <ul>
+        <li>Positive ions drifting backwards create a space charge. This is prevented by placing a grid at ground potential before the anode wires to collect them.<br>
+        The grid also separates the drift and avalanche region and allow indipendent control.</li>
+        <li>Cery large amount of data is produced. <i>Charged-couple devices</i> (CCDs) were used then we moved to <i>flash-ADCs</i>.  Modern micropattern amplification technologies such as GEMs and Micromegas are also important alternatives.</li>
+        <li>To limit the diffusion during the long drift the B is added. This also allows to measure the primary momentum.</li>
+    </ul>
+</answer>
+<tags>ionization-detectors</tags>
+<figure></figure>
+</card>
+
+<card id="0106017">
+<front>
+    Time projection chamber TPC: problems and readout
+</front>
+<answer>
+    <p>Three major problems and their solution:</p>
+    <ul>
+        <li>Positive ions drifting backwards create a space charge. This is prevented by placing a grid at ground potential before the anode wires to collect them.<br>
+        The grid also separates the drift and avalanche region and allow indipendent control.</li>
+        <li>Cery large amount of data is produced. <i>Charged-couple devices</i> (CCDs) were used then we moved to <i>flash-ADCs</i></li>
+        <li>To limit the diffusion during the long drift the B is added. This also allows to measure the primary momentum.</li>
+    </ul>
+</answer>
+<tags>ionization-detectors</tags>
+<figure></figure>
+</card>
+
+<card id="0106018">
+<front>
+    Liquid ionization detector LID
+</front>
+<answer>
+    <p>Liquids have higher density and lower diffusion and, for example, would allow for smaller gaps in MWPC and better spatial resolution.</p>
+
+    <p>The principal problem: the presence of electronegative impurities which can attach drifting electrons. This requires purification to very high levels. Choice restricted to noble elements, particularly argon and xenon.</p>
+
+    <p>LAr and LXe prototypes but purufication was always a problem, very thin wires were required to obtain sufficient gain and cryogenic to keep them liquid.</p>
+
+    <p>Microstrip ionization chambers and/or room temperature liquids with good drift properties and purity (TMS e TMP)</p>
+</answer>
+<tags>ionization-detectors</tags>
+<figure></figure>
+</card>
+
+<card id="0106019">
+<front>
+    MEG II Cylindrical Drift Chamber: design and operation
+</front>
+<answer>
+    <p>The <b>Cylindrical Drift Chamber (CDCH)</b> is the main tracking detector of the MEG II. 
+    Its purpose is the reconstruction of positrons produced by the rare decay \(\mu^+\rightarrow e^+\gamma\).</p>
+
+    <p><b>Geometry and construction:</b> a single continuous cylindrical volume with a length of \(1.93\ m\) and an external diameter of approximately \(35\ cm\).</p>
+
+    <ul>
+        <li>9 concentric layers of 192 sense wires each, for a total of 1728 anode wires.</li>
+        <li>Approximately 10,000 cathode and guard wires.</li>
+        <li>Gold-plated tungsten anode wires (\(20\ \mu m\) diameter).</li>
+        <li>Silver-plated aluminium cathode wires (\(40-50\ \mu m\) diameter).</li>
+        <li>Almost square drift cells, with sides of approximately \(6-9\ mm\).</li>
+    </ul>
+
+    <p><b>Gas mixture:</b> A very light mixture of helium and isobutane (\(90:10\)). Helium chosen for its large radiation length, to minimize multiple Coulomb scattering. Isobutane acts as a quencher, absorbing photons produced during avalanches.</p>
+    \[\frac{x}{X_0}\simeq 1.6\times10^{-3}\]
+
+
+    <p>The anode voltage is adjusted between layers (approximately \(1400-1480\ V\)) to compensate for differences in cell geometry and obtain a uniform gas gain.</p>
+</answer>
+<tags>ionization-detectors, MEG-II</tags>
+<figure></figure>
+</card>
+
+<card id="0106020">
+<front>
+    MEG II Cylindrical Drift Chamber: 3D reconstruction and performance
+</front>
+<answer>
+    <p><b>Stereo configuration:</b> The anode wires are arranged in two stereo views, conventionally called \(U\) and \(V\), with opposite wire orientations. Their average angular separation is approximately \(7.5^\circ\).</p>
+
+    <ul>
+        <li>The drift time provides the distance of the ionization point from the anode wire.</li>
+        <li>The stereo geometry provides information on the longitudinal coordinate \(z\).</li>
+        <li>Combining the two views and measurements from the nine layers allows three-dimensional reconstruction of the positron track.</li>
+    </ul>
+
+    <p><b>Longitudinal coordinate:</b> The signals are read out at both ends of the sense wires. The difference between the arrival times at the two ends provides information on the position along the wire.</p>
+
+    <p><b>Cluster timing:</b> Instead of relying exclusively on the first arriving ionization electrons, the detector can identify the arrival times of individual ionization clusters. This provides additional information on the original ionization pattern and helps improve spatial resolution.</p>
+
+    <p><b>Performance:</b></p>
+    <ul>
+        <li>Single-hit spatial resolution: approximately \(100-160\ \mu m\).</li>
+        <li>Positron momentum resolution: approximately \(100\ keV/c\) (design goal).</li>
+        <li>Angular resolution: approximately \(6.5\ mrad\).</li>
+        <li>High-rate operation: designed to work with stopped-muon rates up to several \(10^7\ s^{-1}\).</li>
+    </ul>
+
+    <p><b>Main advantage:</b> The single-volume, highly granular and low-mass design provides precise tracking minimizing multiple scattering and inactive material, improving the reconstruction of low-energy positrons.</p>
+</answer>
+<tags>ionization-detectors, MEG-II</tags>
 <figure></figure>
 </card>
 
