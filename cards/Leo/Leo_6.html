@@ -228,6 +228,79 @@ chamber.
 <figure></figure>
 </card>
 
+<card id="0106012">
+<front>
+    Multiwire Proportional Chamber: clusters and efficiency
+</front>
+<answer>
+    <p>Particles will generally produce a cluster of signals spread out over the drift times of the electron. To limit this effect:</p>
+    <ul>
+        <li>the width of the gating signal can be reduced</li>
+        <li>the amount of electronegative gas can be increased: electrons produced far have a smaller probability of reaching the anodes.</li>
+    </ul>
+
+    <p>The efficiencty of the typical chamber can be 99%. The key parameters are a moltitude
+    </p>
+    <ul>
+        <li>Geometry and gas mixture choice</li>
+        <li>Working voltage tuned in the <i>plateau</i></li>
+        <li>Treshold to reject the noise and accept all valid signals (\(V_{pp}/10\)) and adeguate gate (\(30\ nm\)).</li>
+        <li>The count rate must be limited due to the space charge build-up (\(10^4/s\ mm\))</li>
+    </ul>
+</answer>
+<tags>ionization-detectors</tags>
+<figure></figure>
+</card> 
+
+<card id="0106013">
+<front>
+    Drift chamber
+</front>
+<answer>
+    <p>If a trigger is available (for example via a scintillator), the spatial information can be gathered measuring the drift time of the electrons. 
+    In this scheme is desirable to have a constant drift velocity.</p>
+
+    <p>The <b>drift cells</b> are created by adding <b>field wires</b> at specific voltages to the anode/catod structure, for example in the space between anode wires for a MWPC.</p>
+    <ul>
+        <li>Cells: are usually around 5-10 cm</li>
+        <li>Memory time: with \(u\approx 5\ \mu m/s\) the dritf time is around 1-2 \(\mu s\) </li>
+    </ul>
+
+    <p>Other than planar, drift chambers can be cylindrical, like in collider machines for direct visualization of outgoing particle tracks.</p>
+
+    <p>Relatively small amount of wires and electronics is required to cover a large areas but attention must be given to the fill gas and the field uniformity.</p>
+    
+    <p> In case of a magnetic field, it is necessary to to correlate the drift time with position or to adjust the electric field to compensate.</p>
+</answer>
+<tags>ionization-detectors</tags>
+<figure></figure>
+</card>
+
+<card id="0106013">
+<front>
+    Drift chamber: gas and resolution
+</front>
+<answer>
+    <p>Choice of the gas</p>
+    <ul>
+        <li>Same basic criteria of the MWPC</li>
+        <li>A gas with drift velocity saturation at not too high electric fields, so that the drift velocity is less sensitive to field inhomogeneities and changes in the operating voltage</li>
+        <li>At high count rates the drift velocity must be high, while to improve the spatial resolution a slower drift reduces timing errors.</li>
+    </ul>
+
+    <p>Spatial resolutions depends on</p>
+    <ul>
+        <li>How well the relation drift time and space coordinate is known</li>
+        <li>The amount of diffusion suffered by the electrons as they drif, which for a constant drift velocity, depends on the drift lenght \(5\ cm\rightarrow 100\ \mu m\)
+        \[\sigma=\sqrt\frac{2Dx}{\mu E}\]
+        </li>
+    </ul>
+    <p>Efforts with low-diffusion, low drft velocity gases, new chamber designs and operation at high pressure to acheive resolutions \(< 50\ \mu m\)</p>
+</answer>
+<tags>ionization-detectors</tags>
+<figure></figure>
+</card>
+
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->
