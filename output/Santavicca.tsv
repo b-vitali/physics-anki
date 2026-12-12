@@ -1,4 +1,4 @@
-0301001	Electric Potential, Voltage and Electric Field	"<p>The electric potential difference (voltage) between two points is the negative line integral of the electric field along a path connecting them:</p>
+Santavicca:1:1	1	Electric Potential, Voltage and Electric Field	"<p>The electric potential difference (voltage) between two points is the negative line integral of the electric field along a path connecting them:</p>
     \[
     V=-\int_{x_1}^{x_2}\vec E\cdot d\vec l
     \]
@@ -13,7 +13,7 @@
     \vec F=q\vec E
     \]
     <p>Positive charges experience a force in the direction of the field, while negative charges experience a force in the opposite direction.</p>"	Santavicca	1		linear-dc-circuits
-0301002	Electric Current and Conventional Current Direction	"<p>Electric current is the rate at which electric charge Q passes through a given position in a circuit:</p>
+Santavicca:1:2	2	Electric Current and Conventional Current Direction	"<p>Electric current is the rate at which electric charge Q passes through a given position in a circuit:</p>
     \[
     I=\frac{dQ}{dt}
     \]
@@ -27,7 +27,7 @@
     \[
     q_0=-1.6022\times10^{-19}\ \mathrm C
     \]"	Santavicca	1		linear-dc-circuits
-0301003	Ohm's Law, Resistance and Conductance	"<p>Ohm's law describes the linear relationship between voltage and current in an ohmic conductor:</p>
+Santavicca:1:3	3	Ohm's Law, Resistance and Conductance	"<p>Ohm's law describes the linear relationship between voltage and current in an ohmic conductor:</p>
     \[
     V=IR
     \]
@@ -43,7 +43,7 @@
     \]
     <p>Its SI unit is the siemens (S), equivalent to Ω⁻¹.</p>
     <p>A linear resistor has resistance independent of the current flowing through it.</p>"	Santavicca	1		linear-dc-circuits
-0301004	Resistivity, Conductivity and Wire Geometry	"<p>Resistance depends both on the material and on the geometry of the conductor. For a uniform wire:</p>
+Santavicca:1:4	4	Resistivity, Conductivity and Wire Geometry	"<p>Resistance depends both on the material and on the geometry of the conductor. For a uniform wire:</p>
     \[
     R=\rho\frac{L}{A}
     \]
@@ -59,7 +59,7 @@
     \]
     <p>SI unit of conductivity: S/m.</p>
     <p>Resistivity describes the material; resistance describes a particular component with a specific geometry.</p>"	Santavicca	1		linear-dc-circuits
-0301005	Current Density and Microscopic Ohm's Law	"<p>Current density describes the current flowing per unit cross-sectional area. In general, current through a surface is:</p>
+Santavicca:1:5	5	Current Density and Microscopic Ohm's Law	"<p>Current density describes the current flowing per unit cross-sectional area. In general, current through a surface is:</p>
     \[
     I=\int_S\vec J\cdot d\vec S
     \]
@@ -76,7 +76,7 @@
     \vec E=\rho\vec J
     \]
     <p>Unlike the macroscopic equation V = IR, these equations describe the local relationship between the electric field and current density inside a material.</p>"	Santavicca	1		linear-dc-circuits
-0301006	Drift Velocity and the Drude Model	"<p>Drift velocity is the average velocity of mobile charge carriers in a material under an applied electric field. In a metal, electrons drift opposite to conventional current.</p>
+Santavicca:1:6	6	Drift Velocity and the Drude Model	"<p>Drift velocity is the average velocity of mobile charge carriers in a material under an applied electric field. In a metal, electrons drift opposite to conventional current.</p>
     <p>The Drude model, proposed by Paul Drude in 1900, explains electrical conduction through repeated momentum-scattering events:</p>
     <ul>
         <li>Between scattering events, charge carriers accelerate under the electric field.</li>
@@ -93,7 +93,7 @@
     \]
     <p>Here τ is the mean scattering time, m is the carrier mass, and q is the carrier charge.</p>
     <p>The drift speed is generally much smaller than the speed of carriers between scattering events.</p>"	Santavicca	1		linear-dc-circuits
-0301007	Drude Model: Conductivity and Scattering Time	"<p>In the Drude model, the conductivity of a material is:</p>
+Santavicca:1:7	7	Drude Model: Conductivity and Scattering Time	"<p>In the Drude model, the conductivity of a material is:</p>
     \[
     \sigma=\frac{nq^2\tau}{m}
     \]
@@ -111,7 +111,7 @@
     <p>Therefore, increasing the mean scattering time increases conductivity and decreases resistivity.</p>
     <p>In metals, increasing temperature generally increases lattice vibrations and electron scattering, reducing τ and therefore conductivity.</p>
     <p>Drude's original explanation of scattering by fixed lattice ions was incorrect. Real scattering involves defects, impurities, thermal lattice vibrations and surfaces.</p>"	Santavicca	1		linear-dc-circuits
-0301008	DC Circuits, Resistors and Voltage Sources	"<p>Direct current (DC) circuits are electrical systems in which currents and voltages are constant in time.</p>
+Santavicca:1:8	8	DC Circuits, Resistors and Voltage Sources	"<p>Direct current (DC) circuits are electrical systems in which currents and voltages are constant in time.</p>
     <p>A resistor is a component that obeys Ohm's law. It is linear when its resistance is independent of current, giving a straight-line voltage-current relationship.</p>
     \[
     V=IR
@@ -123,7 +123,7 @@
         <li>The physical orientation of a component's symbol does not change its electrical behavior.</li>
     </ul>
     <p>An ideal wire has zero resistance and therefore zero voltage drop along its length. Unless stated otherwise, circuit wires are assumed to be ideal.</p>"	Santavicca	1		linear-dc-circuits
-0301009	DC Current Sources and Circuit Connections	"<p>A DC current source supplies a constant current. Its circuit symbol contains an arrow indicating the direction of conventional current.</p>
+Santavicca:1:9	9	DC Current Sources and Circuit Connections	"<p>A DC current source supplies a constant current. Its circuit symbol contains an arrow indicating the direction of conventional current.</p>
     <p>For any source, current flowing out of one terminal must equal current flowing into the other terminal.</p>
     <p>Two important circuit connections are:</p>
     <ul>
@@ -131,7 +131,7 @@
         <li><b>Parallel:</b> Components connect across the same two nodes and therefore have the same voltage.</li>
     </ul>
     <p>In circuit analysis, the electrical connections and nodes matter, not the physical arrangement or appearance of the diagram.</p>"	Santavicca	1		linear-dc-circuits
-0301010	Series Resistors and Equivalent Resistance	"<p>Resistors are in series when they carry the same current, with no alternative path between them.</p>
+Santavicca:1:10	10	Series Resistors and Equivalent Resistance	"<p>Resistors are in series when they carry the same current, with no alternative path between them.</p>
     <p>For N resistors in series, the equivalent resistance is the sum of all individual resistances:</p>
     \[
     R_{\mathrm{eq}}=\sum_{n=1}^{N}R_n
@@ -146,7 +146,7 @@
     I=\frac{V_0}{R_1+R_2}
     \]
     <p>Series resistances add, so the equivalent resistance is greater than either individual resistance.</p>"	Santavicca	1		linear-dc-circuits
-0301011	Voltage Divider	"<p>A voltage divider consists of two or more series resistors connected across an input voltage. The output voltage is measured across one of the resistors.</p>
+Santavicca:1:11	11	Voltage Divider	"<p>A voltage divider consists of two or more series resistors connected across an input voltage. The output voltage is measured across one of the resistors.</p>
     <p>For two resistors, with the output measured across R₂:</p>
     \[
     V_{\mathrm{out}}=V_{\mathrm{in}}\frac{R_2}{R_1+R_2}
@@ -158,7 +158,7 @@
         <li>If R₁ = R₂, the output is half the input voltage.</li>
     </ul>
     <p>For example, equal resistors form a divide-by-two voltage divider.</p>"	Santavicca	1		linear-dc-circuits
-0301012	Parallel Resistors and Equivalent Resistance	"<p>Resistors are in parallel when they are connected across the same two nodes. They therefore have the same voltage across them, but their currents can differ.</p>
+Santavicca:1:12	12	Parallel Resistors and Equivalent Resistance	"<p>Resistors are in parallel when they are connected across the same two nodes. They therefore have the same voltage across them, but their currents can differ.</p>
     <p>For N parallel resistors:</p>
     \[
     \frac{1}{R_{\mathrm{eq}}}=\sum_{n=1}^{N}\frac{1}{R_n}
@@ -176,7 +176,7 @@
     I=I_1+I_2
     \]
     <p>The equivalent resistance is always smaller than the smallest individual resistance in a parallel combination of positive resistances.</p>"	Santavicca	1		linear-dc-circuits
-0301013	Potentiometers and Variable Resistors	"<p>A potentiometer is a three-terminal component consisting of a fixed resistive element and a movable contact called the wiper.</p>
+Santavicca:1:13	13	Potentiometers and Variable Resistors	"<p>A potentiometer is a three-terminal component consisting of a fixed resistive element and a movable contact called the wiper.</p>
     <ul>
         <li>The two outer terminals connect across the fixed total resistance.</li>
         <li>The wiper moves along the resistive element.</li>
@@ -187,7 +187,7 @@
     R_{\mathrm{left}}+R_{\mathrm{right}}=R_{\mathrm{total}}
     \]
     <p>A potentiometer can be used as an adjustable voltage divider. When used as a variable resistor, it is also called a rheostat.</p>"	Santavicca	1		linear-dc-circuits
-0301014	Ground and Ground Types	"<p>Ground is a reference point in a circuit whose electric potential is defined as zero volts. All other potentials are measured relative to this reference.</p>
+Santavicca:1:14	14	Ground and Ground Types	"<p>Ground is a reference point in a circuit whose electric potential is defined as zero volts. All other potentials are measured relative to this reference.</p>
     <p>The choice of ground is arbitrary and does not change actual voltage differences.</p>
     <p>Three common types are:</p>
     <ul>
@@ -202,7 +202,7 @@
         <li>If the negative terminal is grounded, the positive terminal is at +9 V.</li>
     </ul>
     <p>The battery voltage remains 9 V in both cases.</p>"	Santavicca	1		linear-dc-circuits
-0301015	Electrical Power and Power Dissipation	"<p>Electrical power is the rate at which electrical energy is transferred or converted in a circuit.</p>
+Santavicca:1:15	15	Electrical Power and Power Dissipation	"<p>Electrical power is the rate at which electrical energy is transferred or converted in a circuit.</p>
     <p>For a DC circuit component:</p>
     \[
     P=IV
@@ -222,7 +222,7 @@
     1\ \mathrm W=1\ \mathrm{J/s}
     \]
     <p>A resistor dissipates electrical energy, typically converting it into thermal energy and heating up. A nonzero resistance is required for resistive power dissipation at nonzero voltage or current.</p>"	Santavicca	1		linear-dc-circuits
-0301016	Kirchhoff's Rules: Loop and Junction Laws	"<p>Kirchhoff's rules provide a systematic method for analyzing complex circuits. They are based on conservation of energy and conservation of electric charge.</p>
+Santavicca:1:16	16	Kirchhoff's Rules: Loop and Junction Laws	"<p>Kirchhoff's rules provide a systematic method for analyzing complex circuits. They are based on conservation of energy and conservation of electric charge.</p>
     <p><b>1. Loop rule (Kirchhoff's Voltage Law, KVL):</b></p>
     <p>The sum of all voltage changes around any closed loop is zero:</p>
     \[
@@ -235,7 +235,7 @@
     \sum I_{\mathrm{in}}=\sum I_{\mathrm{out}}
     \]
     <p>This follows from conservation of electric charge: charge cannot continuously accumulate at an ideal circuit junction.</p>"	Santavicca	1		linear-dc-circuits
-0301017	Applying Kirchhoff's Loop Rule: Sign Conventions	"<p>To apply the loop rule, choose a starting point and a direction of travel around a closed loop. Add all voltage changes and set their sum equal to zero.</p>
+Santavicca:1:17	17	Applying Kirchhoff's Loop Rule: Sign Conventions	"<p>To apply the loop rule, choose a starting point and a direction of travel around a closed loop. Add all voltage changes and set their sum equal to zero.</p>
     <p><b>Across a resistor R:</b></p>
     <ul>
         <li>Moving in the same direction as current I: potential decreases.</li>
@@ -254,7 +254,7 @@
         <li>From positive to negative terminal: -V.</li>
     </ul>
     <p>Ideal wires have zero voltage change. The final algebraic sum around the loop must equal zero.</p>"	Santavicca	1		linear-dc-circuits
-0301018	Unknown Current Directions and Solving Circuit Equations	"<p>When analyzing an unknown circuit, current directions can initially be chosen arbitrarily and represented by arrows.</p>
+Santavicca:1:18	18	Unknown Current Directions and Solving Circuit Equations	"<p>When analyzing an unknown circuit, current directions can initially be chosen arbitrarily and represented by arrows.</p>
     <ul>
         <li>A positive calculated current means the actual direction agrees with the assumed arrow.</li>
         <li>A negative calculated current means the actual direction is opposite to the assumed arrow.</li>
@@ -272,7 +272,7 @@
     A\vec I=\vec V
     \]
     <p>Extra significant figures should be retained during intermediate calculations, with rounding performed at the end.</p>"	Santavicca	1		linear-dc-circuits
-0301019	Ideal and Nonideal Voltage and Current Sources	"<p>An ideal voltage source maintains a constant terminal voltage regardless of current and has zero internal resistance.</p>
+Santavicca:1:19	19	Ideal and Nonideal Voltage and Current Sources	"<p>An ideal voltage source maintains a constant terminal voltage regardless of current and has zero internal resistance.</p>
     <p>A real voltage source has a small internal resistance Rin, modeled as a resistor in series with an ideal voltage source:</p>
     \[
     I=\frac{V_0}{R+R_{\mathrm{in}}}
@@ -290,7 +290,7 @@
     \[
     R_{\mathrm{in}}\gg R
     \]"	Santavicca	1		linear-dc-circuits
-0301020	Voltmeters, Ammeters and Ideal Meter Properties	"<p>A voltmeter measures the potential difference between two points and must be connected in parallel with the component.</p>
+Santavicca:1:20	20	Voltmeters, Ammeters and Ideal Meter Properties	"<p>A voltmeter measures the potential difference between two points and must be connected in parallel with the component.</p>
     <ul>
         <li>Ideal voltmeter: infinite internal resistance.</li>
         <li>Real voltmeter: very large but finite internal resistance.</li>
@@ -309,7 +309,7 @@
     R_{\mathrm{ammeter}}\rightarrow0
     \]
     <p>A digital multimeter (DMM) can typically function as a voltmeter, ammeter and ohmmeter, and may provide additional measurement functions.</p>"	Santavicca	1		linear-dc-circuits
-0301021	Ohmmeters and Four-Wire Resistance Measurements	"<p>An ohmmeter measures resistance by supplying a known current and measuring the resulting voltage:</p>
+Santavicca:1:21	21	Ohmmeters and Four-Wire Resistance Measurements	"<p>An ohmmeter measures resistance by supplying a known current and measuring the resulting voltage:</p>
     \[
     R=\frac{V}{I}
     \]
@@ -328,7 +328,7 @@
     \[
     R=\frac{V_{\mathrm{component}}}{I}
     \]"	Santavicca	1		linear-dc-circuits
-0301022	Nonideal Meters and Measurement Errors	"<p>Real meters have finite or nonzero internal resistance, so they can alter the circuit being measured.</p>
+Santavicca:1:22	22	Nonideal Meters and Measurement Errors	"<p>Real meters have finite or nonzero internal resistance, so they can alter the circuit being measured.</p>
     <p><b>Nonideal voltmeter:</b> Connected in parallel with a resistor R, its internal resistance Rin changes the equivalent resistance to:</p>
     \[
     R_{\mathrm{eq}}=\frac{RR_{\mathrm{in}}}{R+R_{\mathrm{in}}}
@@ -336,14 +336,14 @@
     <p>This loading effect can change the measured voltage. The voltmeter approximates an ideal one when Rin is much greater than R.</p>
     <p><b>Nonideal ammeter:</b> Connected in series, its internal resistance adds to the circuit resistance and can reduce the measured current. It approximates an ideal ammeter when its internal resistance is much smaller than the circuit resistance.</p>
     <p>Therefore, a good measurement instrument should have as little influence as possible on the system being measured.</p>"	Santavicca	1		linear-dc-circuits
-0301023	Thevenin Equivalent Circuit	"<p>Thevenin's theorem states that any linear two-terminal circuit consisting of resistors and independent voltage or current sources can be represented by an equivalent circuit containing:</p>
+Santavicca:1:23	23	Thevenin Equivalent Circuit	"<p>Thevenin's theorem states that any linear two-terminal circuit consisting of resistors and independent voltage or current sources can be represented by an equivalent circuit containing:</p>
     <ul>
         <li>An ideal DC voltage source VTH.</li>
         <li>A resistor RTH connected in series with that source.</li>
     </ul>
     <p>The Thevenin equivalent is specific to the two chosen output terminals. Changing the terminals generally changes the equivalent voltage and resistance.</p>
     <p>The equivalent circuit reproduces the same voltage-current relationship at those terminals as the original circuit.</p>"	Santavicca	1		linear-dc-circuits
-0301024	Thevenin Voltage and Resistance	"<p>The Thevenin equivalent is determined using two measurements at the specified output terminals:</p>
+Santavicca:1:24	24	Thevenin Voltage and Resistance	"<p>The Thevenin equivalent is determined using two measurements at the specified output terminals:</p>
     <p><b>1. Thevenin voltage:</b> The open-circuit voltage measured between the terminals using an ideal voltmeter.</p>
     \[
     V_{\mathrm{TH}}=V_{\mathrm{OC}}
@@ -358,7 +358,7 @@
         <li>Replace ideal current sources with open circuits (infinite internal resistance).</li>
     </ul>
     <p>Then calculate the equivalent resistance seen from the output terminals.</p>"	Santavicca	1		linear-dc-circuits
-0301025	Norton Equivalent Circuit	"<p>Norton's theorem states that any linear two-terminal circuit can be represented by an equivalent circuit containing:</p>
+Santavicca:1:25	25	Norton Equivalent Circuit	"<p>Norton's theorem states that any linear two-terminal circuit can be represented by an equivalent circuit containing:</p>
     <ul>
         <li>An ideal DC current source IN.</li>
         <li>A resistor RN connected in parallel with the current source.</li>
@@ -372,7 +372,7 @@
     R_{\mathrm N}=\frac{V_{\mathrm{OC}}}{I_{\mathrm{SC}}}
     \]
     <p>The Norton equivalent, like the Thevenin equivalent, depends on the selected pair of output terminals.</p>"	Santavicca	1		linear-dc-circuits
-0301026	Relationship Between Thevenin and Norton Equivalents	"<p>The Thevenin and Norton equivalents describe exactly the same terminal behavior and can be converted into one another.</p>
+Santavicca:1:26	26	Relationship Between Thevenin and Norton Equivalents	"<p>The Thevenin and Norton equivalents describe exactly the same terminal behavior and can be converted into one another.</p>
     <p>Their equivalent resistances are identical:</p>
     \[
     R_{\mathrm{TH}}=R_{\mathrm N}
@@ -385,7 +385,7 @@
     I_{\mathrm N}=\frac{V_{\mathrm{TH}}}{R_{\mathrm{TH}}}
     \]
     <p>Thevenin uses a voltage source in series with a resistor, while Norton uses a current source in parallel with the same resistance.</p>"	Santavicca	1		linear-dc-circuits
-0301027	Connecting a Load to a Thevenin Equivalent	"<p>One major advantage of equivalent circuits is that they simplify the analysis of an external load connected to a complex circuit.</p>
+Santavicca:1:27	27	Connecting a Load to a Thevenin Equivalent	"<p>One major advantage of equivalent circuits is that they simplify the analysis of an external load connected to a complex circuit.</p>
     <p>When a load resistor RL is connected to a Thevenin equivalent circuit, it forms a simple series circuit with RTH and the voltage source VTH.</p>
     <p>The load voltage is obtained using the voltage divider equation:</p>
     \[
@@ -396,7 +396,7 @@
     I_L=\frac{V_{\mathrm{TH}}}{R_L+R_{\mathrm{TH}}}
     \]
     <p>This allows us to analyze how a complex original circuit behaves when different loads are connected to its terminals without repeatedly solving the entire circuit.</p>"	Santavicca	1		linear-dc-circuits
-0302001	Linear AC Circuits, Capacitance and Inductance	"<p>AC (alternating current) circuits have voltages and currents that vary with time, often sinusoidally. A linear component has properties that do not depend on the amplitude of the current through it.</p>
+Santavicca:2:1	1	Linear AC Circuits, Capacitance and Inductance	"<p>AC (alternating current) circuits have voltages and currents that vary with time, often sinusoidally. A linear component has properties that do not depend on the amplitude of the current through it.</p>
 
     <p><b>Capacitance</b> describes the ability of two separated conductors to store electric charge. The charge magnitude Q is proportional to the voltage V between them:</p>
     \[
@@ -433,7 +433,7 @@
         <li>\(\mu_0=4\pi\times10^{-7}\ \mathrm{H/m}\): permeability of free space.</li>
         <li>\(\mu_r\): relative permeability of the material.</li>
     </ul>"	Santavicca	2		linear-ac-circuits
-0302002	Capacitor and Inductor Energy, Combinations and DC Behavior	"<p><b>Energy stored in a capacitor:</b></p>
+Santavicca:2:2	2	Capacitor and Inductor Energy, Combinations and DC Behavior	"<p><b>Energy stored in a capacitor:</b></p>
     \[
     E_C=\frac{1}{2}CV^2=\frac{Q^2}{2C}
     \]
@@ -475,7 +475,7 @@
         <li>An ideal inductor behaves as a short circuit at DC: it has zero voltage across it.</li>
         <li>A real inductor has wire resistance and can be modeled as an ideal inductor in series with a resistor.</li>
     </ul>"	Santavicca	2		linear-ac-circuits
-0302003	RC and RL Transient Responses	"<p>A transient response is the time-dependent behavior that occurs after a circuit is switched or disturbed. It eventually dies out, leaving the steady-state DC behavior.</p>
+Santavicca:2:3	3	RC and RL Transient Responses	"<p>A transient response is the time-dependent behavior that occurs after a circuit is switched or disturbed. It eventually dies out, leaving the steady-state DC behavior.</p>
 
     <p><b>Series RC circuit: capacitor charging</b></p>
     <p>A resistor R and initially uncharged capacitor C are connected to a DC source V₀ at t = 0. The time constant is:</p>
@@ -524,7 +524,7 @@
         <li>At steady state, the inductor behaves as a short circuit and current reaches V₀/R.</li>
         <li>The inductor resists rapid changes in current, just as a capacitor resists rapid changes in voltage.</li>
     </ul>"	Santavicca	2		linear-ac-circuits
-0302004	LC and RLC Transient Responses and Resonant Frequency	"<p><b>Series LC circuit:</b> An initially uncharged capacitor and an ideal inductor are connected to a DC source V₀ at t = 0. With no resistance, energy oscillates between the capacitor's electric field and the inductor's magnetic field.</p>
+Santavicca:2:4	4	LC and RLC Transient Responses and Resonant Frequency	"<p><b>Series LC circuit:</b> An initially uncharged capacitor and an ideal inductor are connected to a DC source V₀ at t = 0. With no resistance, energy oscillates between the capacitor's electric field and the inductor's magnetic field.</p>
     <p>The natural angular frequency and ordinary frequency are:</p>
     \[
     \omega_0=\frac{1}{\sqrt{LC}}
@@ -567,7 +567,7 @@
         <li>The damped angular frequency ω is lower than the undamped natural frequency ω₀.</li>
         <li>Resistance eventually causes the transient oscillations to disappear.</li>
     </ul>"	Santavicca	2		linear-ac-circuits
-0302005	AC Impedance, Phase and Component Impedances	"<p>Impedance Z is the complex ratio of voltage to current in an AC circuit. It generalizes resistance to circuits with time-varying sinusoidal signals.</p>
+Santavicca:2:5	5	AC Impedance, Phase and Component Impedances	"<p>Impedance Z is the complex ratio of voltage to current in an AC circuit. It generalizes resistance to circuits with time-varying sinusoidal signals.</p>
     \[
     Z=\frac{V(t)}{I(t)}
     \]
@@ -630,7 +630,7 @@
     \[
     \frac{1}{Z_{\mathrm{parallel}}}=\sum_{n=1}^{N}\frac{1}{Z_n}
     \]"	Santavicca	2		linear-ac-circuits
-0302006	Instantaneous and Average Power in AC Circuits	"<p>Instantaneous AC power is the product of the real, physical voltage and current values:</p>
+Santavicca:2:6	6	Instantaneous and Average Power in AC Circuits	"<p>Instantaneous AC power is the product of the real, physical voltage and current values:</p>
     \[
     P(t)=\operatorname{Re}[I(t)]\operatorname{Re}[V(t)]
     \]
@@ -666,7 +666,7 @@
         <li>Ideal capacitor: φ = −π/2, so average power is zero.</li>
     </ul>
     <p>Ideal capacitors and inductors still exchange energy with the circuit: they absorb energy during part of the cycle and return it during another part. They do not dissipate net energy over a complete cycle.</p>"	Santavicca	2		linear-ac-circuits
-0302007	Series and Parallel RLC Resonance and Quality Factor	"<p><b>Resonance</b> occurs when inductive and capacitive effects cancel. The resonant angular frequency and ordinary frequency are:</p>
+Santavicca:2:7	7	Series and Parallel RLC Resonance and Quality Factor	"<p><b>Resonance</b> occurs when inductive and capacitive effects cancel. The resonant angular frequency and ordinary frequency are:</p>
     \[
     \omega_0=\frac{1}{\sqrt{LC}}
     \qquad
@@ -738,7 +738,7 @@
         <li>Small Q means a broader resonance.</li>
         <li>For a resonant circuit: Q greater than 1/2 is underdamped, Q less than 1/2 is overdamped, and Q equal to 1/2 is critically damped.</li>
     </ul>"	Santavicca	2		linear-ac-circuits
-0302008	Oscilloscope Operation, Triggering and Probe Loading	"<p>An oscilloscope measures voltage as a function of time. It displays the waveform over a selected time interval and can measure multiple signals using separate channels.</p>
+Santavicca:2:8	8	Oscilloscope Operation, Triggering and Probe Loading	"<p>An oscilloscope measures voltage as a function of time. It displays the waveform over a selected time interval and can measure multiple signals using separate channels.</p>
 
     <p><b>Triggering:</b> A trigger establishes the time reference for each measurement by defining when the signal crosses a selected voltage level.</p>
     <ul>

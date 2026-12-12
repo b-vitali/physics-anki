@@ -46,13 +46,10 @@ for file in sorted(CHAPTERS_DIR.rglob("*.html")):
 
     for card_number, (attributes, block) in enumerate(card_blocks, start=1):
 
-        id_match = re.search(r'\bid="([^"]*)"', attributes)
-        card_id = id_match.group(1) if id_match else ""
+        # Generate unique card ID
+        card_id = f"{book}:{chapter}:{card_number}"
 
         location = f"{file} (card #{card_number})"
-
-        if not card_id:
-            raise ValueError(f"Missing ID: {location}")
 
         if card_id in seen_ids:
             raise ValueError(
@@ -70,6 +67,7 @@ for file in sorted(CHAPTERS_DIR.rglob("*.html")):
 
         cards_by_book[book].append([
             card_id,
+            card_number,
             get_field(block, "front"),
             get_field(block, "answer"),
             book,
@@ -83,8 +81,8 @@ total = 0
 
 for book, cards in sorted(cards_by_book.items()):
 
-    # Sort numerically by custom ID
-    cards.sort(key=lambda card: int(card[0]))
+    # Sort numerically by chapter and card number
+    cards.sort(key=lambda card: (card[5], card[1]))
 
     output_file = OUTPUT_DIR / f"{book}.tsv"
 
