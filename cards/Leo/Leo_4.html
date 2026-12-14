@@ -1,27 +1,499 @@
 <card id="1">
-<front>
-</front>
-<answer>
-<ul>
-    <li></li>
-    <li></li>
-</ul>
-</answer>
-<tags>Interaction</tags>
-<figure></figure>
+	<front>
+		Cumulative, Expectation, Momenta
+	</front>
+	<answer>
+		<h3>Basic definitions</h3>
+		\[P(x_1 < x < x_2)=\int_{x_1}^{x_2}P(x)dx\] \[E[f(x)]=\int f(x) P(x)dx\] \[E[(x-x_0)^r]=\int (x-x_0)^r P(x)dx\]
+			The r-th momentum around \(x_0\) are a good way to describe probability distributions if a full description
+			is not possible. <h3>Mean</h3>
+			Is the 1st moment around 0
+			\[\mu=E[x]=\int x P(x)dx\]
+			<h3>Variance</h3>
+			Is the 2nd moment around the mean and
+			\[\sigma^2=E[(x-\mu)^2]=\int (x-\mu)^2 P(x)dx\]
+			<h3>Standard deviation</h3>
+			This gives us an idea of how much the random variable x fluctuates about its mean
+			\(\sigma=\sqrt {E[(x-\mu)^2]}\)
+			<h3>Skewness</h3>
+			The 3rd momentum around the mean and gives information on the asymmetry of the distribution
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
 </card>
+
+<card id="2">
+	<front>
+		Covariance
+	</front>
+	<answer>
+		If we talk about <i>multivariate</i> distributions \(P(x,y,...)\) we have mean and variance for every variable.
+		In addition we have the <b>covariance</b>, a measure of the linear correlation between the two variables.
+		This is often expressed as the <b>correlation coefficient</b>
+
+		\[cov(x,y)=E[(x-\mu_x)(y-\mu_y)]\]
+		\[\rho(x,y)=\frac{cov(x,y)}{\sigma_x\sigma_y}\]
+
+		The correlation
+		<ul>
+			<li>\(\rho \in [-1,+1]\)</li>
+			<li>\(|\rho|=1\) means linear correlation</li>
+			<li>\(|\rho|=0\) means the variables are <i>linearly indipendet</i>, but not necessarily indipendent. For
+				example \(y=x^2\) have \(\rho=0\)</li>
+		</ul>
+		Two variables are indipendent if:
+		\[P(x,y)=P(x)P(y)\]
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="3">
+	<front>
+		Distribuzioni: Binomiale
+	</front>
+	<answer>
+		Describes a process with <i>yes or no</i> outcomes.
+		If \(p\) is the single trial probability, the probability of \(r\) successes in \(N\) trials is
+		\[P(r)=\frac{N!}{r!(N-r)!}p^r(1-p)^r\]
+
+		The key momenta are:
+		\[\mu=\sum rP(r)=Np\]
+		\[\sigma^2=\sum (r-\mu)^2P(r)=Np(1-p)\]
+		<ul>
+			<li>\(N>30;\ p>0.05\rightarrow\) Gaussian</li>
+			<li>\(N\rightarrow \infty;\ Np<\infty \rightarrow\) Poisson</li>
+		</ul>
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="4">
+	<front>
+		Distribuzioni: Poisson
+	</front>
+	<answer>
+		Describes processes for which the single trial probability is very small but in which the number of trials is so
+		large that there is nevertheless a reasonable rate of events, like <i>radioactive decay</i> and <i>particle
+			reactions</i>.
+		\[P(r)=\frac{\mu^r e^{-\mu}}{r!}\]
+
+		The key momenta are:
+		\[\mu=\mu\]
+		\[\sigma^2=\mu\]
+		<ul>
+			<li>This distribution is not symmetric and depends on only one parameter</li>
+			<li>\(\mu>20\rightarrow\) Gaussian</li>
+		</ul>
+	</answer>
+	<tags>Statistics</tags>
+	<figure>Leo_4_poisson.png</figure>
+</card>
+
+<card id="5">
+	<front>
+		Distribuzioni: Gaussian
+	</front>
+	<answer>
+		It plays a central role in all of statistics and is the most ubiquitous distribution in all the sciences
+		\[P(x)=\frac{1}{\sigma\sqrt{2\pi}}\exp\left[-\frac{(x-\mu)^2}{2\sigma^2}\right]\]
+
+		The key momenta are the key parameters of the distribution.
+		<ul>
+			<li>Full width at half maximum (FWHM)
+				\[FWHM=2\sigma\sqrt{2\ln2}=2.35\sigma\]
+			</li>
+			<li>Integration only done numerically</li>
+			<li>Can be reduced to <i>normal</i>
+				\[z=\frac{x-\mu}{\sigma}\]
+			</li>
+		</ul>
+
+		Values to be kept in mind to interpret errors.
+
+		<table>
+			<tr>
+				<th>Limits</th>
+				<th>Probability</th>
+			</tr>
+			<tr>
+				<td>\(x\pm\sigma\)</td>
+				<td>\(68\%\)</td>
+			</tr>
+			<tr>
+				<td>\(x\pm2\sigma\)</td>
+				<td>\(95\%\)</td>
+			</tr>
+			<tr>
+				<td>\(x\pm3\sigma\)</td>
+				<td>\(99\%\)</td>
+			</tr>
+		</table>
+	</answer>
+	<tags>Statistics</tags>
+	<figure>Leo_4_gaussian.png</figure>
+</card>
+
+<card id="6">
+	<front>
+		Distribuzioni: Chi-squared
+	</front>
+	<answer>
+		It is defined as the sum of gaussian variables and plays a key role in testing the <i>goodness-of-fit</i>.
+		\[u=\sum\frac{(x_i-\mu_i)^2}{\sigma_i^2}\]
+		\[P(u)=\frac{u^{\nu/2-1}}{2^{\nu/2}\Gamma(\nu/2)}e^{-u/2}\]
+
+		The key momenta are:
+		\[\mu=\nu\]
+		\[\sigma^2=2\nu\]
+
+		and
+		<ul>
+			<li>\(\Gamma\) extends the \(factorial\) to \(\mathbb{C}\)</li>
+			<li>\(\nu\) is the <i>degrees of freedom</i>, related to the number of independent variables in the sum</li>
+		</ul>
+
+		Each term in the sum is the deviation of \(x_i\) from its theoretical mean divided by its expected dispersion.
+
+		The \(\chi^2\) measures of the <i>reasonableness</i> of the fluctuations about the hypothetical mean.
+	</answer>
+	<tags>Statistics</tags>
+	<figure>Leo_4_chi2.png</figure>
+</card>
+
+<card id="7">
+	<front>
+		Types of errors/uncertainties
+	</front>
+	<answer>
+		<h3>Systematic</h3>
+		These arise from a bias in the measurement process, such as an instrument that is not properly calibrated.
+
+		They tend to shift all measurements in the same direction by a similar amount.
+
+		They cannot generally be reduced by taking more measurements.
+
+		<h3>Statistical</h3>
+		Measuring means we collect a finite sample make inferences about the <i>true underlying distribution</i>.
+
+		Statistical uncertainty arises because a finite sample cannot perfectly represent the underlying distribution.
+		It generally decreases as the sample size increases.
+
+		<h3>Instrumental</h3>
+		These arise from the limitations of the measuring instrument and the measurement process.
+
+		An instrument has finite resolution, may produce noise, or may give slightly different readings when measuring
+		the same quantity.
+
+		They reflect how precisely the instrument can measure a quantity and can often be estimated from its
+		specifications or repeated measurements.
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="8">
+	<front>
+		Sample moments
+	</front>
+	<answer>
+		If we \(n\) measurmenets \(x_i\) we can define sample moments to extimate the moments of the real distribution
+		\[\bar{x}=\frac{1}{n}\sum x_i\]
+		\[s^2=\frac{1}{n}\sum (x_i-\bar{x})^2\]
+		\[cov(x,y)=\frac{1}{n}\sum (x_i-\bar{x})(y_i-\bar{y})^2\]
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="9">
+	<front>
+		Maximum likelihood
+	</front>
+	<answer>
+		If we \(n\) measurmenets \(x_i\) from a theoretical distrubution \(f(x|\theta)\) we can build the likelihood,
+		which tells how likely those measurmenets are, assuming that distribution
+		\[L(\theta|x)=\prod_i f(x_i|\theta)\]
+
+		We can then find the optimal \(\hat\theta\) to maximize \(L\). This can be done for every parameter \(\theta_i\)
+		and also maximizing \(\ln L\).
+
+		\[\left.\frac{d\ln L}{d\theta}\right|_{\hat\theta}=0\]
+
+		Notes on \(\hat\theta\):
+		<ul>
+			<li>it is itself a random variable
+			<li>can be biased, meaning its mean value is not actually \(\theta\).
+			<li>maximum likelihood extimators are invariant under transformations so if \(u=f(\theta)\) we have \(\hat
+				u=f(\hat\theta)\)</li>
+		</ul>
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="10">
+	<front>
+		Maximum likelihood: uncertainties
+	</front>
+	<answer>
+		The maximum likelihood estimator \(\hat\theta\) is a random variable, so it has a standard deviation.
+		\[\sigma_{\hat\theta}=\int(\hat\theta-\theta)L(\theta|x)dx_1dx_2...\]
+
+		Only in a few simple cases the analytic form can be obtained, so we need approximated methods. The inverse of
+		the second derivatives matrices is what we are looking for
+		\[U_{ij}=-\frac{\partial^2\ln L}{\partial\theta_i \partial\theta_j}\rightarrow
+		\sigma_{\hat\theta_i}=U^{-1}_{ij}\]
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="11">
+	<front>
+		Maximum likelihood: Poisson
+	</front>
+	<answer>
+		If we sample a poisson distribution and construct the likelihood
+
+		\[L(\mu|x)=\prod\frac{\mu^{x_i}e^{-\mu}}{x_i!}\]
+
+		Taking the log and minimizing it we have
+
+		\[\ln L(\mu|x)=-n\mu+\sum x_i\ln\mu-\sum\ln x_i\]
+		\[\frac{d\ln L(\mu|x)}{d\mu}=-n+\frac{1}{\mu}\sum x_i\]
+
+		This gives the extimator for the \(\mu\), while to find the variance we use the properties of the expectation
+		value starting from \(E[(x_i-\mu)^2]\)
+
+		\[\hat\mu=\frac{1}{n}\sum x_i=\bar x\]
+		\[\sigma^2_\hat\mu=\frac{1}{n}\sum E[(x_i-\bar x)^2]=\frac{\sigma^2}{n}\]
+
+		This last is valid for all the distributions: the variance of the sample mean is given by the variance of the
+		parent distribution, divided by the sample size
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="12">
+	<front>
+		Maximum likelihood: Gaussian
+	</front>
+	<answer>
+		If we sample a Gaussian distribution and construct the likelihood
+
+		\[L=\prod\frac{1}{\sigma\sqrt{2\pi}}\exp\left[-\frac{(x_i-\mu)^2}{2\sigma^2}\right]\]
+
+		We derive the log to get the \(\hat\mu\) while \(\sigma_\hat\mu\) is from the distribution-indipendent relation
+		and the definition of <i>variance</i>
+		\[\hat\mu=\frac{\sum x_i}{n}=\bar x\]
+		\[\sigma^2_\hat\mu=\frac{\sigma^2}{n}\rightarrow\sigma_\hat\mu=\frac{\sigma}{\sqrt n}\]
+		\[\hat\sigma^2=\frac{1}{n}\sum(x_i-\mu)^2\simeq\frac{1}{n}\sum(x_i-\bar x)^2\]
+
+		The \(\hat\sigma^2\) found is biased and for small \(n\) it under-estimate \(\sigma\).
+		A better estimate can be constructed but this is no longer the <i>best</i> extimate, but a good choice.
+		\[\hat\sigma^2=\frac{\sum(x_i-\bar x)^2}{N-1}\]
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="13">
+	<front>
+		Weighted Mean
+	</front>
+	<answer>
+		What if we need to combine gaussian measurements of the same quantity with differing errors (aka variance)?
+
+		\[L=\prod\frac{1}{\sigma_i\sqrt{2\pi}}\exp\left[-\frac{(x_i-\mu)^2}{2\sigma_i^2}\right]\]
+
+		We derive the log to get the \(\hat\mu\) while \(\sigma_\hat\mu\) is from the distribution-indipendent relation
+		and the definition of <i>variance</i>
+		\[\hat\mu=\frac{\sum x_i/\sigma_i}{\sum 1/\sigma_i}\]
+		\[\sigma^2_\hat\mu=\frac{1}{\sum 1/\sigma_i}\]
+
+		If the variances are the same, these reduce to the standard gaussian extimators.
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="14">
+	<front>
+		Some nugget taken from the exercises
+	</front>
+	<answer>
+
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="15">
+	<front>
+		Some nugget taken from the exercises
+	</front>
+	<answer>
+
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="16">
+	<front>
+		Propagation of errors
+	</front>
+	<answer>
+		take \(u=f(x,y)\) with \(\sigma_x\) and \(\sigma_y\), what is the error on \(u\)?
+		\[\sigma_u=E[(u-\bar u)^2]\]
+
+		We approximate \(\bar u\approx f(\bar x, \bar y)\), expand \((u-\bar u)\) and taking the expectation value we
+		find
+		\[(u-\bar u) \approx (x-\bar x)\left.\frac{df}{dx}\right|_{\bar x}+(y-\bar y)\left.\frac{df}{dy}\right|_{\bar
+		y}\]
+		\[\sigma^2_u\simeq \left(\frac{\partial f}{\partial x}\right)^2\sigma_x^2 + \left(\frac{\partial f}{\partial
+		y}\right)^2\sigma_y^2 + 2cov(x,y)\frac{\partial f}{\partial y}\frac{\partial f}{\partial x}\]
+
+		Errors are added quadratically and the covariance can increase or decrease the final value.
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="16">
+	<front>
+		Propagation of errors: basic examples
+	</front>
+	<answer>
+		<ul>
+			<li>Sum
+				\[\sigma_u^2=\sigma_x^2+\sigma_y^2+2cov(x,y)\]</li>
+			<li>Difference
+				\[\sigma_u^2=\sigma_x^2+\sigma_y^2-2cov(x,y)\]
+				The relative error is bigger because the value is smaller: better not to do differences.</li>
+			<li>Multiplication
+				\[\frac{\sigma_u^2}{u^2}=\frac{\sigma_x^2}{x^2}+\frac{\sigma_y^2}{y^2}+2\frac{cov(x,y)}{xy}\]</li>
+			<li>Division
+				\[\frac{\sigma_u^2}{u^2}=\frac{\sigma_x^2}{x^2}+\frac{\sigma_y^2}{y^2}-2\frac{cov(x,y)}{xy}\]
+				This holds untile the relative errors are not too large</li>
+		</ul>
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="17">
+	<front>
+		Curve fitting: Least squares
+	</front>
+	<answer>
+		We have \(x_i\) with errors \(\sigma_i\) related to \(y=f(x;a_1...a_m)\) with \(m\) parameters.
+		The best estimate for the parameters \(\hat a\) are the values minimizing
+		\[S=\sum_i\left[\frac{y_i-f(x_i;\hat a)}{\sigma_i}\right]^2\]
+		This is <i>almost</i> a \(\chi^2\), because \(y\) might not be a gaussian.
+
+		<p>
+			This is always valid, but if the \(y\) distribution is known the maximum likelihood can be used.
+			In case \(y\) is gaussian, the maximum likelihood IS the least squares.
+		</p>
+
+		The estimate for the parameters and the covariance matrix are found
+		\[\frac{\partial S}{\partial a_j}=0\]
+		\[V^{-1}_{ij}=\frac{1}{2}\frac{\partial S^2}{\partial a_i\partial a_j}\]
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="18">
+	<front>
+		Curve fitting: evaluate the Least squares
+	</front>
+	<answer>
+		\[S=\sum_i\left[\frac{y_i-f(x_i;\hat a)}{\sigma_i}\right]^2\]
+		This is <i>almost</i> a \(\chi^2\), because \(y\) might not be a gaussian.
+
+		<p>
+			How do we evaluate the result of the fit?
+			If \(y\) is gaussian \(S\) should be a \(\chi^2\) with \(\nu=n-m\) degree of freedom.
+			We can define the <i>reduced</i> \(\chi^2\), which should be close to 1 for a <i>good fit</i>.
+			\[\frac{S}{\nu}=\frac{\chi^2}{\nu}\]
+		<ul>
+			<li>\(\gg1\) might be the wrong function</li>
+			<li>\(\approx 1\) good fit</li>
+			<li>\(\ll1\) errors might be underestimated</li>
+		</ul>
+		</p>
+
+		A more rigorous test is to look at the probability of obtaining a value bigger than the result: 
+		\(P(\chi^2\geq S)\geq0.05\) is considered a good fit
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+
+<card id="19">
+	<front>
+		Curve fitting: considering \(\sigma_x\)
+	</front>
+	<answer>
+		If the relative uncertainties between \(x\) and \(y\) are similar, ignoring the first in the fit procedure results in an incorrect parameter extimation.
+
+		<h3>Effective variance method</h3>
+		We will not derive it, but this is basically projecting the \(\sigma_x\) onto the \(y\) uncertainties and combining them:
+		\[\sigma_i^2\rightarrow \sigma_y^2+\left(\frac{df}{dx}\right)\sigma_x^2\]
+
+		Since the derivative is normally a function of the parameters, \(S\) is <i>nonlinear</i> and numerical methods must be used to minimize it.
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+<card id="20">
+	<front>
+		Minimization techniques: Grid methods
+	</front>
+	<answer>
+		<p>Numerical minimization is generally iterative and the key parameters are the speed and the stability against divergences.
+		They are broadly devided in two types.
+		</p>
+
+		<h3>Grid methods</h3>
+		Produce a grid of spaced points in the variables of interest and evaluate the function in each. The point with the smallest value is then the approximate minimum.
+
+		<p>
+			The size of the grid spacing depends on the accuracy required but this is clearly time consuming.
+			Some methods use non equally spaced grids or variable stepping to reduce the number of evaluations.
+		</p>
+
+		<p>
+			One of these is the <b>simplex method</b>.
+			Start defining a simplex of n+1 vertices in nD (a triangle in 2D) and tag the max and min vertices \(P_{H/L}\).
+			The maximum is substitute with its reflection on the center of gravity of all the other points.
+		</p>
+
+		<h3>Gradient methods</h3>
+	</answer>
+	<tags>Statistics</tags>
+	<figure>Leo_4_simplex-method.png</figure>
+</card>
+
 
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->
 
 <script>
-MathJax = {
-  tex: {
-    inlineMath: [['\\(', '\\)']],
-    displayMath: [['\\[', '\\]']]
-  }
-};
+	MathJax = {
+		tex: {
+			inlineMath: [['\\(', '\\)']],
+			displayMath: [['\\[', '\\]']]
+		}
+	};
 </script>
 
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
