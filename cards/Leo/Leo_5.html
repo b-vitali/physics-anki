@@ -90,19 +90,39 @@ This is the extent to which the detector can distinguish two close lying energie
 <front>
 Energy resolution and Fano factor of a detector
 </front>
-<answer>
-Lets assume \(w\) is the average energy to produce an ionization, and \(E\) is the energy deposited in the detector. So the number of ionization is on average \(J=E/w\). How much does this number fluctuate? And how does this affect the energy resolution?
-<ul>
-    <li>If the particles scatters out: it follows a Poisson distribution with \(\sigma^2 = J\) so 
-        \[R=2.35\frac{\sqrt{J}}{J}=2.35\sqrt{\frac{w}{E}}\]</li>
-    <li>If the full energy is absorbed: it is NOT Poisson, and we need to change it \(\sigma^2 = FJ\) 
-        \[R=2.35\frac{\sqrt{FJ}}{J}=2.35\sqrt{\frac{Fw}{E}}\]</li>
-    <li>This Fano factor \(F\) is a property of the material and is usually \(< 1\)</li>
-</ul>
-</answer>
+    <answer>
+    Let's assume \(w\) is the average energy required to produce an ionization pair, and \(E_{\mathrm{dep}}\) is the energy deposited in the detector. The average number of ionization pairs is:
+
+    \[
+    J=\frac{E_{\mathrm{dep}}}{w}
+    \]
+
+    How much does this number fluctuate?
+
+    \[
+    F=\frac{\sigma_J^2}{J}
+    \qquad\Rightarrow\qquad
+    \sigma_J^2=FJ
+    \]
+
+    For a purely Poissonian process the Fano factor is \(F=1\), while in many detector materials \(F< 1\), meaning that the fluctuations are smaller than Poisson statistics would predict.
+
+    <p>The effect on the energy resolution is:</p>
+
+    \[
+    R=\frac{\mathrm{FWHM}}{E_{\mathrm{dep}}}
+    =2.35\frac{\sigma_E}{E_{\mathrm{dep}}}=2.35\frac{w\sqrt{FJ}}{E_{\mathrm{dep}}}
+    \]
+
+    \[
+    \boxed{R=2.35\sqrt{\frac{Fw}{E_{\mathrm{dep}}}}}
+    \]
+
+    </answer>
 <tags>Detectors</tags>
 <figure></figure>
 </card>
+
 
 <!-- CARD -->
 <card id="7">
@@ -160,7 +180,9 @@ The finite time required to process an event by the detector, which may or may n
         \[k=\frac{mT}{1+m\tau}\]</li>
     </li>
     <li>Extendable: an arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
-        This gives the probability distribution \(P(t) = m \exp(-mt)\) so 
+        This gives the probability distribution \(P(t) = m \exp(-mt)\) and the probability of having a trigger is 
+        \[P(t>\tau)=m\int\exp(-mt)dt=\exp(-mt)\]
+        We can see only this fraction of the real events \(mT\)
         \[k = m T \exp(-m \tau)\]
         For an observed rate \(k/T\) this gives two corresponding solutions for m
 </li>

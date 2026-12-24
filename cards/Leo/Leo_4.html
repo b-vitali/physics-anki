@@ -55,7 +55,7 @@
 	<answer>
 		Describes a process with <i>yes or no</i> outcomes.
 		If \(p\) is the single trial probability, the probability of \(r\) successes in \(N\) trials is
-		\[P(r)=\frac{N!}{r!(N-r)!}p^r(1-p)^r\]
+		\[P(r)=\frac{N!}{r!(N-r)!}p^r(1-p)^{n-r}\]
 
 		The key momenta are:
 		\[\mu=\sum rP(r)=Np\]
@@ -201,7 +201,7 @@
 		If we \(n\) measurmenets \(x_i\) we can define sample moments to extimate the moments of the real distribution
 		\[\bar{x}=\frac{1}{n}\sum x_i\]
 		\[s^2=\frac{1}{n}\sum (x_i-\bar{x})^2\]
-		\[cov(x,y)=\frac{1}{n}\sum (x_i-\bar{x})(y_i-\bar{y})^2\]
+		\[cov(x,y)=\frac{1}{n}\sum (x_i-\bar{x})(y_i-\bar{y})\]
 	</answer>
 	<tags>Statistics</tags>
 	<figure></figure>
@@ -239,12 +239,12 @@
 	</front>
 	<answer>
 		The maximum likelihood estimator \(\hat\theta\) is a random variable, so it has a standard deviation.
-		\[\sigma_{\hat\theta}=\int(\hat\theta-\theta)L(\theta|x)dx_1dx_2...\]
+		\[\sigma_{\hat\theta}^2=\int(\hat\theta-\theta)^2L(\theta|x)dx_1dx_2...\]
 
 		Only in a few simple cases the analytic form can be obtained, so we need approximated methods. The inverse of
 		the second derivatives matrices is what we are looking for
 		\[U_{ij}=-\frac{\partial^2\ln L}{\partial\theta_i \partial\theta_j}\rightarrow
-		\sigma_{\hat\theta_i}=U^{-1}_{ij}\]
+		\sigma_{\hat\theta_i}^2=U^{-1}_{ij}\]
 	</answer>
 	<tags>Statistics</tags>
 	<figure></figure>
@@ -262,16 +262,16 @@
 		Taking the log and minimizing it we have
 
 		\[\ln L(\mu|x)=-n\mu+\sum x_i\ln\mu-\sum\ln x_i\]
-		\[\frac{d\ln L(\mu|x)}{d\mu}=-n+\frac{1}{\mu}\sum x_i\]
-
-		This gives the extimator for the \(\mu\), while to find the variance we use the properties of the expectation
-		value starting from \(E[(x_i-\mu)^2]\)
+		\[\frac{d\ln L(\mu|x)}{d\mu}=-n+\frac{1}{\mu}\sum x_i \overset{!}{=} 0\]
 
 		\[\hat\mu=\frac{1}{n}\sum x_i=\bar x\]
-		\[\sigma^2_\hat\mu=\frac{1}{n}\sum E[(x_i-\bar x)^2]=\frac{\sigma^2}{n}\]
 
-		This last is valid for all the distributions: the variance of the sample mean is given by the variance of the
-		parent distribution, divided by the sample size
+		This gives the extimator for the \(\mu\), while to find the variance we use the properties of the expectation value
+ 
+		\[\operatorname{Var}(\bar x) =\operatorname{Var}\left(\frac{1}{n}\sum_{i=1}^{N}x_i\right)=\frac{1}{n^2}\sum_{i=1}^{n}\operatorname{Var}(x_i)\]
+
+		This is valid for all the distributions: the variance of the sample mean is given by the variance of the parent distribution, divided by the sample size
+		\[\sigma^2_\hat\mu=\frac{\sigma^2}{n}=\frac{\hat\mu}{n}\]
 	</answer>
 	<tags>Statistics</tags>
 	<figure></figure>

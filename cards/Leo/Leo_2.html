@@ -403,8 +403,22 @@ Energy loss: corrections to Bethe-Bloch
         </li>
 
         <li>The energy radiated per frequency and angle is more complex and presents a pattern similar to Fraunhofer diffrection centered in \(\cos\theta_C\). NB This is already included in the Bethe-Bloch.
-        \[\frac{dE}{d\omega d\Omega} \propto \sin^2\theta\left[\frac{\omega L}{\theta}\frac{\sin \xi(\theta)}{\xi(\theta)}\right]^2\]
-        </li> 
+
+        \[
+        \frac{d^2E}{d\omega\,d\Omega}
+        \propto z^2 n \beta^2 \sin^2\theta
+        \left(\frac{\omega L}{2c\beta}\right)^2
+        \left(\frac{\sin\xi}{\xi}\right)^2
+        \]
+
+        Where the dimensionless parameter quantifies the phase difference between radiation emitted at different points along the trajectory
+        \[
+        \xi(\theta,\omega)=
+        \frac{\omega L}{2c\beta}
+        \left(1-\beta n(\omega)\cos\theta\right)
+        \]
+        </li>
+        <li>Cherenkov radiation is linearly polarized, with the \(E\) lying in the plane defined by the particle's \(\vec{\beta}\) and the direction of observation.</li> 
     </ul>
 </answer>
 <tags>Interaction</tags>
@@ -501,20 +515,28 @@ Energy loss: corrections to Bethe-Bloch
 
 <card id="19">
 <front>
-Bremsstrahlung: cross section
+Bremsstrahlung: \(\sigma\) & \(E\) 
 </front>
 <answer>
+    <h3>Cross section</h3>
     <p>Bremsstrahlung cross section describes the probability of a charged particle emitting a photon when accelerated in the electric field of a nucleus.</p>
-    <ul>
-        <li><b>Mass:</b> scales as \(1/m^2\).</li>
-        <li><b>Atomic number:</b> scales approximately as \(Z^2\). Including interactions with atomic electrons \(Z^2\rightarrow Z(Z+1)\).</li>
-        <li><b>Energy:</b> The radiative energy loss increases with the energy of the incident particle.</li>
-    </ul>
 
     \[
-    -\left\langle\frac{dE}{dx}\right\rangle_{\mathrm{rad}}
-    \approx\frac{E}{X_0}
+    \frac{d\sigma}{d\nu}
+    \propto
+    \frac{Z^2}{m^2\nu}F(\xi,Z,\nu)
     \]
+
+    <ul>
+        <li><b>ξ:</b> screening parameter.</li>
+        <li><b>F:</b> screening functions and Coulomb corrections.</li>
+        <li><b>Mass:</b> scales as \(1/m^2\).</li>
+        <li><b>Atomic number:</b> scales approximately as \(Z^2\). Including interactions with atomic electrons \(Z^2\rightarrow Z(Z+1)\).</li>
+    </ul>
+
+    <h3>Energy loss</h3>
+    The radiative energy loss increases with the energy of the incident particle.</li>
+    \[ -\left\langle\frac{dE}{dx}\right\rangle_{\mathrm{rad}} = N\int h\nu\frac{d\sigma}{d\nu}\,d\nu \approx\frac{E}{X_0} \]
 
     where \(X_0\) [\(g/cm^2\)] is the radiation length of the material. The physical distance is \(X_0/\rho\).
 </answer>
@@ -538,11 +560,19 @@ Bremsstrahlung: cross section
 
 <card id="21">
 <front>
-  Radiation lenght
+    Radiation lenght
 </front>
 <answer>
-  <p>The distance over wich the energy is reduced by a factor \(1/e\) only by radiation.</p>
-  \[L_{rad}=\frac{1}{N\Phi_{rad}}\approx\frac{700\ g/cm^2A}{Z(Z+1)\ln(287/\sqrt{Z})}\]
+    <p>The distance over wich the energy is reduced by a factor \(1/e\) only by radiation.</p>
+
+    \[ -\left\langle\frac{dE}{dx}\right\rangle_{\mathrm{rad}} = N\int h\nu\frac{d\sigma}{d\nu}\,d\nu \approx\frac{E}{X_0} \]
+
+    \[
+    E(x)=E_0\exp\left(-\frac{x}{X_0}\right)
+    \]
+
+    A usefull approximation is
+    \[X_0\approx\frac{700\ g/cm^2A}{Z(Z+1)\ln(287/\sqrt{Z})}\]
   <p>For mixed materials we can use the Bragg rule</p>
   \[\frac{1}{L}=\sum w_i\frac{1}{L_i}\]
 </answer>
@@ -609,7 +639,7 @@ Bremsstrahlung: cross section
 </front>
 <answer> 
     <p>The distribution resulting from small angles \( < 10^{\circ}\) \(d\Omega=2\pi\theta d\theta\)</p>
-    \[P(\theta)\approx\frac{2\theta}{\langle\theta^2\rangle}\exp\left(\frac{-\theta^2}{\langle\theta^2\rangle}\right)d\theta\]
+    \[dP(\theta)\approx p(\theta)d\theta\approx\frac{2\theta}{\langle\theta^2\rangle}\exp\left(\frac{-\theta^2}{\langle\theta^2\rangle}\right)d\theta\]
     \(\langle\theta^2\rangle\) is mean squared scattering angle and and its root is the rms scattering angle, which relates to Molier 
     \[\sqrt{\langle\theta^2\rangle}\approx \theta_1 \sqrt B \rightarrow\ \sigma=\sqrt{\langle\theta^2\rangle/2}\]
 
@@ -748,9 +778,11 @@ Bremsstrahlung: cross section
     <p>Very difficult to treat rigorously because of the complexity of the Dirac wavefunctions for the atomic electron but we can use the  Born approximation \(h\nu\ll m_ec^2\)
 
     \[
-    \Phi_{\rm photo}\propto
+    \sigma_{\rm photo}\propto
     \frac{Z^5}{E_\gamma^{7/2}}
     \]
+
+    NB: Near atomic absorption edges (particularly the K-edge), correction factors must be included to account for the more complex energy dependence.
 
 </answer>
 <tags>Interaction</tags>
@@ -859,7 +891,7 @@ Bremsstrahlung: cross section
     <p>The total probability for a photon interaction in matter is the sum of the individual cross sections. 
     And if we multiply it by the density of atoms N we find the probability per unit lenght of interacting.
     </p>
-    \[\sigma = \Phi_{photo}+Z\sigma_c+\tau_{pair}\]
+    \[\sigma = \sigma_{photo}+Z\sigma_c+\tau_{pair}\]
     \[\mu = N\sigma;\ I=I_0\exp(-\mu x)\]
     <p>For compounds and mixtures we use the Bragg rule</p>
     \[\frac{\mu}{\rho}=\sum w_i\frac{\mu_i}{\rho_i}\]

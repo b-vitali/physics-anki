@@ -410,8 +410,22 @@ Leo:2:14	14	Cherenkov radiation	"<ul>
         </li>
 
         <li>The energy radiated per frequency and angle is more complex and presents a pattern similar to Fraunhofer diffrection centered in \(\cos\theta_C\). NB This is already included in the Bethe-Bloch.
-        \[\frac{dE}{d\omega d\Omega} \propto \sin^2\theta\left[\frac{\omega L}{\theta}\frac{\sin \xi(\theta)}{\xi(\theta)}\right]^2\]
-        </li> 
+
+        \[
+        \frac{d^2E}{d\omega\,d\Omega}
+        \propto z^2 n \beta^2 \sin^2\theta
+        \left(\frac{\omega L}{2c\beta}\right)^2
+        \left(\frac{\sin\xi}{\xi}\right)^2
+        \]
+
+        Where the dimensionless parameter quantifies the phase difference between radiation emitted at different points along the trajectory
+        \[
+        \xi(\theta,\omega)=
+        \frac{\omega L}{2c\beta}
+        \left(1-\beta n(\omega)\cos\theta\right)
+        \]
+        </li>
+        <li>Cherenkov radiation is linearly polarized, with the \(E\) lying in the plane defined by the particle's \(\vec{\beta}\) and the direction of observation.</li> 
     </ul>"	Leo	2	"<img src=""Leo_2_cherenkov.png"">"	Interaction
 Leo:2:15	15	Cherenkov radiation: amount of \(\gamma\)s	"<ul>
         <li>The Frank-Tamm formula describes the number of emitted photons per unit path length and wavelength:
@@ -461,24 +475,40 @@ Leo:2:18	18	\(\beta\): Bremsstrahlung	"<p>Given the emission probability is \(\s
         <li>\(\xi=0\) for a complete screening and \(\xi\gg 1\) for no screaning</li>
     </ul>
 <p>\(\beta\beta\): to account for the interaction of the particle with the atomic electrons we need to replace \[Z^2\Rightarrow Z(Z+1)\]</p>"	Leo	2		Interaction
-Leo:2:19	19	Bremsstrahlung: cross section	"<p>Bremsstrahlung cross section describes the probability of a charged particle emitting a photon when accelerated in the electric field of a nucleus.</p>
-    <ul>
-        <li><b>Mass:</b> scales as \(1/m^2\).</li>
-        <li><b>Atomic number:</b> scales approximately as \(Z^2\). Including interactions with atomic electrons \(Z^2\rightarrow Z(Z+1)\).</li>
-        <li><b>Energy:</b> The radiative energy loss increases with the energy of the incident particle.</li>
-    </ul>
+Leo:2:19	19	Bremsstrahlung: \(\sigma\) & \(E\)	"<h3>Cross section</h3>
+    <p>Bremsstrahlung cross section describes the probability of a charged particle emitting a photon when accelerated in the electric field of a nucleus.</p>
 
     \[
-    -\left\langle\frac{dE}{dx}\right\rangle_{\mathrm{rad}}
-    \approx\frac{E}{X_0}
+    \frac{d\sigma}{d\nu}
+    \propto
+    \frac{Z^2}{m^2\nu}F(\xi,Z,\nu)
     \]
+
+    <ul>
+        <li><b>ξ:</b> screening parameter.</li>
+        <li><b>F:</b> screening functions and Coulomb corrections.</li>
+        <li><b>Mass:</b> scales as \(1/m^2\).</li>
+        <li><b>Atomic number:</b> scales approximately as \(Z^2\). Including interactions with atomic electrons \(Z^2\rightarrow Z(Z+1)\).</li>
+    </ul>
+
+    <h3>Energy loss</h3>
+    The radiative energy loss increases with the energy of the incident particle.</li>
+    \[ -\left\langle\frac{dE}{dx}\right\rangle_{\mathrm{rad}} = N\int h\nu\frac{d\sigma}{d\nu}\,d\nu \approx\frac{E}{X_0} \]
 
     where \(X_0\) [\(g/cm^2\)] is the radiation length of the material. The physical distance is \(X_0/\rho\)."	Leo	2		Interaction
 Leo:2:20	20	Cricital energy	"<p>This is the energy at wich the radiation loss equals the collision loss. Above, the radiation will dominate. 
   An aproximate formula is:</p>
   \[E_c\approx\frac{800\ MeV}{Z+1.2}\]"	Leo	2		Interaction
 Leo:2:21	21	Radiation lenght	"<p>The distance over wich the energy is reduced by a factor \(1/e\) only by radiation.</p>
-  \[L_{rad}=\frac{1}{N\Phi_{rad}}\approx\frac{700\ g/cm^2A}{Z(Z+1)\ln(287/\sqrt{Z})}\]
+
+    \[ -\left\langle\frac{dE}{dx}\right\rangle_{\mathrm{rad}} = N\int h\nu\frac{d\sigma}{d\nu}\,d\nu \approx\frac{E}{X_0} \]
+
+    \[
+    E(x)=E_0\exp\left(-\frac{x}{X_0}\right)
+    \]
+
+    A usefull approximation is
+    \[X_0\approx\frac{700\ g/cm^2A}{Z(Z+1)\ln(287/\sqrt{Z})}\]
   <p>For mixed materials we can use the Bragg rule</p>
   \[\frac{1}{L}=\sum w_i\frac{1}{L_i}\]"	Leo	2		Interaction
 Leo:2:22	22	Range of \(\beta\)	"<p>Because of the big multiple scattering, the range is generally different from the calculated path lenght.</p>
@@ -505,7 +535,7 @@ Leo:2:24	24	Multiple Coulomb Scattering	"<p>Ignoring spin effects and screening 
     \[P(\theta)d\Omega=\eta d\eta\left(2\exp(-\eta^2)+\sum\frac{F_i(\eta)}{B^i}\right)\]
     Here \(\eta=\theta/\theta_1 \sqrt B\) with \(\theta_1\) and \(B\) are parameters"	Leo	2		Interaction
 Leo:2:25	25	Multiple Scattering in Gaussian approx	"<p>The distribution resulting from small angles \( < 10^{\circ}\) \(d\Omega=2\pi\theta d\theta\)</p>
-    \[P(\theta)\approx\frac{2\theta}{\langle\theta^2\rangle}\exp\left(\frac{-\theta^2}{\langle\theta^2\rangle}\right)d\theta\]
+    \[dP(\theta)\approx p(\theta)d\theta\approx\frac{2\theta}{\langle\theta^2\rangle}\exp\left(\frac{-\theta^2}{\langle\theta^2\rangle}\right)d\theta\]
     \(\langle\theta^2\rangle\) is mean squared scattering angle and and its root is the rms scattering angle, which relates to Molier 
     \[\sqrt{\langle\theta^2\rangle}\approx \theta_1 \sqrt B \rightarrow\ \sigma=\sqrt{\langle\theta^2\rangle/2}\]
 
@@ -593,9 +623,11 @@ Leo:2:30	30	Photoelectric Effect	"<p>Involves the absorption of a photon by an a
     <p>Very difficult to treat rigorously because of the complexity of the Dirac wavefunctions for the atomic electron but we can use the  Born approximation \(h\nu\ll m_ec^2\)
 
     \[
-    \Phi_{\rm photo}\propto
+    \sigma_{\rm photo}\propto
     \frac{Z^5}{E_\gamma^{7/2}}
-    \]"	Leo	2	"<img src=""Leo_2_photon.png"">"	Interaction
+    \]
+
+    NB: Near atomic absorption edges (particularly the K-edge), correction factors must be included to account for the more complex energy dependence."	Leo	2	"<img src=""Leo_2_photon.png"">"	Interaction
 Leo:2:31	31	Compton Scattering	"<p>This is the scattering of photons on free electron and, if the photon energy is high with respect to the binding energy, the electrons can be considered essentially free.</p>
 
     <p>The cross section for Compton scattering calculated using QED is known as the Klein-Nishina formula:</p>
@@ -653,7 +685,7 @@ Leo:2:34	34	EM showers	"<p>High energy photons in matter converts into an electr
 Leo:2:35	35	Total Absorption Coefficient	"<p>The total probability for a photon interaction in matter is the sum of the individual cross sections. 
     And if we multiply it by the density of atoms N we find the probability per unit lenght of interacting.
     </p>
-    \[\sigma = \Phi_{photo}+Z\sigma_c+\tau_{pair}\]
+    \[\sigma = \sigma_{photo}+Z\sigma_c+\tau_{pair}\]
     \[\mu = N\sigma;\ I=I_0\exp(-\mu x)\]
     <p>For compounds and mixtures we use the Bragg rule</p>
     \[\frac{\mu}{\rho}=\sum w_i\frac{\mu_i}{\rho_i}\]"	Leo	2		Interaction
@@ -904,7 +936,7 @@ Leo:4:2	2	Covariance	"If we talk about <i>multivariate</i> distributions \(P(x,y
 		\[P(x,y)=P(x)P(y)\]"	Leo	4		Statistics
 Leo:4:3	3	Distribuzioni: Binomiale	"Describes a process with <i>yes or no</i> outcomes.
 		If \(p\) is the single trial probability, the probability of \(r\) successes in \(N\) trials is
-		\[P(r)=\frac{N!}{r!(N-r)!}p^r(1-p)^r\]
+		\[P(r)=\frac{N!}{r!(N-r)!}p^r(1-p)^{n-r}\]
 
 		The key momenta are:
 		\[\mu=\sum rP(r)=Np\]
@@ -1000,7 +1032,7 @@ Leo:4:7	7	Types of errors/uncertainties	"<h3>Systematic</h3>
 Leo:4:8	8	Sample moments	"If we \(n\) measurmenets \(x_i\) we can define sample moments to extimate the moments of the real distribution
 		\[\bar{x}=\frac{1}{n}\sum x_i\]
 		\[s^2=\frac{1}{n}\sum (x_i-\bar{x})^2\]
-		\[cov(x,y)=\frac{1}{n}\sum (x_i-\bar{x})(y_i-\bar{y})^2\]"	Leo	4		Statistics
+		\[cov(x,y)=\frac{1}{n}\sum (x_i-\bar{x})(y_i-\bar{y})\]"	Leo	4		Statistics
 Leo:4:9	9	Maximum likelihood	"If we \(n\) measurmenets \(x_i\) from a theoretical distrubution \(f(x|\theta)\) we can build the likelihood,
 		which tells how likely those measurmenets are, assuming that distribution
 		\[L(\theta|x)=\prod_i f(x_i|\theta)\]
@@ -1018,12 +1050,12 @@ Leo:4:9	9	Maximum likelihood	"If we \(n\) measurmenets \(x_i\) from a theoretica
 				u=f(\hat\theta)\)</li>
 		</ul>"	Leo	4		Statistics
 Leo:4:10	10	Maximum likelihood: uncertainties	"The maximum likelihood estimator \(\hat\theta\) is a random variable, so it has a standard deviation.
-		\[\sigma_{\hat\theta}=\int(\hat\theta-\theta)L(\theta|x)dx_1dx_2...\]
+		\[\sigma_{\hat\theta}^2=\int(\hat\theta-\theta)^2L(\theta|x)dx_1dx_2...\]
 
 		Only in a few simple cases the analytic form can be obtained, so we need approximated methods. The inverse of
 		the second derivatives matrices is what we are looking for
 		\[U_{ij}=-\frac{\partial^2\ln L}{\partial\theta_i \partial\theta_j}\rightarrow
-		\sigma_{\hat\theta_i}=U^{-1}_{ij}\]"	Leo	4		Statistics
+		\sigma_{\hat\theta_i}^2=U^{-1}_{ij}\]"	Leo	4		Statistics
 Leo:4:11	11	Maximum likelihood: Poisson	"If we sample a poisson distribution and construct the likelihood
 
 		\[L(\mu|x)=\prod\frac{\mu^{x_i}e^{-\mu}}{x_i!}\]
@@ -1031,16 +1063,16 @@ Leo:4:11	11	Maximum likelihood: Poisson	"If we sample a poisson distribution and
 		Taking the log and minimizing it we have
 
 		\[\ln L(\mu|x)=-n\mu+\sum x_i\ln\mu-\sum\ln x_i\]
-		\[\frac{d\ln L(\mu|x)}{d\mu}=-n+\frac{1}{\mu}\sum x_i\]
-
-		This gives the extimator for the \(\mu\), while to find the variance we use the properties of the expectation
-		value starting from \(E[(x_i-\mu)^2]\)
+		\[\frac{d\ln L(\mu|x)}{d\mu}=-n+\frac{1}{\mu}\sum x_i \overset{!}{=} 0\]
 
 		\[\hat\mu=\frac{1}{n}\sum x_i=\bar x\]
-		\[\sigma^2_\hat\mu=\frac{1}{n}\sum E[(x_i-\bar x)^2]=\frac{\sigma^2}{n}\]
 
-		This last is valid for all the distributions: the variance of the sample mean is given by the variance of the
-		parent distribution, divided by the sample size"	Leo	4		Statistics
+		This gives the extimator for the \(\mu\), while to find the variance we use the properties of the expectation value
+ 
+		\[\operatorname{Var}(\bar x) =\operatorname{Var}\left(\frac{1}{n}\sum_{i=1}^{N}x_i\right)=\frac{1}{n^2}\sum_{i=1}^{n}\operatorname{Var}(x_i)\]
+
+		This is valid for all the distributions: the variance of the sample mean is given by the variance of the parent distribution, divided by the sample size
+		\[\sigma^2_\hat\mu=\frac{\sigma^2}{n}=\frac{\hat\mu}{n}\]"	Leo	4		Statistics
 Leo:4:12	12	Maximum likelihood: Gaussian	"If we sample a Gaussian distribution and construct the likelihood
 
 		\[L=\prod\frac{1}{\sigma\sqrt{2\pi}}\exp\left[-\frac{(x_i-\mu)^2}{2\sigma^2}\right]\]
@@ -1177,14 +1209,32 @@ Leo:5:5	5	Energy resolution of a detector	"This is the extent to which the detec
     <li>Evaluated measuring a monoenergetic event and seying the 'gaussian' spectrum</li>
     <li>\(R=\Delta E/E\), with \(\Delta E\) the FWHM or the \(\sigma\) [usually in %]</li>
 </ul>"	Leo	5		Detectors
-Leo:5:6	6	Energy resolution and Fano factor of a detector	"Lets assume \(w\) is the average energy to produce an ionization, and \(E\) is the energy deposited in the detector. So the number of ionization is on average \(J=E/w\). How much does this number fluctuate? And how does this affect the energy resolution?
-<ul>
-    <li>If the particles scatters out: it follows a Poisson distribution with \(\sigma^2 = J\) so 
-        \[R=2.35\frac{\sqrt{J}}{J}=2.35\sqrt{\frac{w}{E}}\]</li>
-    <li>If the full energy is absorbed: it is NOT Poisson, and we need to change it \(\sigma^2 = FJ\) 
-        \[R=2.35\frac{\sqrt{FJ}}{J}=2.35\sqrt{\frac{Fw}{E}}\]</li>
-    <li>This Fano factor \(F\) is a property of the material and is usually \(< 1\)</li>
-</ul>"	Leo	5		Detectors
+Leo:5:6	6	Energy resolution and Fano factor of a detector	"Let's assume \(w\) is the average energy required to produce an ionization pair, and \(E_{\mathrm{dep}}\) is the energy deposited in the detector. The average number of ionization pairs is:
+
+    \[
+    J=\frac{E_{\mathrm{dep}}}{w}
+    \]
+
+    How much does this number fluctuate?
+
+    \[
+    F=\frac{\sigma_J^2}{J}
+    \qquad\Rightarrow\qquad
+    \sigma_J^2=FJ
+    \]
+
+    For a purely Poissonian process the Fano factor is \(F=1\), while in many detector materials \(F< 1\), meaning that the fluctuations are smaller than Poisson statistics would predict.
+
+    <p>The effect on the energy resolution is:</p>
+
+    \[
+    R=\frac{\mathrm{FWHM}}{E_{\mathrm{dep}}}
+    =2.35\frac{\sigma_E}{E_{\mathrm{dep}}}=2.35\frac{w\sqrt{FJ}}{E_{\mathrm{dep}}}
+    \]
+
+    \[
+    \boxed{R=2.35\sqrt{\frac{Fw}{E_{\mathrm{dep}}}}}
+    \]"	Leo	5		Detectors
 Leo:5:7	7	Response function and time of a detector	"The response function is the spectrum resulting from monoenergetic beams
 <ul>
     <li>They are determined by the different physical processes involved</li>
@@ -1213,7 +1263,9 @@ Leo:5:9	9	Dead time of a detector	"The finite time required to process an event 
         \[k=\frac{mT}{1+m\tau}\]</li>
     </li>
     <li>Extendable: an arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
-        This gives the probability distribution \(P(t) = m \exp(-mt)\) so 
+        This gives the probability distribution \(P(t) = m \exp(-mt)\) and the probability of having a trigger is 
+        \[P(t>\tau)=m\int\exp(-mt)dt=\exp(-mt)\]
+        We can see only this fraction of the real events \(mT\)
         \[k = m T \exp(-m \tau)\]
         For an observed rate \(k/T\) this gives two corresponding solutions for m
 </li>
