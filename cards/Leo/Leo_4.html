@@ -38,11 +38,10 @@
 		<ul>
 			<li>\(\rho \in [-1,+1]\)</li>
 			<li>\(|\rho|=1\) means linear correlation</li>
-			<li>\(|\rho|=0\) means the variables are <i>linearly indipendet</i>, but not necessarily indipendent. For
-				example \(y=x^2\) have \(\rho=0\)</li>
+			<li>\(|\rho|=0\) means the variables are uncorrelated (<i>linearly indipendet</i>), but not necessarily indipendent. For example \(y=x^2\) have \(\rho=0\)</li>
 		</ul>
 		Two variables are indipendent if:
-		\[P(x,y)=P(x)P(y)\]
+		\[P(x,y)=P(x)P(y) \Rightarrow Cov(x,y)=0\]
 	</answer>
 	<tags>Statistics</tags>
 	<figure></figure>
@@ -55,7 +54,7 @@
 	<answer>
 		Describes a process with <i>yes or no</i> outcomes.
 		If \(p\) is the single trial probability, the probability of \(r\) successes in \(N\) trials is
-		\[P(r)=\frac{N!}{r!(N-r)!}p^r(1-p)^{n-r}\]
+		\[P(r)=\frac{N!}{r!(N-r)!}p^r(1-p)^{N-r}\]
 
 		The key momenta are:
 		\[\mu=\sum rP(r)=Np\]
@@ -80,9 +79,8 @@
 		\[P(r)=\frac{\mu^r e^{-\mu}}{r!}\]
 
 		The key momenta are:
-		\[\mu=\mu\]
-		\[\sigma^2=\mu\]
-		<ul>
+			\[E[r]=\mu\]
+			\[Var(r)=\mu\]<ul>
 			<li>This distribution is not symmetric and depends on only one parameter</li>
 			<li>\(\mu>20\rightarrow\) Gaussian</li>
 		</ul>
@@ -108,7 +106,7 @@
 			\[|x-\mu|=\sigma\sqrt{2\ln 2}\]
 			\[FWHM=2\sigma\sqrt{2\ln2}=2.35\sigma\]
 			</li>
-			<li>Integration only done numerically</li>
+			<li>Integration done numerically</li>
 			<li>Can be reduced to <i>normal</i>
 				\[z=\frac{x-\mu}{\sigma}\]
 			</li>
@@ -122,15 +120,15 @@
 				<th>Probability</th>
 			</tr>
 			<tr>
-				<td>\(x\pm\sigma\)</td>
+				<td>\(\mu\pm\sigma\)</td>
 				<td>\(68\%\)</td>
 			</tr>
 			<tr>
-				<td>\(x\pm2\sigma\)</td>
+				<td>\(\mu\pm2\sigma\)</td>
 				<td>\(95\%\)</td>
 			</tr>
 			<tr>
-				<td>\(x\pm3\sigma\)</td>
+				<td>\(\mu\pm3\sigma\)</td>
 				<td>\(99\%\)</td>
 			</tr>
 		</table>
@@ -144,7 +142,7 @@
 		Distribuzioni: Chi-squared
 	</front>
 	<answer>
-		It is defined as the sum of gaussian variables and plays a key role in testing the <i>goodness-of-fit</i>.
+		It is defined as the sum of the square of gaussian variables and plays a key role in testing the <i>goodness-of-fit</i>.
 		\[u=\sum\frac{(x_i-\mu_i)^2}{\sigma_i^2}\]
 		\[P(u)=\frac{u^{\nu/2-1}}{2^{\nu/2}\Gamma(\nu/2)}e^{-u/2}\]
 
@@ -155,7 +153,7 @@
 		and
 		<ul>
 			<li>\(\Gamma\) extends the \(factorial\) to \(\mathbb{C}\)</li>
-			<li>\(\nu\) is the <i>degrees of freedom</i>, related to the number of independent variables in the sum</li>
+			<li>\(\nu\) is the <i>degrees of freedom</i></li>
 		</ul>
 
 		Each term in the sum is the deviation of \(x_i\) from its theoretical mean divided by its expected dispersion.
@@ -185,7 +183,7 @@
 		It generally decreases as the sample size increases.
 
 		<h3>Instrumental</h3>
-		These arise from the limitations of the measuring instrument and the measurement process.
+		These can be Systematic or Statistical and arise from the limitations of the measuring instrument or the measurement process
 
 		An instrument has finite resolution, may produce noise, or may give slightly different readings when measuring
 		the same quantity.
@@ -202,10 +200,11 @@
 		Sample moments
 	</front>
 	<answer>
-		If we \(n\) measurmenets \(x_i\) we can define sample moments to extimate the moments of the real distribution
+		Given \(n\) measurements \(x_i\), we can define sample moments to estimate the moments of the underlying distribution.
 		\[\bar{x}=\frac{1}{n}\sum x_i\]
 		\[s^2=\frac{1}{n}\sum (x_i-\bar{x})^2\]
 		\[cov(x,y)=\frac{1}{n}\sum (x_i-\bar{x})(y_i-\bar{y})\]
+		NB: these have a bias so \(n\rightarrow n-1\)
 	</answer>
 	<tags>Statistics</tags>
 	<figure></figure>
@@ -216,8 +215,7 @@
 		Maximum likelihood
 	</front>
 	<answer>
-		If we \(n\) measurmenets \(x_i\) from a theoretical distrubution \(f(x|\theta)\) we can build the likelihood,
-		which tells how likely those measurmenets are, assuming that distribution
+		If we have \(n\) measurmenets \(x_i\) from a theoretical distrubution \(f(x|\theta)\) we can build the likelihood, which tells how compatible the observed data are withe that distribution
 		\[L(\theta|x)=\prod_i f(x_i|\theta)\]
 
 		We can then find the optimal \(\hat\theta\) to maximize \(L\). This can be done for every parameter \(\theta_i\)
@@ -272,7 +270,7 @@
 
 		This gives the extimator for the \(\mu\), while to find the variance we use the properties of the expectation value
  
-		\[\operatorname{Var}(\bar x) =\operatorname{Var}\left(\frac{1}{n}\sum_{i=1}^{N}x_i\right)=\frac{1}{n^2}\sum_{i=1}^{n}\operatorname{Var}(x_i)\]
+		\[\operatorname{Var}(\bar x) =\operatorname{Var}\left(\frac{1}{n}\sum_{i=1}^{n}x_i\right)=\frac{1}{n^2}\sum_{i=1}^{n}\operatorname{Var}(x_i)\]
 
 		This is valid for all the distributions: the variance of the sample mean is given by the variance of the parent distribution, divided by the sample size
 		\[\sigma^2_\hat\mu=\frac{\sigma^2}{n}=\frac{\hat\mu}{n}\]
@@ -315,8 +313,8 @@
 
 		We derive the log to get the \(\hat\mu\) while \(\sigma_\hat\mu\) is from the distribution-indipendent relation
 		and the definition of <i>variance</i>
-		\[\hat\mu=\frac{\sum x_i/\sigma_i}{\sum 1/\sigma_i}\]
-		\[\sigma^2_\hat\mu=\frac{1}{\sum 1/\sigma_i}\]
+		\[\hat\mu=\frac{\sum x_i/\sigma_i^2}{\sum 1/\sigma_i^2}\]
+		\[\sigma^2_\hat\mu=\frac{1}{\sum 1/\sigma_i^2}\]
 
 		If the variances are the same, these reduce to the standard gaussian extimators.
 	</answer>
@@ -325,34 +323,43 @@
 </card>
 
 <card id="14">
-	<front>
-		Some nugget taken from the exercises
-	</front>
-	<answer>
+<front>
+Null experiment
+</front>
+<answer>
+	Consider an experiment in which no events are observed during a time T.
 
-	</answer>
-	<tags>Statistics</tags>
-	<figure></figure>
+	Assuming a Poisson process with rate \(\lambda\):
+
+	\[P(0|\lambda)=e^{-\lambda T}\]
+
+	We want to determine an upper limit \(\lambda_0\) at a given confidence level (CL).
+
+	We impose that the probability of observing zero events at the upper limit is:
+
+	\[P(0|\lambda_0)=1-CL\]
+
+	Therefore:
+
+	\[e^{-\lambda_0T}=1-CL\]
+
+	And finally:
+
+	\[\boxed{\lambda_0=-\frac{1}{T}\ln(1-CL)}\]
+
+	NB: For a given CL, the corresponding interval is not unique and depends on the chosen statistical procedure (e.g. likelihood ordering).
+</answer>
+<tags>Statistics</tags>
+<figure></figure>
 </card>
 
 <card id="15">
-	<front>
-		Some nugget taken from the exercises
-	</front>
-	<answer>
-
-	</answer>
-	<tags>Statistics</tags>
-	<figure></figure>
-</card>
-
-<card id="16">
 	<front>
 		Propagation of errors
 	</front>
 	<answer>
 		take \(u=f(x,y)\) with \(\sigma_x\) and \(\sigma_y\), what is the error on \(u\)?
-		\[\sigma_u=E[(u-\bar u)^2]\]
+		\[\sigma_u^2=E[(u-\bar u)^2]\]
 
 		We approximate \(\bar u\approx f(\bar x, \bar y)\), expand \((u-\bar u)\) and taking the expectation value we
 		find
@@ -406,7 +413,7 @@
 
 		The estimate for the parameters and the covariance matrix are found
 		\[\frac{\partial S}{\partial a_j}=0\]
-		\[V^{-1}_{ij}=\frac{1}{2}\frac{\partial S^2}{\partial a_i\partial a_j}\]
+		\[V^{-1}_{ij}=\frac{1}{2}\frac{\partial^2 S}{\partial a_i\partial a_j}\]
 	</answer>
 	<tags>Statistics</tags>
 	<figure></figure>
@@ -428,7 +435,7 @@
 		<ul>
 			<li>\(\gg1\) might be the wrong function</li>
 			<li>\(\approx 1\) good fit</li>
-			<li>\(\ll1\) errors might be underestimated</li>
+			<li>\(\ll1\) errors might be overestimated</li>
 		</ul>
 		</p>
 
@@ -449,7 +456,7 @@
 
 		<h3>Effective variance method</h3>
 		We will not derive it, but this is basically projecting the \(\sigma_x\) onto the \(y\) uncertainties and combining them:
-		\[\sigma_i^2\rightarrow \sigma_y^2+\left(\frac{df}{dx}\right)\sigma_x^2\]
+		\[\sigma_i^2\rightarrow \sigma_y^2+\left(\frac{df}{dx}\right)^2\sigma_x^2-2\frac{df}{dx}Cov(x,y)\]
 
 		Since the derivative is normally a function of the parameters, \(S\) is <i>nonlinear</i> and numerical methods must be used to minimize it.
 	</answer>
@@ -481,11 +488,228 @@
 		</p>
 
 		<h3>Gradient methods</h3>
+		Techniques which make use of the derivatives of the function to be minimized, calculated numerically or supplied by the user.
 	</answer>
 	<tags>Statistics</tags>
 	<figure>Leo_4_simplex-method.png</figure>
 </card>
 
+
+<card id="21">
+	<front>
+		Minimization techniques: Gradient methods
+	</front>
+	<answer>
+		<p>Numerical minimization is generally iterative and the key parameters are the speed and the stability against divergences.
+		They are broadly divided in two types.
+		</p>
+
+		<h3>Grid methods</h3>
+		Produce a grid of spaced points in the variables of interest and evaluate the function in each. The point with the smallest value is then the approximate minimum.
+
+		<h3>Gradient methods</h3>
+		Techniques which make use of the derivatives of the function to be minimized, calculated numerically or supplied by the user.
+
+		<p><b>Newton's method</b> uses a second-order Taylor expansion (a quadratic approximation) around the current point (x_k) to estimate the minimum. The process is iterated. For convergence, the Hessian matrix should be positive definite in the region of convergence.</p>
+		<div style="font-size: 70%;">
+		\[f(\mathbf{x}) \approx f(\mathbf{x}_0)
+		+\nabla f(\mathbf{x}_0)^T(\mathbf{x}-\mathbf{x}_0)
+		+\frac{1}{2}(\mathbf{x}-\mathbf{x}_0)^T
+		H(\mathbf{x}_0)(\mathbf{x}-\mathbf{x}_0)
+		\]
+		</div>
+		\[
+		\boxed{
+		\mathbf{x}_{k+1}=
+		\mathbf{x}_k-H(\mathbf{x}_k)^{-1}
+		\nabla f(\mathbf{x}_k)
+		}
+		\]
+		<p><b>Quasi-Newton's methods</b> the Hessian is approximated if negative and some variants do not evaluate it each time but "update" it.</p>
+
+		<p><b>Gauss–Newton method</b> consists in linearizing the fitting function around the current parameter estimates.
+		The objective function is the sum of squared normalized residuals:
+
+		\[
+		S(\mathbf{a})=\sum_{k=1}^{N}r_k^2,
+		\qquad
+		r_k=\frac{y_k-f(x_k;\mathbf{a})}{\sigma_k}.
+		\]
+
+		The exact Hessian is given by:
+
+		\[
+		H_{ij}=2\sum_{k=1}^{N}
+		\left[
+		\frac{\partial r_k}{\partial a_i}
+		\frac{\partial r_k}{\partial a_j}
+		+
+		r_k\frac{\partial^2r_k}{\partial a_i\partial a_j}
+		\right].
+		\]
+
+		The second term, which contains the second derivatives of the residuals, is neglected, yielding the Gauss–Newton approximation:
+
+		\[
+		\boxed{
+		H_{ij}\approx 2\sum_{k=1}^{N}
+		\frac{\partial r_k}{\partial a_i}
+		\frac{\partial r_k}{\partial a_j}
+		}
+		\]
+
+		This approximation is positive definite, generally improves numerical stability and becomes increasingly accurate as the residuals approach zero.
+
+		However, the covariance matrix may not provide the correct parameter uncertainties, particularly when the residuals are not negligible.</p>
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+
+
+<card id="22">
+	<front>
+		Minimization techniques: Minima and Errors
+	</front>
+	<answer>
+		<h3>Local and Global minima</h3>
+		<p>
+			Arbitrary functions can have many local minima in addition to a global minimum.
+			The methods can get stuck in local minima and is up to the user to find a way.
+			A good idea is to fix some parameter to resonable values and find the others.
+			This minimum can be then the starting of a new search.
+		</p>
+		<h3>Errors</h3>
+		<p>
+			If the form of S can be approximated by a quadratic surface the error matrix in can be calculated and inverted as in the linear case. 
+			\[V^{-1}_{ij}=\frac{1}{2}\frac{\partial^2 S}{\partial a_i\partial a_j}\]
+		</p>
+		<p>
+			If not, let's start from the 1D and expand it in Taylor around the minimum.
+			\[\sigma^2=\left|\frac{1}{2}\frac{\partial^2 S}{\partial \theta^2}\right|^{-1}\]
+			\[S(\theta)=S(\theta^*)+\frac{1}{\sigma^2}(\theta-\theta^*)^2\]
+			We evaluate in \(\theta=\theta^*+\sigma\)
+			\[S(\theta^*+\sigma)=S(\theta^*)+1\]
+			The error on \(\theta\) corresponds to the distance between the minimum and where the S distribution increases by 1.
+			This can be generalized to the nonlinear.
+		</p>
+	</answer>
+	<tags>Statistics</tags>
+	<figure></figure>
+</card>
+
+
+<!--- ADDITION BY CHATGPT -->
+<card id="23">
+<front>
+Central Limit Theorem
+</front>
+<answer>
+	Consider n independent and identically distributed random variables \(X_i\), each with finite mean \(\mu\) and finite variance \(\sigma^2\).
+
+	The Central Limit Theorem states that, for sufficiently large n, the sum of these variables approaches a Gaussian distribution, regardless of the original distribution:
+
+	\[
+	S_n=\sum_{i=1}^{n}X_i
+	\]
+
+	\[
+	E[S_n]=n\mu
+	\]
+
+	\[
+	\operatorname{Var}(S_n)=n\sigma^2
+	\]
+
+	Equivalently, the sample mean:
+
+	\[
+	\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i
+	\]
+
+	approaches a Gaussian distribution with:
+
+	\[
+	E[\bar X]=\mu
+	\]
+
+	\[
+	\operatorname{Var}(\bar X)=\frac{\sigma^2}{n}
+	\]
+
+	Therefore, for sufficiently large n:
+
+	\[
+	\boxed{
+	\bar X\sim\mathcal N\left(\mu,\frac{\sigma^2}{n}\right)
+	}
+	\]
+
+	The standard deviation of the sample mean decreases as \(1/\sqrt n\).
+
+	This explains why Gaussian distributions frequently appear in experimental measurements, even when the underlying individual measurements do not follow a Gaussian distribution.
+</answer>
+<tags>Statistics</tags>
+<figure></figure>
+</card>
+
+<card id="24">
+<front>
+Binomial statistics: detector efficiency
+</front>
+<answer>
+	Consider N particles incident on a detector. Each particle has an independent probability \(\epsilon\) of being detected.
+
+	The number k of detected particles follows a binomial distribution:
+
+	\[
+	P(k)=\binom Nk\epsilon^k(1-\epsilon)^{N-k}
+	\]
+
+	The detection efficiency is estimated as the fraction of detected particles:
+
+	\[
+	\boxed{\hat\epsilon=\frac{k}{N}}
+	\]
+
+	For a binomial distribution, the mean and variance of k are:
+
+	\[
+	E[k]=N\epsilon
+	\]
+
+	\[
+	\operatorname{Var}(k)=N\epsilon(1-\epsilon)
+	\]
+
+	Since the efficiency estimator is \(k/N\), its expected value and variance are:
+
+	\[
+	E[\hat\epsilon]=\epsilon
+	\]
+
+	\[
+	\operatorname{Var}(\hat\epsilon)
+	=\frac{\operatorname{Var}(k)}{N^2}
+	=\frac{\epsilon(1-\epsilon)}{N}
+	\]
+
+	Therefore, the uncertainty on the measured efficiency is estimated by replacing the unknown true efficiency with its measured value:
+
+	\[
+	\boxed{
+	\sigma_{\hat\epsilon}
+	=
+	\sqrt{\frac{\hat\epsilon(1-\hat\epsilon)}{N}}
+	}
+	\]
+
+	This is the standard statistical uncertainty on the detector efficiency, assuming independent detection events.
+</answer>
+<tags>Statistics</tags>
+<figure></figure>
+</card>
 
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->
