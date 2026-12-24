@@ -173,20 +173,21 @@ The intrinsic efficiency tends to be high for charged particles, while for neutr
 Dead time of a detector
 </front>
 <answer>
-The finite time required to process an event by the detector, which may or may not remain sensitive to otherevents during this period leading to <i>pileup</i>.
-<ul>
-    <li>NON Extendable: the dead time is fixed and does not get extended by subsequent events<br>
-        If m is the real rate and k is the measured rate, then \(mT=k+mk\tau\) so 
-        \[k=\frac{mT}{1+m\tau}\]</li>
-    </li>
-    <li>Extendable: an arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
-        This gives the probability distribution \(P(t) = m \exp(-mt)\) and the probability of having a trigger is 
-        \[P(t>\tau)=m\int\exp(-mt)dt=\exp(-mt)\]
-        We can see only this fraction of the real events \(mT\)
-        \[k = m T \exp(-m \tau)\]
-        For an observed rate \(k/T\) this gives two corresponding solutions for m
-</li>
-</ul>
+    The finite time required to process an event by the detector, which may or may not remain sensitive to otherevents during this period leading to <i>pileup</i>.
+    
+    <h3>NON Extendable</h3> 
+    The dead time is fixed and does not get extended by subsequent events<br>
+    If \(m\) is the real rate and \(k\) is the measured rate, then
+    \[mT=kT+mkT\tau\]
+    \[k=\frac{m}{1+m\tau}\]
+
+    <h3>Extendable</h3>
+    An arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
+    This gives the probability distribution \(P(t) = m \exp(-mt)\) and the probability that the time between consecutive events exceeds the dead time
+    \[P(t>\tau)=m\int_\tau^\infty\exp(-mt)dt=\exp(-m\tau)\]
+    We can see only this fraction of the real rate \(m\)
+    \[k=m\exp(-m\tau)\]
+    Notice that this gives two corresponding solutions for \(m\)
 </answer>
 <tags>Detectors</tags>
 <figure>Leo_5_deadtime.png</figure>
@@ -198,7 +199,12 @@ The finite time required to process an event by the detector, which may or may n
 How to measure the dead time of a detector
 </front>
 <answer>
-Two sources method: for a NON Extendable detector, measure the count rate of two sources separately and then together.
+    <h3>Non extendeble detectors</h3>
+    Measure the count rate of two sources separately and then together. We know
+    \[k_i=\frac{m_i}{1+m_i\tau}\]
+    and we imagine \(m_{12}=m_1+m_2\) so we look for
+    \[\frac{k_{12}}{1-k_{12}\tau}\overset{!}{=}
+    \frac{k_1}{1-k_1\tau}+\frac{k_2}{1-k_2\tau}\]
 <ul>
     <li>Cumbersome and time-consuming</li>
     <li>Not very precise (10%) because \(\tau\) is a subtraction of two numbers</li>
@@ -208,9 +214,14 @@ There are some alternative methods:
     <li>Substitute one source with a pulse generator \(\rightarrow\) 1%</li>
     <li>For electronics systems it can be done by injecting pulses from two oscillators</li>
 </ul>
+    <h3>Extendeble detectors</h3>
+    This time
+    \[k_i=m_i e^{-m_i\tau}\]
+    and we can't just add them. We have 3 equations to be solved numerically and the 3rd is simply
+    \[k_{12}=(m_1+m_2)e^{-(m_1+m_2)\tau}\]
 </answer>
 <tags>Detectors</tags>
-<figure>Leo_5_deadtime-measurement.png</figure>
+<figure></figure>
 </card>
 
 <!-- CHAT ADDITION -->

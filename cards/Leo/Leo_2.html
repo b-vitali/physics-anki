@@ -625,7 +625,7 @@ Bremsstrahlung: \(\sigma\) & \(E\)
         <li>Plural: \(N < 20\) is the most difficult case</li>
         <li>Multiple: if \(N > 20\) and energy loss is small we can treat it statistically</li>
     </ul>
-    There are multiple descriptions but of the multiple scattering but the most succesful are the small-angle \((< 30^\circ)\) approximations by Moliere:
+    There are multiple descriptions but of the multiple scattering but the most succesful are the small-angle \((< 30^\circ)\) approximations by Moliere, which gives the resulting angular distribution:
     \[P(\theta)d\Omega=\eta d\eta\left(2\exp(-\eta^2)+\sum\frac{F_i(\eta)}{B^i}\right)\]
     Here \(\eta=\theta/\theta_1 \sqrt B\) with \(\theta_1\) and \(B\) are parameters
 </answer>
@@ -662,8 +662,14 @@ Bremsstrahlung: \(\sigma\) & \(E\)
     This effect is stronger for low energy electrons, and increases with the atomic number Z.
     Backscattering also depends on the angle of incidence.
     </p>
-
-    <p>Albedo: The ratio of the number of back scattered electrons to incident electrons. Also known as backscattering coefficient.</p>
+    \[
+    P_{\mathrm{back}}\propto
+    \frac{Z^n}{E^m}f(\theta_i)
+    \qquad n,m>0
+    \]
+    Note that this shape is somewhat remenishent of the Rutherford for single scatters.
+    <h3>Albedo</h3>
+    The ratio of the number of back scattered electrons to incident electrons. Also known as backscattering coefficient.
 </answer>
 <tags>Interaction</tags>
 <figure>Leo_2_albedo.png</figure>
@@ -684,8 +690,12 @@ Bremsstrahlung: \(\sigma\) & \(E\)
         <li>The total energy loss is small and the velocity change can be ignored
         <li>Becasue of the Central Limit Theorem the distribution tends to a Gaussian</li>
     </ul>
-    With \(\Delta\) the energy loss and \(x\) the thickness
-    \[f(x,\Delta)\propto\exp\left(\frac{-(\Delta-\bar{\Delta})^2}{2\sigma^2}\right)\]
+    The distribution of the \(\Delta\) energy loss in \(x\) the thickness is a gaussian and the dependence on the interactions are hidden in the variance.
+    \[
+    f(\Delta\mid x)=
+    \frac{1}{\sqrt{2\pi\sigma^2(x)}}
+    \exp\left(-\frac{(\Delta-\bar{\Delta}(x))^2}{2\sigma^2(x)}\right)
+    \]
     \[\sigma^2\propto \rho\frac{Z}{A}x\frac{1-\beta^2/2}{1-\beta^2}\ [MeV^2]\]
     <p>For <b>very thick</b> absorbers a good fraction of the energy is lost and the assumption doesnt hold: Tschalar and Bichsel
     </p>
@@ -908,23 +918,37 @@ Bremsstrahlung: \(\sigma\) & \(E\)
     <p>Neutron lacks an electric charge, so that it is not subject to Coulomb interactions and interact via the strong force with nuclei.
     Since matter is mostly empty, neutrons are very penetrating
     </p>
-    <ul>
-        <li>Elastic scattering \(A(n,n)A\)</li>
-        <li>Inelstic scattering \(A(n,n')A*\) or \(A(n,2n')B\)</li>
-        <li>Radiative capture \(n+(Z,A)\rightarrow\gamma+(Z,A+1)\)</li>
-        <li>Nulcear reactions \((n,p)\), \((n,d)\), \((n,\alpha)\)</li>
-        <li>Fission \((n,f)\)</li>
-        <li>High energy hadron shower production</li>
-    </ul>
+    <div style="font-size: 90%;">
+    \[
+    \begin{array}{c|l}
+    \textbf{Interaction} & \textbf{Reaction} \\ \hline
+    \text{Elastic scattering} & A(n,n)A \\[4pt]
+    \text{Inelastic scattering} & 
+    \begin{array}{l}
+    A(n,n')A^*\\
+    A(n,2n')B
+    \end{array}\\[8pt]
+    \text{Radiative capture} & n(Z,A)\rightarrow\gamma(Z,A+1)\\[4pt]
+    \text{Nuclear reactions} & (n,p),\ (n,d),\ (n,\alpha)\\[4pt]
+    \text{Fission} & (n,f)\\[4pt]
+    \text{Hadron shower} & \text{High-energy neutrons}
+    \end{array}
+    \]    
+    </div>
 
     Given the strong dependence on the neutron energy it is customary to divide them 
-    <ul>
-        <li>High energy \(>100\ MeV\)</li>
-        <li>Fast \([100\ keV, 100\ MeV]\)</li>
-        <li>Ephithermal \([0.1\ eV, 100\ keV]\)</li>
-        <li>Thermal \(E=kT=1/40\ eV\)</li>
-        <li>Cold</li>
-    </ul>
+    <div style="font-size: 90%;">
+    \[
+    \begin{array}{c|c}
+    \textbf{Neutron type} & \textbf{Energy} \\ \hline
+    \text{Cold} & E<1/40\ \text{eV}\\
+    \text{Thermal} & E\simeq 1/40\ \text{eV}\\
+    \text{Epithermal} & 0.1\ \text{eV}-100\ \text{keV}\\
+    \text{Fast} & 100\ \text{keV}-100\ \text{MeV}\\
+    \text{High energy} & E>100\ \text{MeV}
+    \end{array}
+    \]
+    </div>
 
     Again we have
     \[\sigma=\sigma_{elastic}+\sigma_{inelastic}+\sigma_{capture}+\dots\]
@@ -950,8 +974,17 @@ Bremsstrahlung: \(\sigma\) & \(E\)
 
     <p>This means that the lighter the atom the quicker the neutron will lose its energy. That's why water \(H_2O\) or paraffine \(CH_2\) are often used.</p>
 
-    <p>The enrgy distribution is somewhat complecated to evaluate but Condon Breit found one for n collisions in Hydrogen</p>
-    \[\frac{dw}{dE}=\frac{1}{E_0(n-1)!}\left(\ln\frac{E_0}{E}\right)^{n-1}\]
+    <h3>After n collisions</h3>
+    <p>The enrgy distribution is somewhat complecated to evaluate but Condon Breit found one for n collisions in Hydrogen.</p>
+
+    <p>At each collision looses a fraction of energy \(r_i\)</p>
+    \[\frac{E}{E_0}=\prod r_i \Rightarrow \ln\frac{E_0}{E}=x=-\sum\ln r_i\]
+
+    <p>\(r_i\) is uniform \(r_i\in[0,1]\) so \(-\ln r_i\) is exponential and their sum follows a Gamma distribution</p>
+    \[p(x|\alpha=n, \beta=1)\sim\frac{\beta^\alpha}{\Gamma(\alpha)}x^{\alpha-1}e^{-\beta x}\]
+ 
+    By changing variable from \(x\) to \(E\), we obtain the Condon–Breit distribution, which describes the energy distribution of neutrons after \(n\) elastic collisions in hydrogen.
+    \[\frac{dw}{dE}=\frac{1}{E_0(n-1)!}\left(\ln\frac{E_0}{E}\right)^{n-1}\] 
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
@@ -1019,24 +1052,18 @@ Photon attenuation coefficient vs energy-absorption coefficient
     \mu=n\sigma_{\mathrm{tot}}
     \]
     <p>A photon is removed from the primary beam if it undergoes an interaction such as Compton scattering, photoelectric absorption or pair production.</p>
-    <p><b>Mass energy-absorption coefficient</b> \(\mu_{\mathrm{en}}/\rho\) describes the fraction of photon energy transferred to charged particles that is ultimately available for local deposition, accounting for radiative losses by those charged particles.</p>
-    <p>It is related to the mass energy-transfer coefficient by:</p>
-    \[
-    \frac{\mu_{\mathrm{en}}}{\rho}
-    =
-    \frac{\mu_{\mathrm{tr}}}{\rho}(1-g)
-    \]
-    <p>where \(g\) is the fraction of transferred energy subsequently lost through radiative processes, such as bremsstrahlung.</p>
-    <p><b>Key distinction:</b></p>
+    <p><b>Mass energy-absorption coefficient</b> \(\mu_{\mathrm{en}}/\rho\) describes the fraction of photon energy transferred to charged particles that is ultimately available for local energy deposition, accounting for radiative losses.</p>
+    <h3>Key distinction</h3>
     <ul>
     <li>\(\mu\): removal of photons from the primary beam.</li>
     <li>\(\mu_{\mathrm{en}}/\rho\): energy transferred and retained locally, per unit mass thickness.</li>
     </ul>
-    <p>Therefore, attenuation does not necessarily mean energy absorption: a Compton-scattered photon, for example, leaves the primary beam but can continue carrying energy through the material.</p>
+    <p>Attenuation does not necessarily mean energy absorption: a Compton-scattered photon, for example, leaves the primary beam but can continue carrying energy through the material.</p>
 </answer>
 <tags>Interaction</tags>
 <figure></figure>
 </card>
+
 
 <!------------------------------------- NEW ------------------------------------->
 <!------------------------------------- NEW ------------------------------------->

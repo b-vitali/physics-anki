@@ -531,7 +531,7 @@ Leo:2:24	24	Multiple Coulomb Scattering	"<p>Ignoring spin effects and screening 
         <li>Plural: \(N < 20\) is the most difficult case</li>
         <li>Multiple: if \(N > 20\) and energy loss is small we can treat it statistically</li>
     </ul>
-    There are multiple descriptions but of the multiple scattering but the most succesful are the small-angle \((< 30^\circ)\) approximations by Moliere:
+    There are multiple descriptions but of the multiple scattering but the most succesful are the small-angle \((< 30^\circ)\) approximations by Moliere, which gives the resulting angular distribution:
     \[P(\theta)d\Omega=\eta d\eta\left(2\exp(-\eta^2)+\sum\frac{F_i(\eta)}{B^i}\right)\]
     Here \(\eta=\theta/\theta_1 \sqrt B\) with \(\theta_1\) and \(B\) are parameters"	Leo	2		Interaction
 Leo:2:25	25	Multiple Scattering in Gaussian approx	"<p>The distribution resulting from small angles \( < 10^{\circ}\) \(d\Omega=2\pi\theta d\theta\)</p>
@@ -547,8 +547,14 @@ Leo:2:26	26	Back scattering	"<p>Small masses are more likely to have large defle
     This effect is stronger for low energy electrons, and increases with the atomic number Z.
     Backscattering also depends on the angle of incidence.
     </p>
-
-    <p>Albedo: The ratio of the number of back scattered electrons to incident electrons. Also known as backscattering coefficient.</p>"	Leo	2	"<img src=""Leo_2_albedo.png"">"	Interaction
+    \[
+    P_{\mathrm{back}}\propto
+    \frac{Z^n}{E^m}f(\theta_i)
+    \qquad n,m>0
+    \]
+    Note that this shape is somewhat remenishent of the Rutherford for single scatters.
+    <h3>Albedo</h3>
+    The ratio of the number of back scattered electrons to incident electrons. Also known as backscattering coefficient."	Leo	2	"<img src=""Leo_2_albedo.png"">"	Interaction
 Leo:2:27	27	Thick absorbers	"<p>The energy loss in general will not be equal to the mean value. 
     Evaluating its distribution is quite complex and there are two approximations.
     </p>
@@ -559,8 +565,12 @@ Leo:2:27	27	Thick absorbers	"<p>The energy loss in general will not be equal to 
         <li>The total energy loss is small and the velocity change can be ignored
         <li>Becasue of the Central Limit Theorem the distribution tends to a Gaussian</li>
     </ul>
-    With \(\Delta\) the energy loss and \(x\) the thickness
-    \[f(x,\Delta)\propto\exp\left(\frac{-(\Delta-\bar{\Delta})^2}{2\sigma^2}\right)\]
+    The distribution of the \(\Delta\) energy loss in \(x\) the thickness is a gaussian and the dependence on the interactions are hidden in the variance.
+    \[
+    f(\Delta\mid x)=
+    \frac{1}{\sqrt{2\pi\sigma^2(x)}}
+    \exp\left(-\frac{(\Delta-\bar{\Delta}(x))^2}{2\sigma^2(x)}\right)
+    \]
     \[\sigma^2\propto \rho\frac{Z}{A}x\frac{1-\beta^2/2}{1-\beta^2}\ [MeV^2]\]
     <p>For <b>very thick</b> absorbers a good fraction of the energy is lost and the assumption doesnt hold: Tschalar and Bichsel
     </p>"	Leo	2		Interaction
@@ -692,23 +702,37 @@ Leo:2:35	35	Total Absorption Coefficient	"<p>The total probability for a photon 
 Leo:2:36	36	Neutron interaction with matter	"<p>Neutron lacks an electric charge, so that it is not subject to Coulomb interactions and interact via the strong force with nuclei.
     Since matter is mostly empty, neutrons are very penetrating
     </p>
-    <ul>
-        <li>Elastic scattering \(A(n,n)A\)</li>
-        <li>Inelstic scattering \(A(n,n')A*\) or \(A(n,2n')B\)</li>
-        <li>Radiative capture \(n+(Z,A)\rightarrow\gamma+(Z,A+1)\)</li>
-        <li>Nulcear reactions \((n,p)\), \((n,d)\), \((n,\alpha)\)</li>
-        <li>Fission \((n,f)\)</li>
-        <li>High energy hadron shower production</li>
-    </ul>
+    <div style=""font-size: 90%;"">
+    \[
+    \begin{array}{c|l}
+    \textbf{Interaction} & \textbf{Reaction} \\ \hline
+    \text{Elastic scattering} & A(n,n)A \\[4pt]
+    \text{Inelastic scattering} & 
+    \begin{array}{l}
+    A(n,n')A^*\\
+    A(n,2n')B
+    \end{array}\\[8pt]
+    \text{Radiative capture} & n(Z,A)\rightarrow\gamma(Z,A+1)\\[4pt]
+    \text{Nuclear reactions} & (n,p),\ (n,d),\ (n,\alpha)\\[4pt]
+    \text{Fission} & (n,f)\\[4pt]
+    \text{Hadron shower} & \text{High-energy neutrons}
+    \end{array}
+    \]    
+    </div>
 
     Given the strong dependence on the neutron energy it is customary to divide them 
-    <ul>
-        <li>High energy \(>100\ MeV\)</li>
-        <li>Fast \([100\ keV, 100\ MeV]\)</li>
-        <li>Ephithermal \([0.1\ eV, 100\ keV]\)</li>
-        <li>Thermal \(E=kT=1/40\ eV\)</li>
-        <li>Cold</li>
-    </ul>
+    <div style=""font-size: 90%;"">
+    \[
+    \begin{array}{c|c}
+    \textbf{Neutron type} & \textbf{Energy} \\ \hline
+    \text{Cold} & E<1/40\ \text{eV}\\
+    \text{Thermal} & E\simeq 1/40\ \text{eV}\\
+    \text{Epithermal} & 0.1\ \text{eV}-100\ \text{keV}\\
+    \text{Fast} & 100\ \text{keV}-100\ \text{MeV}\\
+    \text{High energy} & E>100\ \text{MeV}
+    \end{array}
+    \]
+    </div>
 
     Again we have
     \[\sigma=\sigma_{elastic}+\sigma_{inelastic}+\sigma_{capture}+\dots\]
@@ -724,7 +748,16 @@ Leo:2:37	37	Neutron moderation	"<p>Elastic scattering is the principal mechanism
 
     <p>This means that the lighter the atom the quicker the neutron will lose its energy. That's why water \(H_2O\) or paraffine \(CH_2\) are often used.</p>
 
-    <p>The enrgy distribution is somewhat complecated to evaluate but Condon Breit found one for n collisions in Hydrogen</p>
+    <h3>After n collisions</h3>
+    <p>The enrgy distribution is somewhat complecated to evaluate but Condon Breit found one for n collisions in Hydrogen.</p>
+
+    <p>At each collision looses a fraction of energy \(r_i\)</p>
+    \[\frac{E}{E_0}=\prod r_i \Rightarrow \ln\frac{E_0}{E}=x=-\sum\ln r_i\]
+
+    <p>\(r_i\) is uniform \(r_i\in[0,1]\) so \(-\ln r_i\) is exponential and their sum follows a Gamma distribution</p>
+    \[p(x|\alpha=n, \beta=1)\sim\frac{\beta^\alpha}{\Gamma(\alpha)}x^{\alpha-1}e^{-\beta x}\]
+ 
+    By changing variable from \(x\) to \(E\), we obtain the Condon–Breit distribution, which describes the energy distribution of neutrons after \(n\) elastic collisions in hydrogen.
     \[\frac{dw}{dE}=\frac{1}{E_0(n-1)!}\left(\ln\frac{E_0}{E}\right)^{n-1}\]"	Leo	2		Interaction
 Leo:2:38	38	Neutron lethargy change	"<p>How many collisions do i need to treduce the energy of a neutron?
     </p>
@@ -763,25 +796,19 @@ Leo:2:40	40	Photon attenuation coefficient vs energy-absorption coefficient	"<p>
     \mu=n\sigma_{\mathrm{tot}}
     \]
     <p>A photon is removed from the primary beam if it undergoes an interaction such as Compton scattering, photoelectric absorption or pair production.</p>
-    <p><b>Mass energy-absorption coefficient</b> \(\mu_{\mathrm{en}}/\rho\) describes the fraction of photon energy transferred to charged particles that is ultimately available for local deposition, accounting for radiative losses by those charged particles.</p>
-    <p>It is related to the mass energy-transfer coefficient by:</p>
-    \[
-    \frac{\mu_{\mathrm{en}}}{\rho}
-    =
-    \frac{\mu_{\mathrm{tr}}}{\rho}(1-g)
-    \]
-    <p>where \(g\) is the fraction of transferred energy subsequently lost through radiative processes, such as bremsstrahlung.</p>
-    <p><b>Key distinction:</b></p>
+    <p><b>Mass energy-absorption coefficient</b> \(\mu_{\mathrm{en}}/\rho\) describes the fraction of photon energy transferred to charged particles that is ultimately available for local energy deposition, accounting for radiative losses.</p>
+    <h3>Key distinction</h3>
     <ul>
     <li>\(\mu\): removal of photons from the primary beam.</li>
     <li>\(\mu_{\mathrm{en}}/\rho\): energy transferred and retained locally, per unit mass thickness.</li>
     </ul>
-    <p>Therefore, attenuation does not necessarily mean energy absorption: a Compton-scattered photon, for example, leaves the primary beam but can continue carrying energy through the material.</p>"	Leo	2		Interaction
-Leo:3:1	1	Radiation exposure	"<p>The exposure is measured in Roentgen, the quantity of x-rays producing an ionization of 1 esu/cm3.
-    This is defined for photons in air.
+    <p>Attenuation does not necessarily mean energy absorption: a Compton-scattered photon, for example, leaves the primary beam but can continue carrying energy through the material.</p>"	Leo	2		Interaction
+Leo:3:1	1	Radiation exposure	"<p>
+    Exposure measures the ability of X-rays and gamma rays to produce ionization in air. It is defined as the total electric charge of ions of one sign produced per unit mass of air.
     </p>
-    \[Exposure = \int\frac{\Gamma A}{d^2}dt,\ 1\ R = 2.58\times10^{-4}\ C/kg\]
-    Here A is the activity, d the distance and \(\Gamma\) the exposure rate constant, which depends on the decay scheme."	Leo	3		rad-protection
+    \[Exposure = \int\frac{\Gamma A}{d^2}dt\]
+    \[1\ R \approx 1\ esu/cm^3
+    = 2.6\times10^{-4}\ C/kg\]    Here A is the activity [Bq], d the distance and \(\Gamma\) the exposure rate constant, which depends on the decay scheme."	Leo	3		rad-protection
 Leo:3:2	2	Absorbed Dose	"<p>The total energy absorbed per unit mass and is a fundamental parameter in radiological protection. 
     It is measured in Gray (Gy)</p>
     \[1\ Gy= 1\ J/kg = 100\ rad\]
@@ -859,7 +886,7 @@ Leo:3:10	10	Dose limits	"<p>Dose limits are established by the International Com
 
     <table>
         <tr><th>Exposure group</th><th>Effective dose limit</th></tr>
-        <tr><td>Occupational</td><td>20 mSv/yr (over 5 yrs)</td></tr>
+        <tr><td>Occupational</td><td>20 mSv/yr (average 5 yrs)</td></tr>
         <tr><td>General public</td><td>1 mSv/yr</td></tr>
     </table>
 
@@ -963,7 +990,11 @@ Leo:4:5	5	Distribuzioni: Gaussian	"It plays a central role in all of statistics 
 		The key momenta are the key parameters of the distribution.
 		<ul>
 			<li>Full width at half maximum (FWHM)
-				\[FWHM=2\sigma\sqrt{2\ln2}=2.35\sigma\]
+			\[\frac{P(x)}{P(\mu)}=\frac{1}{2}
+			\quad\Rightarrow\quad
+			e^{-\frac{(x-\mu)^2}{2\sigma^2}}=\frac{1}{2}\]
+			\[|x-\mu|=\sigma\sqrt{2\ln 2}\]
+			\[FWHM=2\sigma\sqrt{2\ln2}=2.35\sigma\]
 			</li>
 			<li>Integration only done numerically</li>
 			<li>Can be reduced to <i>normal</i>
@@ -1257,20 +1288,26 @@ Leo:5:8	8	Efficiency of a detector	"We distinguish two types of efficiency: Abso
 </ul>
 The intrinsic efficiency tends to be high for charged particles, while for neutral particles it depends on the cross section of the interaction and the thickness of the detector."	Leo	5		Detectors
 Leo:5:9	9	Dead time of a detector	"The finite time required to process an event by the detector, which may or may not remain sensitive to otherevents during this period leading to <i>pileup</i>.
-<ul>
-    <li>NON Extendable: the dead time is fixed and does not get extended by subsequent events<br>
-        If m is the real rate and k is the measured rate, then \(mT=k+mk\tau\) so 
-        \[k=\frac{mT}{1+m\tau}\]</li>
-    </li>
-    <li>Extendable: an arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
-        This gives the probability distribution \(P(t) = m \exp(-mt)\) and the probability of having a trigger is 
-        \[P(t>\tau)=m\int\exp(-mt)dt=\exp(-mt)\]
-        We can see only this fraction of the real events \(mT\)
-        \[k = m T \exp(-m \tau)\]
-        For an observed rate \(k/T\) this gives two corresponding solutions for m
-</li>
-</ul>"	Leo	5	"<img src=""Leo_5_deadtime.png"">"	Detectors
-Leo:5:10	10	How to measure the dead time of a detector	"Two sources method: for a NON Extendable detector, measure the count rate of two sources separately and then together.
+    
+    <h3>NON Extendable</h3> 
+    The dead time is fixed and does not get extended by subsequent events<br>
+    If \(m\) is the real rate and \(k\) is the measured rate, then
+    \[mT=kT+mkT\tau\]
+    \[k=\frac{m}{1+m\tau}\]
+
+    <h3>Extendable</h3>
+    An arrival of a particle re-triggers the start of the dead time \(\tau\)<br>
+    This gives the probability distribution \(P(t) = m \exp(-mt)\) and the probability that the time between consecutive events exceeds the dead time
+    \[P(t>\tau)=m\int_\tau^\infty\exp(-mt)dt=\exp(-m\tau)\]
+    We can see only this fraction of the real rate \(m\)
+    \[k=m\exp(-m\tau)\]
+    Notice that this gives two corresponding solutions for \(m\)"	Leo	5	"<img src=""Leo_5_deadtime.png"">"	Detectors
+Leo:5:10	10	How to measure the dead time of a detector	"<h3>Non extendeble detectors</h3>
+    Measure the count rate of two sources separately and then together. We know
+    \[k_i=\frac{m_i}{1+m_i\tau}\]
+    and we imagine \(m_{12}=m_1+m_2\) so we look for
+    \[\frac{k_{12}}{1-k_{12}\tau}\overset{!}{=}
+    \frac{k_1}{1-k_1\tau}+\frac{k_2}{1-k_2\tau}\]
 <ul>
     <li>Cumbersome and time-consuming</li>
     <li>Not very precise (10%) because \(\tau\) is a subtraction of two numbers</li>
@@ -1279,7 +1316,12 @@ There are some alternative methods:
 <ul>
     <li>Substitute one source with a pulse generator \(\rightarrow\) 1%</li>
     <li>For electronics systems it can be done by injecting pulses from two oscillators</li>
-</ul>"	Leo	5	"<img src=""Leo_5_deadtime-measurement.png"">"	Detectors
+</ul>
+    <h3>Extendeble detectors</h3>
+    This time
+    \[k_i=m_i e^{-m_i\tau}\]
+    and we can't just add them. We have 3 equations to be solved numerically and the 3rd is simply
+    \[k_{12}=(m_1+m_2)e^{-(m_1+m_2)\tau}\]"	Leo	5		Detectors
 Leo:5:11	11	Signal formation in detectors	"The general process through which radiation is converted into a measurable electrical signal:
 <ul>
     <li><b>Energy deposition:</b> Radiation transfers energy to the sensitive material</li>
