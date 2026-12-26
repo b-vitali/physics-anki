@@ -2046,3 +2046,218 @@ Leo:7:20	20	HPGe detectors (High-Purity Germanium)	"<ul>
     <li>Relatively expensive and mechanically delicate.</li>
 </ul>
 <b>Main application:</b> High-resolution gamma-ray spectroscopy, isotope identification and nuclear physics."	Leo	7		Semiconductor detectors
+Leo:8:1	1	Generals on photomultipliers	"<p>
+            Photomultipliers (PM's) are electron tube devices which convert light into a measurable electric current.
+        </p>
+
+        <h3>Structure</h3>
+        They consist of a <b>cathode</b> made of photosensitive material followed by a <b>collection system</b>, <b>dynode string</b> (the multiplier section) and finally an <b>anode</b> from which the signal can be extracted. 
+        All parts are usually housed in an evacuated glass tube and a potential gradient is set up along the length of the cathode-dynode-anode. 
+
+        <h3>Basic principle</h3>
+        <ul>
+            <li>On the cathode \(\gamma\rightarrow e^-\) by photoelectric effect</li>
+            <li>Electron is accelerated toward the first dynode</li>
+            <li>Secondary electrons are emitted and accelerated toward the nex dynode</li>
+            <li>At the anode, this cascade is collected</li>
+        </ul>
+
+        Can be operated in continuos or pulsed mode and the output signal will in general be directly proportional to the number of incident photon."	Leo	8	"<img src=""Leo_8_PM.png"">"	Photomultipliers
+Leo:8:2	2	PM: Photocathode efficiency	"<p>
+            The photocathode converts incident light into electrons by the photoelectric effect. 
+            To facilitate the passage of this light, the photosensitive material is deposited in a thin layer on the PM window which is usually made of glass or quartz.
+        </p>
+        <h3>Efficiency</h3>
+        <p>
+            The energy of the electrons depends on the <i>work function</i>, while the spectral respones is experss by the <b>quantum efficiency</b> or te  <b>radiant cathode sensitivity</b>
+            \[E=h\nu-\phi\]
+            \[\eta(\lambda)=\frac{\text{# photoelectrons}}{\text{# incident photons}(\lambda)}\]
+            \[S(\lambda)=\frac{I_k}{P(\lambda)}\ [A/W]\propto\lambda\eta(\lambda)\]
+            Here \(I_k\) is the photoelectric emission current and \(P(\lambda)\) the incident radiant power.
+        </p>
+        <p>
+            In general only a certain band of wavelengths is efficiently converted, so the sensitivity to the wavelength of the incident ligh is the primary consideration when chosing a PM.
+        </p>"	Leo	8	"<img src=""Leo_8_quantum-efficiency.png"">"	Photomultipliers
+Leo:8:3	3	PM: Photocathode material	"<p>
+            The photocathode converts incident light into electrons by the photoelectric effect. 
+            To facilitate the passage of this light, the photosensitive material is deposited in a thin layer on the PM window which is usually made of glass or quartz.
+        </p>
+        <h3>Material choice</h3>
+        <p>
+            Most photocadodes are semiconductors formed from antimony + alkali metals. 
+            They have 2-order of magnitude higher quantum efficiency than metals.
+            This is because in metals there is a higher \(dE/dx\) against free atomic electrons, reducing the thickness from which the electrons can be extracted (<b>escape depth</b>).
+        </p>
+        <p>
+            Recently: negative electron affinity materials like gallium phosphide \(GaP\) doped with \(Zn\) and \(Cs\).
+        </p>"	Leo	8	"<img src=""Leo_8_quantum-efficiency.png"">"	Photomultipliers
+Leo:8:4	4	PM: Electron-Optical Input System	"<p>
+            The first stage is the collection and focus of the photoelectrons.
+            This is usually done with a configuration of electric field.
+            The two important requirements are:
+        </p>
+        <ul>
+            <li>High efficiency of the collection, regardless the emission position, to have a good signal</li>
+            <li>Small Transit Time Spread TTS: The time of flight between catode and dynode should be independent from the emission position, to mantain the time resolution</li>
+        </ul>"	Leo	8	"<img src=""Leo_8_electron-optical.png"">"	Photomultipliers
+Leo:8:5	5	PM: Electron multiplication	"<p>
+            On impact, the electron energy is transfered to other electrons and some escape.
+            The gain at each stage is the <b>secondary mission factor \(\delta\)</b>.
+        </p>
+        The requirements are
+        <ul>
+            <li>High secondary emission \(\delta\)</li>
+            <li>Stability of \(\delta\) for high currents</li>
+            <li>Low thermionic noise</li>
+        </ul>
+        <h3>Material</h3>
+        Like for the photocatod, metals are avioided but the dyodes need to create a constant electric field.
+        This means the secondary emission material must be deposited on a conductor: often an alloy in which the alkaline metal oxidizes like \(Ag-Mg;\ Cu-be\).
+        Usually 10+ stages to acheive a gain of \(10^7\), but using \(GaP\) can be reduced."	Leo	8		Photomultipliers
+Leo:8:6	6	PM: Dynode configurations	"<p>
+            Multiple ways to arrange the dynode to obtain the best performances
+        </p>
+        <ul>
+            <li>Venetian Blind: Strips of material set at 45 deg. Easy to make but some electrons go straight lowering the gain and widening the transit time distribution.</li>
+            <li>Box, Grid, Linear focus, Circular: reflect the elctrons from one dynode to the next.</li>
+            <li>Microchannel plate multipliers: lead glass plate perforated by an array of microscopic channels. The electrons are accelerated along the holes and secondaries are produced when they hit the wall. Each channel is a continuous dynode.</li>
+            <li>Chevron: 2 Microchannel plate multipliers in which the channels are at an angle to reduce the effect of positive ions drift backwards.</li>
+        </ul>"	Leo	8		Photomultipliers
+Leo:8:7	7	PM: Single-Electron Spectrum	"<p>
+            To evaluate the actual response of the dynode string we can insert a single electron.
+        </p>
+        <p>
+            Due to the statistical nature of the secondary emission and the un-eveness of \(\delta\) on the dynodes, the pulse shape will be different per photoelectron.
+        </p>
+        <p>
+            We can take the integral of each pulse (a.k.a the charge) and construct the histogram of the gain. 
+        </p>"	Leo	8		Photomultipliers
+Leo:8:8	8	PM: Gain and voltage - N stages	"<p>
+            The energy of the incident electron is proportional to the potential difference between dynodes.
+            If these differences are equal the gain is straightforward 
+            \[\delta= k V_d\Rightarrow G=\delta^n = (kV_d)^n\]
+        </p>
+        <h3>Optimize the stages</h3>
+        <p>
+            Given a total voltage drop and a required gain we can deduce the number of stages required. NB: low voltage can reduce the noise but will also increase the time spread, so a balance is needed.
+            \[V_b=nV_d=\frac{n}{k}G^{1/n}\]
+            \[\frac{dV_b}{dn}\overset{!}{=}0\Rightarrow \ln G = n \]
+        </p>"	Leo	8		Photomultipliers
+Leo:8:9	9	PM: Gain and voltage - Stability	"<p>
+            The energy of the incident electron is proportional to the potential difference between dynodes.
+            If these differences are equal the gain is straightforward 
+            \[\delta= k V_d\Rightarrow G=\delta^n = (kV_d)^n\]
+        </p>
+        <h3>Stability</h3>
+        <p>
+            Critical is variation in gain with respect to supply voltage. 
+            The link is the number of stages, meaningfor 10 stages a 1% gain stability is obtained with 0.1% voltage stability
+            \[\frac{dG}{G}=n\frac{dV_d}{V_d}=n\frac{dV_b}{V_b}\]
+        </p>"	Leo	8		Photomultipliers
+Leo:8:10	10	PM: Voltage divider	"<p>
+            To obtain a well regulated \(V_d\) a <i>voltage divider</i> can be used.
+            This is a chain of resistors providing the correct voltage at each stage.
+            To avoid changes in potential due to the currents in the tube, the current in the circuit (bleeder current) should be larger.
+        </p>
+        <p>In some situation is useful to decouple the last stages with capacitors or to use Zener diodes in place of the resistors to mantain a minimal voltage.</p>
+
+        <h3>Polarization</h3>
+        In general PM can be operated positive or negative:
+        <ul>
+            <li>\([0,+V]\): avoids spurious discharges from the photocatode and lowers the noise at this component, but the anode needs to be decoupled with capacitors</li>
+            <li>\([-V,0]\): the anode can be directly connected to the detector electronics, so the shape and timing of the signal is improved, but the photocatode needs to be insulated</li>
+        </ul>"	Leo	8		Photomultipliers
+Leo:8:11	11	PM: Linearity	"<p>
+        For a given illumination, increasing the voltage initially increases the collected signal because a larger fraction of emitted electrons is collected.
+        Above a certain voltage, all emitted electrons are collected and the signal reaches a plateau (saturation region).
+        </p>
+
+        Excessive currents can cause gain variations and departures from linearity:
+        <ul>
+            <li>Photocathode: its high resistance causes voltage drops when photocurrent flows, changing the potential difference between the photocathode and the first dynode and reducing collection efficiency.</li>
+            <li>Dynodes: increasing electron currents, especially at later stages, can cause space-charge effects and distort the electric field.</li>
+            <li>Anode: the current flowing through the load resistance causes a voltage drop, modifying the inter-electrode voltage distribution and therefore the PMT gain.</li>
+        </ul>"	Leo	8		Photomultipliers
+Leo:8:12	12	PM: Pulse shape	"<p>
+        The PM can be rapresented as a current generator in parallel with a resistance and a capacitance (intrinsic, output circuite, ...)
+        </p>
+
+        If we start from the exponential signal of a scintillator, the current would be proportional also to the gain and the number of starting photoelectrons. 
+        At the same time the equivalent circuit gives the second equation
+        \[I(t)=\frac{GNe}{\tau_{scint}}\exp(-t/\tau_{scint})\]
+        \[I(t)=\frac{V}{R}+C\frac{dV}{dt}\]
+        
+        Solving for \(V(t)\) we find a signla which is modulated by the \(\tau=RC\) of the circuit
+        <ul>
+            <li>\(\tau\ll\tau_{scint}\) <b>- Current mode</b>: signal is small, the rise floows \(\tau\) the decay follows \(\tau_{scint}\). The \(V(t)\) is given by the current in \(R\).</li>
+            <li>\(\tau\gg\tau_{scint}\) <b>- Voltage mode</b>:  signal is bigger, the rise floows \(\tau_{scint}\) the decay follows \(\tau\). The \(V(t)\) is given by the voltage across \(C\).</li>
+        </ul>
+        Voltage mode gives bigger signals but the rate is limited to \(1/\tau\), after which pile-up occours. 
+        Current mode is faster but more sensitive to photocatode fluctuations."	Leo	8	"<img src=""Leo_8_signal.png"">"	Photomultipliers
+Leo:8:13	13	PM: Timing	"<p>
+        Timi resolution of a PM is given by
+        <ul>
+            <li>Variation of the transit time in the PM:</li>
+            <ul>
+                <li>Electrons are produced in different points of the catod/dynodes and travel different distances. The equipotential lines can be tailored to account for this.</li>
+                <li>Emission from the same point results in different direction and energy electrons. Incresing the filed mitigates this.</li>
+            </ul>
+            <li>Natural fluctuations in the PM current because of the statistical nature of the photoelectric effect and secondary emission processes</li>
+        </ul>
+        </p>"	Leo	8		Photomultipliers
+Leo:8:14	14	PM: Dark current and Afterpulse	"<h3>Dark current</h3>
+        Even with no illumination a small current still flows. This is produced by many effects:
+        <ul>
+            <li><b>Thermionic emission</b> described by Richardson</li>
+            \[I=AT^2\exp\left(\frac{-e\phi}{kT}\right)\]
+            <li><b>Leakage currents</b> coming from the electrode suppotrs can be mitigated with insulation and reduced atmosphere</li>
+            <li><b>Radioactive contamination</b> can also cause emissions from the cathod/dynodes</li>
+        </ul>
+
+        <h3>Afterpulsing</h3>
+        Residual gas atoms can be ionized and drift backwards toward the electrodes. 
+        This can produce electrons and a subsequent afterpulse."	Leo	8		Photomultipliers
+Leo:8:15	15	PM: Shot/Schottky noise	"<h3>Statistical noise</h3>
+        The output current fluctuates around its mean value. This is called <i>shot noise</i> (Schottky noise).
+        It arises from the Poissonian fluctuations in the number of electrons collected during a finite measurement time.
+        The noise increases with the average current \(I\) and the measurement bandwidth \(\Delta f\).
+        \[
+        \sigma_N^2=N,\qquad N=\frac{I\tau}{e}
+        \]
+        \[
+        \sigma_I^2=\left(\frac{e}{\tau}\right)^2\sigma_N^2
+        =\frac{eI}{\tau}
+        \]
+       
+        The main contributions are:
+        <ul>
+            <li>
+                <b>Photocathode:</b> fluctuations in the number of photoelectrons produced.
+                The incoming photons follow Poisson statistics, while photoelectron production follows binomial statistics, depending on the quantum efficiency.
+            </li>
+
+            <li>
+                <b>Multiplication:</b> statistical fluctuations in the secondary emission process at each dynode.
+                These produce additional fluctuations in the output charge.
+                They can be evaluated through the single-electron spectrum. and usually accounts for 10% of the noise
+            </li>
+        </ul>"	Leo	8		Photomultipliers
+Leo:8:16	16	PM: Enviroment	"The working conditions also play a big role in the function of these detectors.
+        <h3>Ambient light</h3>
+        <p>
+            PM are extremely photosensitive and should not be exposed to excessive illumination (w/o voltage).
+            This can damage the electrodes and increase, temporarely or not, the dark current.
+        </p>
+        <h3>Magnetic fiels</h3>
+        <p>
+            Even a small magneti field can deviate the electrons from the optimum trajectory.
+            The most sensitive part is the electron-collection system so shortening the distance between photocatod and first dynode reduces the effect.
+            Shielding with mu-metal + soft iron can also mitigate the effect, which is highly dependent on the direction of the field.
+        </p>
+        <h3>Temperature</h3>
+        The effect of the temperature are relatively smaller, for example via the Richardson's equation and the spectral sensitivity of the cathode."	Leo	8		Photomultipliers
+Leo:8:17	17	PM: Gain Stability	"There are two main changes in the PM resulting in a Gain change: 
+        <ul>
+            <li><b>Drift</b>: A variation under a constant illumination</li>
+            <li><b>Shift</b>: A sudden change after the current changed</li>
+        </ul>"	Leo	8	"<img src=""Leo_8_drift-shift.png"">"	Photomultipliers
